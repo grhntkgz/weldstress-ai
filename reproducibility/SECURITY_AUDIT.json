@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "new_or_changed_repository_files": 280,
+  "new_data_assets": 4,
+  "findings": [],
+  "scope": "This update and all new data archives; not a retroactive privacy assertion for immutable historical releases",
+  "method": "Known credential/private-key/user-home patterns, extension/size denylist, archive CRC and member inspection; no third-party credential values are logged"
+}

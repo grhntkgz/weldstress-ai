@@ -1,0 +1,110 @@
+[
+  {
+    "condition": "FULL",
+    "tile": 4,
+    "declared_X_min": 124.9749984741211,
+    "declared_X_max": 184.97500610351562,
+    "actual_X_min": 124.9749984741211,
+    "actual_X_max": 184.97500610351562,
+    "actual_Y_min": 16.0,
+    "actual_Y_max": 44.0,
+    "visible_points": 68457,
+    "context_points": 4096,
+    "neighbors16_IDs": [
+      50815,
+      50872,
+      50758,
+      50929,
+      50701,
+      50986,
+      50644,
+      51043,
+      50587,
+      51100,
+      50530,
+      51157,
+      50473,
+      51214,
+      50416,
+      51271
+    ],
+    "anchor_XYZ_mm": [
+      170.95000457763672,
+      30.0,
+      -0.5289999842643738
+    ],
+    "visible_geometry_path": "E:\\welding\\outputs\\WeldStressAI_PlateHeldOutAI_PhaseR8E13\\02_geometry\\G07-V1-S355-AW.npz"
+  },
+  {
+    "condition": "X50",
+    "tile": 4,
+    "declared_X_min": 145.95000457763672,
+    "declared_X_max": 184.97500610351562,
+    "actual_X_min": 145.97500610351562,
+    "actual_X_max": 184.97500610351562,
+    "actual_Y_min": 16.0,
+    "actual_Y_max": 44.0,
+    "visible_points": 44517,
+    "context_points": 4096,
+    "neighbors16_IDs": [
+      50815,
+      50872,
+      50758,
+      50929,
+      50701,
+      50986,
+      50644,
+      51043,
+      50587,
+      51100,
+      50530,
+      51157,
+      50473,
+      51214,
+      50416,
+      51271
+    ],
+    "anchor_XYZ_mm": [
+      170.95000457763672,
+      30.0,
+      -0.5289999842643738
+    ],
+    "visible_geometry_path": "E:\\welding\\outputs\\WeldStressAI_ContextRobustness_PhaseR8E14\\07_context_geometry\\G07-V1-S355-AW\\X50_4.npz"
+  },
+  {
+    "condition": "X43",
+    "tile": 4,
+    "declared_X_min": 149.45000457763672,
+    "declared_X_max": 184.97500610351562,
+    "actual_X_min": 149.47500610351562,
+    "actual_X_max": 184.97500610351562,
+    "actual_Y_min": 16.0,
+    "actual_Y_max": 44.0,
+    "visible_points": 40527,
+    "context_points": 4096,
+    "neighbors16_IDs": [
+      50815,
+      50872,
+      50758,
+      50929,
+      50701,
+      50986,
+      50644,
+      51043,
+      50587,
+      51100,
+      50530,
+      51157,
+      50473,
+      51214,
+      50416,
+      51271
+    ],
+    "anchor_XYZ_mm": [
+      170.95000457763672,
+      30.0,
+      -0.5289999842643738
+    ],
+    "visible_geometry_path": "E:\\welding\\outputs\\WeldStressAI_ContextRobustness_PhaseR8E14\\07_context_geometry\\G07-V1-S355-AW\\X43_4.npz"
+  }
+]

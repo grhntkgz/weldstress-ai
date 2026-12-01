@@ -1,3 +1,5 @@
+> Historical release documentation. For manuscript-v1.0.0 see README.md, CITATION.cff and reproducibility/REPRODUCIBILITY_REPORT.md.
+
 # Curated artifact release reproducibility-2026-10-24
 
 Scope: complete retained inputs/outputs curated for the completed thirteen-specimen manuscript comparison, not a mirror of every historical WeldScan/WeldStress project or a newly verified clean-room workflow.

@@ -1,3 +1,5 @@
+> Historical release documentation. For manuscript-v1.0.0 see README.md, CITATION.cff and reproducibility/REPRODUCIBILITY_REPORT.md.
+
 # Citation and version identification
 
 Repository: https://github.com/grhntkgz/weldstress-ai. Retained artifact version: `reproducibility-2026-10-24`. Use the full tagged commit and access date when citing an authorized accessible copy. This private release has no new DOI and is not publicly accessible.

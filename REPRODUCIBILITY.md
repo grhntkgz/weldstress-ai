@@ -1,3 +1,5 @@
+> Historical release documentation. For manuscript-v1.0.0 see README.md, CITATION.cff and reproducibility/REPRODUCIBILITY_REPORT.md.
+
 # Reproducibility and restoration
 
 The expanded public release supplies the retained bulk data and model binaries missing from the original two small archives. The file/asset manifests describe exactly what can be downloaded. `source/` exposes archived Python files unchanged for review; runnable sibling-workspace paths are restored from the release assets, not inferred from this code-only view.

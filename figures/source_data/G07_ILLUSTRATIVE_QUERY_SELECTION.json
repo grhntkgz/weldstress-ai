@@ -1,0 +1,34 @@
+{
+  "source_id": "G07-V1-S355-AW",
+  "source_point_id": 50815,
+  "original_row": 50815,
+  "XYZ_mm": [
+    169.52499389648438,
+    30.0,
+    0.1469999998807907
+  ],
+  "tile": 4,
+  "rule": "Within the unchanged valid scoring-core collar proxy, minimize squared XY distance to (full observed area-centroid X, full observed Y midrange); exact-distance ties by ascending original point ID.",
+  "uses_stress_or_predictions": false,
+  "selection_sealed_before_prediction_read": true,
+  "purpose": "Illustrative geometry-only point, not statistically representative",
+  "geometry_SHA256": "46d6693fed1720e045e50de176f5a18f53e8f2575bca8451680cff31662c8fe8",
+  "neighbor_original_rows": [
+    50815,
+    50872,
+    50758,
+    50929,
+    50701,
+    50986,
+    50644,
+    51043,
+    50587,
+    51100,
+    50530,
+    51157,
+    50473,
+    51214,
+    50416,
+    51271
+  ]
+}

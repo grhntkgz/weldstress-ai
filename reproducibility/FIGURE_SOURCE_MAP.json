@@ -1,0 +1,116 @@
+{
+  "1": {
+    "scientific_purpose": "Executed geometry and G07 M2 native solid",
+    "source_data": "Original FE geometry/mesh source in legacy native-G07 and fe-support assets; exact retained PNG",
+    "redraw_mode": "EXACT_SAVED_EXECUTED_MESH_COMPOSITE",
+    "source_code": "scripts/reproduce_figures.py -- exact archived source asset"
+  },
+  "2": {
+    "scientific_purpose": "M1-M2 T2 field consistency",
+    "source_data": "evaluation/G07-V1-S355-AW.npz",
+    "redraw_mode": "NUMERICAL_REDRAW",
+    "source_code": "scripts/figure_recipes.py"
+  },
+  "3": {
+    "scientific_purpose": "Thirteen-specimen mesh consistency",
+    "source_data": "results/reproduced/MESH_CONSISTENCY.csv",
+    "redraw_mode": "NUMERICAL_REDRAW",
+    "source_code": "scripts/figure_recipes.py"
+  },
+  "4": {
+    "scientific_purpose": "Observation footprint and measured geometry",
+    "source_data": "results/reference/ORIGINAL_WINDOW_COVERAGE.csv; evaluation/G07-V1-S355-AW.npz; surfaces/G07-V1-S355-AW.npz",
+    "redraw_mode": "GEOMETRY_REDRAW",
+    "source_code": "scripts/figure_recipes.py"
+  },
+  "5": {
+    "scientific_purpose": "Executed architecture contract",
+    "source_data": "results/reference/historical/N3_ARCHITECTURE_AND_TRAINING.json",
+    "redraw_mode": "DIAGRAM_REDRAW",
+    "source_code": "scripts/figure_recipes.py"
+  },
+  "6": {
+    "scientific_purpose": "Historical versus visible-local descriptor schematic",
+    "source_data": "figures/reference/Figure_06.png; source raster illustration has no recovered procedural generator",
+    "redraw_mode": "EXACT_SAVED_RASTER_SCHEMATIC",
+    "source_code": "scripts/reproduce_figures.py -- exact archived source asset"
+  },
+  "7": {
+    "scientific_purpose": "Exact query features and architecture",
+    "source_data": "figures/source_data/G07_QUERY_FEATURE_VALUES.csv; G07 selection/window evidence; original surface",
+    "redraw_mode": "SOURCE_GENERATOR_ADAPTED_PATHS_ONLY",
+    "source_code": "figures/source/generate_feature_diagram.py"
+  },
+  "8": {
+    "scientific_purpose": "Eight descriptor substitutions",
+    "source_data": "results/reference/historical/BLOCK_FACTORIAL_MATRIX.csv",
+    "redraw_mode": "DIAGRAM_REDRAW",
+    "source_code": "scripts/figure_recipes.py"
+  },
+  "9": {
+    "scientific_purpose": "Controlled representation intervention",
+    "source_data": "results/reproduced/MACRO_METRICS.csv; fixed_width/geometry/G07-V1-S355-AW/QUERIES.npz; original G07 geometry",
+    "redraw_mode": "NUMERICAL_GEOMETRY_REDRAW",
+    "source_code": "scripts/figure_recipes.py"
+  },
+  "10": {
+    "scientific_purpose": "Fixed-width sensitivity and Q99 misses",
+    "source_data": "results/reference/observation/FIELD_METRICS_MACRO.csv; COMMON_THRESHOLD_MACRO.csv",
+    "redraw_mode": "NUMERICAL_REDRAW",
+    "source_code": "scripts/figure_recipes.py"
+  },
+  "11": {
+    "scientific_purpose": "Factorial main effects",
+    "source_data": "results/reference/factorial/FACTORIAL_METRIC_MEANS.csv; EQUAL_PLATE_EFFECTS.csv",
+    "redraw_mode": "NUMERICAL_REDRAW",
+    "source_code": "scripts/figure_recipes.py"
+  },
+  "12": {
+    "scientific_purpose": "Whole-field L2 and High95",
+    "source_data": "results/reproduced/MACRO_METRICS.csv",
+    "redraw_mode": "NUMERICAL_REDRAW",
+    "source_code": "scripts/figure_recipes.py"
+  },
+  "13": {
+    "scientific_purpose": "FE-N2-N3 saved stress maps",
+    "source_data": "reproducibility/PREDICTION_INDEX.csv; evaluation/G07-V1-S355-AW.npz; evaluation/X23-V1-S355-AW.npz",
+    "redraw_mode": "NUMERICAL_REDRAW",
+    "source_code": "scripts/figure_recipes.py"
+  },
+  "14": {
+    "scientific_purpose": "Surface relief and reference High95",
+    "source_data": "results/reference/observation/SOURCE_REGISTRY.csv; evaluation original coordinates and T2",
+    "redraw_mode": "NUMERICAL_GEOMETRY_REDRAW",
+    "source_code": "scripts/figure_recipes.py"
+  },
+  "15": {
+    "scientific_purpose": "Rank-budget versus common-threshold localization",
+    "source_data": "results/reference/geometry_controls/THRESHOLD_ROBUSTNESS_MACRO_SEED.csv; REFERENCE_THRESHOLD_MACRO_SEED.csv",
+    "redraw_mode": "NUMERICAL_REDRAW",
+    "source_code": "scripts/figure_recipes.py"
+  },
+  "16": {
+    "scientific_purpose": "Neural versus geometry-only controls",
+    "source_data": "results/reference/geometry_controls/THRESHOLD_ROBUSTNESS_MACRO.csv; G0_COLLAR_MACRO.csv; G1_GEOMETRY_MACRO.csv; NEURAL_VERSUS_GEOMETRY_PLATE.csv",
+    "redraw_mode": "NUMERICAL_REDRAW",
+    "source_code": "scripts/figure_recipes.py"
+  },
+  "17": {
+    "scientific_purpose": "Four-metric critical-loss comparison",
+    "source_data": "results/reference/critical/METRICS_MACRO.csv; METRICS_MACRO_SEED.csv",
+    "redraw_mode": "NUMERICAL_REDRAW",
+    "source_code": "scripts/figure_recipes.py"
+  },
+  "18": {
+    "scientific_purpose": "Three-metric critical-loss comparison",
+    "source_data": "results/reference/critical/METRICS_MACRO.csv; METRICS_MACRO_SEED.csv",
+    "redraw_mode": "NUMERICAL_REDRAW",
+    "source_code": "scripts/figure_recipes.py"
+  },
+  "19": {
+    "scientific_purpose": "Parent-plate detection and false-positive trade-offs",
+    "source_data": "results/reference/critical/METRICS_PLATE_SEED.csv",
+    "redraw_mode": "NUMERICAL_REDRAW",
+    "source_code": "scripts/figure_recipes.py"
+  }
+}

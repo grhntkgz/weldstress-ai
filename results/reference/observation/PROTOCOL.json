@@ -1,0 +1,39 @@
+{
+  "sealed_UTC": "2026-11-30T13:28:03.274504+00:00",
+  "status": "PROSPECTIVELY_FIXED_EXTENSION_OF_HISTORICALLY_EXPOSED_BENCHMARK_NOT_NEW_BLIND_VALIDATION",
+  "width_mm": 43,
+  "placement": [
+    "LEFT",
+    "HEIGHT_CENTER",
+    "RIGHT"
+  ],
+  "no_boundary_clipping": true,
+  "shared_queries": "Original valid core intersected with all three windows with >3mm X margin; original tile assignments and T0 unchanged",
+  "models": [
+    "N1",
+    "N2",
+    "N3"
+  ],
+  "seeds": [
+    20261021,
+    20261022
+  ],
+  "checkpoints": "existing finalepoch80 LOPO; no selection, retraining or adaptation",
+  "descriptor_control": "N1/N2 ABC columns[0,1,2,6,7,8,18,16,17] replaced with FULL features at identical visible vertices; same context IDs; privileged diagnostic only",
+  "thresholds": [
+    "FE_CORE_Q95",
+    "FE_CORE_Q99",
+    100,
+    125,
+    150,
+    200
+  ],
+  "high95_definition": "Original area-weighted np.interp quantile over whole original core, >= threshold, never rethreshold subset",
+  "aggregation": "Source within plate, equal five plates, seeds scored separately then averaged; no pointwise significance",
+  "hypotheses": "Paired position/support sensitivity at fixed width and queries; contribution of ABC supplied descriptors; misses at common absolute numerical thresholds",
+  "no_new_FE": true,
+  "no_training": true,
+  "geometry_label": "Retrospective 0.5mm HEIGHT relief proxy, not validated physical toe",
+  "triplet_gate": "For FULL-Y contiguous windows containing all HEIGHT requires W>=HEIGHT X span; excluding all HEIGHT requires W<=larger outer parent gap. If span>gap, a common-width all/none experiment is infeasible inside measured scan.",
+  "sampling_precision_amendment": "Each window spans861 canonical X columns (860 intervals), same nominal43mm; actual widths agree within float32 coordinate precision. Starts snapped to original grid before outcome scoring. Partial earlier literal-bound run archived."
+}

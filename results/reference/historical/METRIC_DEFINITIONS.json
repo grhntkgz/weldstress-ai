@@ -1,0 +1,17 @@
+{
+  "primary_policy": "S0",
+  "target": "QUALIFIED_FINE_M2_V1_T2",
+  "nominal_MPa": 100,
+  "weights": "original T0 areas",
+  "L2": "sqrt(sum w*(p-y)^2 / sum w*y^2)",
+  "MAE": "sum w*abs(p-y)/sum w",
+  "RMSE": "sqrt(sum w*(p-y)^2/sum w)",
+  "high95": "stable value sort, interpolate weighted cumulative area at.95, own-field >= thresholds",
+  "FN_area": "sum original area where reference high and prediction not high",
+  "FP_area": "sum original area where prediction high and reference not high",
+  "regions": "frozen E13 original source-region definitions",
+  "aggregation": "source mean within plate then unweighted mean of five plates; both seeds separate, metric arithmetic mean only",
+  "factorial_effect": "sum product of +/-1 factor signs times response /4; pair effect=half DID, triple=quarter DID; nonlinear metrics not variance attribution",
+  "secondary_stitching": "NOT_EXECUTED; fixed primary S0 only",
+  "B0_B1_restricted": "NOT_EVALUATED"
+}

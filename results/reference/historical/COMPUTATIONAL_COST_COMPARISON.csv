@@ -1,0 +1,36 @@
+model,run,training_s,inference_s,inference_fields,peak_RSS_bytes,timing_scope
+N3,F1_s20261021,211.04599999999846,9.592999999997119,9,705355776,worker cumulative all heldout fields; includes save/I/O
+N3,F1_s20261022,228.625,9.25,9,702590976,worker cumulative all heldout fields; includes save/I/O
+N3,F2_s20261021,301.828,3.967999999999847,3,740184064,worker cumulative all heldout fields; includes save/I/O
+N3,F2_s20261022,295.71900000000005,2.8600000000001273,3,731123712,worker cumulative all heldout fields; includes save/I/O
+N3,F3_s20261021,190.53099999999995,16.577999999999975,15,697589760,worker cumulative all heldout fields; includes save/I/O
+N3,F3_s20261022,191.57799999999997,16.217999999999847,15,699125760,worker cumulative all heldout fields; includes save/I/O
+N3,F4_s20261021,254.4380000000001,6.733999999999924,6,722694144,worker cumulative all heldout fields; includes save/I/O
+N3,F4_s20261022,261.6880000000001,6.405999999999949,6,720449536,worker cumulative all heldout fields; includes save/I/O
+N3,F5_s20261021,257.422,6.516000000000076,6,718352384,worker cumulative all heldout fields; includes save/I/O
+N3,F5_s20261022,253.15599999999995,6.936999999999898,6,717987840,worker cumulative all heldout fields; includes save/I/O
+B2_GEOMETRY_XGBOOST,F1,13.733999999999924,4.530999999999949,9,,training includes sample construction; inference per-field includes save/I/O
+B2_GEOMETRY_XGBOOST,F2,15.827999999999975,1.4369999999998981,3,,training includes sample construction; inference per-field includes save/I/O
+B2_GEOMETRY_XGBOOST,F3,10.670999999999822,7.467999999999847,15,,training includes sample construction; inference per-field includes save/I/O
+B2_GEOMETRY_XGBOOST,F4,14.625,3.048000000000229,6,,training includes sample construction; inference per-field includes save/I/O
+B2_GEOMETRY_XGBOOST,F5,14.282000000000153,3.0470000000000255,6,,training includes sample construction; inference per-field includes save/I/O
+N1,F1_s20261021,25.20299999999952,6.843999999999141,9,560373760,"maximum cumulative historical worker elapsed, different run date; not controlled hardware benchmark"
+N1,F1_s20261022,24.90600000000086,6.875,9,560799744,"maximum cumulative historical worker elapsed, different run date; not controlled hardware benchmark"
+N1,F2_s20261021,29.70300000000134,2.3280000000013388,3,616771584,"maximum cumulative historical worker elapsed, different run date; not controlled hardware benchmark"
+N1,F2_s20261022,29.563000000000102,2.2189999999991414,3,617046016,"maximum cumulative historical worker elapsed, different run date; not controlled hardware benchmark"
+N1,F3_s20261021,21.438000000000102,11.140000000001237,15,503427072,"maximum cumulative historical worker elapsed, different run date; not controlled hardware benchmark"
+N1,F3_s20261022,21.67199999999866,11.359999999998763,15,503439360,"maximum cumulative historical worker elapsed, different run date; not controlled hardware benchmark"
+N1,F4_s20261021,27.985000000000582,4.625,6,588460032,"maximum cumulative historical worker elapsed, different run date; not controlled hardware benchmark"
+N1,F4_s20261022,28.140000000001237,4.483999999998559,6,589127680,"maximum cumulative historical worker elapsed, different run date; not controlled hardware benchmark"
+N1,F5_s20261021,28.360000000000582,4.546999999998661,6,588537856,"maximum cumulative historical worker elapsed, different run date; not controlled hardware benchmark"
+N1,F5_s20261022,28.25,4.421999999998661,6,588992512,"maximum cumulative historical worker elapsed, different run date; not controlled hardware benchmark"
+N2,F1_s20261021,74.85900000000038,6.67200000000048,9,1588510720,"maximum cumulative historical worker elapsed, different run date; not controlled hardware benchmark"
+N2,F1_s20261022,72.375,6.95299999999952,9,1598398464,"maximum cumulative historical worker elapsed, different run date; not controlled hardware benchmark"
+N2,F2_s20261021,97.11000000000058,2.20299999999952,3,1618182144,"maximum cumulative historical worker elapsed, different run date; not controlled hardware benchmark"
+N2,F2_s20261022,95.10900000000038,2.32799999999952,3,1634365440,"maximum cumulative historical worker elapsed, different run date; not controlled hardware benchmark"
+N2,F3_s20261021,55.54700000000048,11.125,15,1562898432,"maximum cumulative historical worker elapsed, different run date; not controlled hardware benchmark"
+N2,F3_s20261022,52.17200000000048,11.07799999999952,15,1559080960,"maximum cumulative historical worker elapsed, different run date; not controlled hardware benchmark"
+N2,F4_s20261021,87.17200000000048,4.734000000000378,6,1594761216,"maximum cumulative historical worker elapsed, different run date; not controlled hardware benchmark"
+N2,F4_s20261022,86.03099999999904,4.54700000000048,6,1617006592,"maximum cumulative historical worker elapsed, different run date; not controlled hardware benchmark"
+N2,F5_s20261021,87.09300000000076,4.70299999999952,6,1598218240,"maximum cumulative historical worker elapsed, different run date; not controlled hardware benchmark"
+N2,F5_s20261022,86.07799999999952,4.42200000000048,6,1611063296,"maximum cumulative historical worker elapsed, different run date; not controlled hardware benchmark"

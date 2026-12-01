@@ -1,0 +1,8 @@
+{
+  "workspace": "./fresh_full_compute_workspace",
+  "ansys_executable": "",
+  "historical_paths_and_seals_resolved": false,
+  "scientific_protocol_unchanged": false,
+  "commands": {},
+  "note": "Safe intentionally unconfigured Level2 template. Use the source catalog and original stage contracts to configure commands in a fresh writable replica. Do not point it at preserved solved workspaces. This release did not run new FE, training or inference."
+}

@@ -1,0 +1,79 @@
+source_id,label,classification,availability,scope
+C02-V1-S355-AW,Processed original front XYZ and original point IDs,DOCUMENTED_MEASURED_GEOMETRY,available,Publisher-processed surface; raw registration unresolved; not physical toe-coordinate validation
+C02-V1-S355-AW,Published per-notch radius/angle averages,DOCUMENTED_MEASURED_GEOMETRY,4 documentary rows,Derived scan descriptors averaged along notches; no XYZ trajectory or point-ID map; not independently validated radius
+C02-V1-S355-AW,Original qualified 0/1/2 region labels,EXISTING_GEOMETRY_DERIVED_PROXY,available,Parent-plane-normal relief >=0.5mm plus <=2mm XY collar; not toe truth
+C02-V1-S355-AW,Phase5C algorithmic trajectory,EXISTING_GEOMETRY_DERIVED_PROXY,available as unreviewed operational candidate,No independent expert labels or qualified mechanical-coordinate registration; not used as physical toe truth
+C02-V1-S355-AW,Independently documented measured toe trajectory in qualified FE frame,NOT_AVAILABLE,not established,No curve with authenticated point IDs and measurement/registration uncertainty was found
+C02-V1-S355-AW,New retrospective toe trajectory,NOT_AVAILABLE,not constructed,Stress peaks and height contours were not promoted into toe labels
+G08-V1-S355-AW,Processed original front XYZ and original point IDs,DOCUMENTED_MEASURED_GEOMETRY,available,Publisher-processed surface; raw registration unresolved; not physical toe-coordinate validation
+G08-V1-S355-AW,Published per-notch radius/angle averages,DOCUMENTED_MEASURED_GEOMETRY,4 documentary rows,Derived scan descriptors averaged along notches; no XYZ trajectory or point-ID map; not independently validated radius
+G08-V1-S355-AW,Original qualified 0/1/2 region labels,EXISTING_GEOMETRY_DERIVED_PROXY,available,Parent-plane-normal relief >=0.5mm plus <=2mm XY collar; not toe truth
+G08-V1-S355-AW,Phase5C algorithmic trajectory,NOT_AVAILABLE,not present in inspected registry,No independent expert labels or qualified mechanical-coordinate registration; not used as physical toe truth
+G08-V1-S355-AW,Independently documented measured toe trajectory in qualified FE frame,NOT_AVAILABLE,not established,No curve with authenticated point IDs and measurement/registration uncertainty was found
+G08-V1-S355-AW,New retrospective toe trajectory,NOT_AVAILABLE,not constructed,Stress peaks and height contours were not promoted into toe labels
+X10-V1-S355-AW,Processed original front XYZ and original point IDs,DOCUMENTED_MEASURED_GEOMETRY,available,Publisher-processed surface; raw registration unresolved; not physical toe-coordinate validation
+X10-V1-S355-AW,Published per-notch radius/angle averages,DOCUMENTED_MEASURED_GEOMETRY,4 documentary rows,Derived scan descriptors averaged along notches; no XYZ trajectory or point-ID map; not independently validated radius
+X10-V1-S355-AW,Original qualified 0/1/2 region labels,EXISTING_GEOMETRY_DERIVED_PROXY,available,Parent-plane-normal relief >=0.5mm plus <=2mm XY collar; not toe truth
+X10-V1-S355-AW,Phase5C algorithmic trajectory,NOT_AVAILABLE,not present in inspected registry,No independent expert labels or qualified mechanical-coordinate registration; not used as physical toe truth
+X10-V1-S355-AW,Independently documented measured toe trajectory in qualified FE frame,NOT_AVAILABLE,not established,No curve with authenticated point IDs and measurement/registration uncertainty was found
+X10-V1-S355-AW,New retrospective toe trajectory,NOT_AVAILABLE,not constructed,Stress peaks and height contours were not promoted into toe labels
+X23-V1-S355-AW,Processed original front XYZ and original point IDs,DOCUMENTED_MEASURED_GEOMETRY,available,Publisher-processed surface; raw registration unresolved; not physical toe-coordinate validation
+X23-V1-S355-AW,Published per-notch radius/angle averages,DOCUMENTED_MEASURED_GEOMETRY,8 documentary rows,Derived scan descriptors averaged along notches; no XYZ trajectory or point-ID map; not independently validated radius
+X23-V1-S355-AW,Original qualified 0/1/2 region labels,EXISTING_GEOMETRY_DERIVED_PROXY,available,Parent-plane-normal relief >=0.5mm plus <=2mm XY collar; not toe truth
+X23-V1-S355-AW,Phase5C algorithmic trajectory,NOT_AVAILABLE,not present in inspected registry,No independent expert labels or qualified mechanical-coordinate registration; not used as physical toe truth
+X23-V1-S355-AW,Independently documented measured toe trajectory in qualified FE frame,NOT_AVAILABLE,not established,No curve with authenticated point IDs and measurement/registration uncertainty was found
+X23-V1-S355-AW,New retrospective toe trajectory,NOT_AVAILABLE,not constructed,Stress peaks and height contours were not promoted into toe labels
+G25-V1-S355-AW,Processed original front XYZ and original point IDs,DOCUMENTED_MEASURED_GEOMETRY,available,Publisher-processed surface; raw registration unresolved; not physical toe-coordinate validation
+G25-V1-S355-AW,Published per-notch radius/angle averages,DOCUMENTED_MEASURED_GEOMETRY,4 documentary rows,Derived scan descriptors averaged along notches; no XYZ trajectory or point-ID map; not independently validated radius
+G25-V1-S355-AW,Original qualified 0/1/2 region labels,EXISTING_GEOMETRY_DERIVED_PROXY,available,Parent-plane-normal relief >=0.5mm plus <=2mm XY collar; not toe truth
+G25-V1-S355-AW,Phase5C algorithmic trajectory,NOT_AVAILABLE,not present in inspected registry,No independent expert labels or qualified mechanical-coordinate registration; not used as physical toe truth
+G25-V1-S355-AW,Independently documented measured toe trajectory in qualified FE frame,NOT_AVAILABLE,not established,No curve with authenticated point IDs and measurement/registration uncertainty was found
+G25-V1-S355-AW,New retrospective toe trajectory,NOT_AVAILABLE,not constructed,Stress peaks and height contours were not promoted into toe labels
+C05-V1-S355-AW,Processed original front XYZ and original point IDs,DOCUMENTED_MEASURED_GEOMETRY,available,Publisher-processed surface; raw registration unresolved; not physical toe-coordinate validation
+C05-V1-S355-AW,Published per-notch radius/angle averages,DOCUMENTED_MEASURED_GEOMETRY,4 documentary rows,Derived scan descriptors averaged along notches; no XYZ trajectory or point-ID map; not independently validated radius
+C05-V1-S355-AW,Original qualified 0/1/2 region labels,EXISTING_GEOMETRY_DERIVED_PROXY,available,Parent-plane-normal relief >=0.5mm plus <=2mm XY collar; not toe truth
+C05-V1-S355-AW,Phase5C algorithmic trajectory,NOT_AVAILABLE,not present in inspected registry,No independent expert labels or qualified mechanical-coordinate registration; not used as physical toe truth
+C05-V1-S355-AW,Independently documented measured toe trajectory in qualified FE frame,NOT_AVAILABLE,not established,No curve with authenticated point IDs and measurement/registration uncertainty was found
+C05-V1-S355-AW,New retrospective toe trajectory,NOT_AVAILABLE,not constructed,Stress peaks and height contours were not promoted into toe labels
+G04-V1-S355-AW,Processed original front XYZ and original point IDs,DOCUMENTED_MEASURED_GEOMETRY,available,Publisher-processed surface; raw registration unresolved; not physical toe-coordinate validation
+G04-V1-S355-AW,Published per-notch radius/angle averages,DOCUMENTED_MEASURED_GEOMETRY,4 documentary rows,Derived scan descriptors averaged along notches; no XYZ trajectory or point-ID map; not independently validated radius
+G04-V1-S355-AW,Original qualified 0/1/2 region labels,EXISTING_GEOMETRY_DERIVED_PROXY,available,Parent-plane-normal relief >=0.5mm plus <=2mm XY collar; not toe truth
+G04-V1-S355-AW,Phase5C algorithmic trajectory,NOT_AVAILABLE,not present in inspected registry,No independent expert labels or qualified mechanical-coordinate registration; not used as physical toe truth
+G04-V1-S355-AW,Independently documented measured toe trajectory in qualified FE frame,NOT_AVAILABLE,not established,No curve with authenticated point IDs and measurement/registration uncertainty was found
+G04-V1-S355-AW,New retrospective toe trajectory,NOT_AVAILABLE,not constructed,Stress peaks and height contours were not promoted into toe labels
+E21-V1-S355-AW,Processed original front XYZ and original point IDs,DOCUMENTED_MEASURED_GEOMETRY,available,Publisher-processed surface; raw registration unresolved; not physical toe-coordinate validation
+E21-V1-S355-AW,Published per-notch radius/angle averages,DOCUMENTED_MEASURED_GEOMETRY,4 documentary rows,Derived scan descriptors averaged along notches; no XYZ trajectory or point-ID map; not independently validated radius
+E21-V1-S355-AW,Original qualified 0/1/2 region labels,EXISTING_GEOMETRY_DERIVED_PROXY,available,Parent-plane-normal relief >=0.5mm plus <=2mm XY collar; not toe truth
+E21-V1-S355-AW,Phase5C algorithmic trajectory,NOT_AVAILABLE,not present in inspected registry,No independent expert labels or qualified mechanical-coordinate registration; not used as physical toe truth
+E21-V1-S355-AW,Independently documented measured toe trajectory in qualified FE frame,NOT_AVAILABLE,not established,No curve with authenticated point IDs and measurement/registration uncertainty was found
+E21-V1-S355-AW,New retrospective toe trajectory,NOT_AVAILABLE,not constructed,Stress peaks and height contours were not promoted into toe labels
+H12-V1-S355-AW,Processed original front XYZ and original point IDs,DOCUMENTED_MEASURED_GEOMETRY,available,Publisher-processed surface; raw registration unresolved; not physical toe-coordinate validation
+H12-V1-S355-AW,Published per-notch radius/angle averages,DOCUMENTED_MEASURED_GEOMETRY,4 documentary rows,Derived scan descriptors averaged along notches; no XYZ trajectory or point-ID map; not independently validated radius
+H12-V1-S355-AW,Original qualified 0/1/2 region labels,EXISTING_GEOMETRY_DERIVED_PROXY,available,Parent-plane-normal relief >=0.5mm plus <=2mm XY collar; not toe truth
+H12-V1-S355-AW,Phase5C algorithmic trajectory,NOT_AVAILABLE,not present in inspected registry,No independent expert labels or qualified mechanical-coordinate registration; not used as physical toe truth
+H12-V1-S355-AW,Independently documented measured toe trajectory in qualified FE frame,NOT_AVAILABLE,not established,No curve with authenticated point IDs and measurement/registration uncertainty was found
+H12-V1-S355-AW,New retrospective toe trajectory,NOT_AVAILABLE,not constructed,Stress peaks and height contours were not promoted into toe labels
+C16-V1-S355-AW,Processed original front XYZ and original point IDs,DOCUMENTED_MEASURED_GEOMETRY,available,Publisher-processed surface; raw registration unresolved; not physical toe-coordinate validation
+C16-V1-S355-AW,Published per-notch radius/angle averages,DOCUMENTED_MEASURED_GEOMETRY,4 documentary rows,Derived scan descriptors averaged along notches; no XYZ trajectory or point-ID map; not independently validated radius
+C16-V1-S355-AW,Original qualified 0/1/2 region labels,EXISTING_GEOMETRY_DERIVED_PROXY,available,Parent-plane-normal relief >=0.5mm plus <=2mm XY collar; not toe truth
+C16-V1-S355-AW,Phase5C algorithmic trajectory,NOT_AVAILABLE,not present in inspected registry,No independent expert labels or qualified mechanical-coordinate registration; not used as physical toe truth
+C16-V1-S355-AW,Independently documented measured toe trajectory in qualified FE frame,NOT_AVAILABLE,not established,No curve with authenticated point IDs and measurement/registration uncertainty was found
+C16-V1-S355-AW,New retrospective toe trajectory,NOT_AVAILABLE,not constructed,Stress peaks and height contours were not promoted into toe labels
+H19-V1-S355-AW,Processed original front XYZ and original point IDs,DOCUMENTED_MEASURED_GEOMETRY,available,Publisher-processed surface; raw registration unresolved; not physical toe-coordinate validation
+H19-V1-S355-AW,Published per-notch radius/angle averages,DOCUMENTED_MEASURED_GEOMETRY,4 documentary rows,Derived scan descriptors averaged along notches; no XYZ trajectory or point-ID map; not independently validated radius
+H19-V1-S355-AW,Original qualified 0/1/2 region labels,EXISTING_GEOMETRY_DERIVED_PROXY,available,Parent-plane-normal relief >=0.5mm plus <=2mm XY collar; not toe truth
+H19-V1-S355-AW,Phase5C algorithmic trajectory,NOT_AVAILABLE,not present in inspected registry,No independent expert labels or qualified mechanical-coordinate registration; not used as physical toe truth
+H19-V1-S355-AW,Independently documented measured toe trajectory in qualified FE frame,NOT_AVAILABLE,not established,No curve with authenticated point IDs and measurement/registration uncertainty was found
+H19-V1-S355-AW,New retrospective toe trajectory,NOT_AVAILABLE,not constructed,Stress peaks and height contours were not promoted into toe labels
+G16-V1-S355-AW,Processed original front XYZ and original point IDs,DOCUMENTED_MEASURED_GEOMETRY,available,Publisher-processed surface; raw registration unresolved; not physical toe-coordinate validation
+G16-V1-S355-AW,Published per-notch radius/angle averages,DOCUMENTED_MEASURED_GEOMETRY,4 documentary rows,Derived scan descriptors averaged along notches; no XYZ trajectory or point-ID map; not independently validated radius
+G16-V1-S355-AW,Original qualified 0/1/2 region labels,EXISTING_GEOMETRY_DERIVED_PROXY,available,Parent-plane-normal relief >=0.5mm plus <=2mm XY collar; not toe truth
+G16-V1-S355-AW,Phase5C algorithmic trajectory,NOT_AVAILABLE,not present in inspected registry,No independent expert labels or qualified mechanical-coordinate registration; not used as physical toe truth
+G16-V1-S355-AW,Independently documented measured toe trajectory in qualified FE frame,NOT_AVAILABLE,not established,No curve with authenticated point IDs and measurement/registration uncertainty was found
+G16-V1-S355-AW,New retrospective toe trajectory,NOT_AVAILABLE,not constructed,Stress peaks and height contours were not promoted into toe labels
+G07-V1-S355-AW,Processed original front XYZ and original point IDs,DOCUMENTED_MEASURED_GEOMETRY,available,Publisher-processed surface; raw registration unresolved; not physical toe-coordinate validation
+G07-V1-S355-AW,Published per-notch radius/angle averages,DOCUMENTED_MEASURED_GEOMETRY,4 documentary rows,Derived scan descriptors averaged along notches; no XYZ trajectory or point-ID map; not independently validated radius
+G07-V1-S355-AW,Original qualified 0/1/2 region labels,EXISTING_GEOMETRY_DERIVED_PROXY,available,Parent-plane-normal relief >=0.5mm plus <=2mm XY collar; not toe truth
+G07-V1-S355-AW,Phase5C algorithmic trajectory,NOT_AVAILABLE,not present in inspected registry,No independent expert labels or qualified mechanical-coordinate registration; not used as physical toe truth
+G07-V1-S355-AW,Independently documented measured toe trajectory in qualified FE frame,NOT_AVAILABLE,not established,No curve with authenticated point IDs and measurement/registration uncertainty was found
+G07-V1-S355-AW,New retrospective toe trajectory,NOT_AVAILABLE,not constructed,Stress peaks and height contours were not promoted into toe labels

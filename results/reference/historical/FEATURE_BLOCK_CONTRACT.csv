@@ -1,0 +1,4 @@
+block,channels,meaning
+A,0;1;2,visible-domain centering
+B,6;7;8;18,"visible-domain spans, including duplicated Z span"
+C,16;17,visible-domain normal XY standard deviations

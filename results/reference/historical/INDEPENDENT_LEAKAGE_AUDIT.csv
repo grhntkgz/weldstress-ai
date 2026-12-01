@@ -1,0 +1,16 @@
+model,run,actual_batches,train_sources,heldout_sources,plate_overlap,source_overlap,query_RNG_replayed,initial_random_state_matches_frozen_seed,passed
+N3,F1_s20261021,800,10,3,0,0,True,True,True
+N3,F1_s20261022,800,10,3,0,0,True,True,True
+N3,F2_s20261021,960,12,1,0,0,True,True,True
+N3,F2_s20261022,960,12,1,0,0,True,True,True
+N3,F3_s20261021,640,8,5,0,0,True,True,True
+N3,F3_s20261022,640,8,5,0,0,True,True,True
+N3,F4_s20261021,880,11,2,0,0,True,True,True
+N3,F4_s20261022,880,11,2,0,0,True,True,True
+N3,F5_s20261021,880,11,2,0,0,True,True,True
+N3,F5_s20261022,880,11,2,0,0,True,True,True
+B2_GEOMETRY_XGBOOST,F1,1,10,3,0,0,True,NA tree model,True
+B2_GEOMETRY_XGBOOST,F2,1,12,1,0,0,True,NA tree model,True
+B2_GEOMETRY_XGBOOST,F3,1,8,5,0,0,True,NA tree model,True
+B2_GEOMETRY_XGBOOST,F4,1,11,2,0,0,True,NA tree model,True
+B2_GEOMETRY_XGBOOST,F5,1,11,2,0,0,True,NA tree model,True

@@ -1,0 +1,9 @@
+cell,A,B,C,context,oracle_diagnostic_only
+F000,0,0,0,X50;X43,False
+F100,1,0,0,X50;X43,True
+F010,0,1,0,X50;X43,True
+F001,0,0,1,X50;X43,True
+F110,1,1,0,X50;X43,True
+F101,1,0,1,X50;X43,True
+F011,0,1,1,X50;X43,True
+F111,1,1,1,X50;X43,True

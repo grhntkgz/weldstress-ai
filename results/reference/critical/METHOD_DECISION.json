@@ -1,0 +1,16 @@
+{
+  "UTC": "2026-11-30T17:29:05.083702+00:00",
+  "candidate": "N3-C",
+  "joint_rule_passed": false,
+  "criteria_passed": 16,
+  "criteria_total": 26,
+  "decision": "JOINT_IMPROVEMENT_NOT_SUPPORTED",
+  "no_posthoc_model_switch": true,
+  "independent_generalization_validation": false,
+  "physical_stress_validation": false,
+  "new_fits": 20,
+  "new_prediction_fields": 312,
+  "source_metrics": 728,
+  "independent_scalar_cases": 20,
+  "no_ANSYS": true
+}

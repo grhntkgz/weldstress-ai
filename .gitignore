@@ -12,3 +12,26 @@ __pycache__/
 research-source/
 derived-data/
 verification-result.json
+# New release hygiene; historical tracked archives remain unchanged.
+data/artifacts/
+data/downloads/
+results/reproduced/
+results/*_local/
+.clean_env/
+clean_env/
+.tmp/
+*.part
+*.npz
+*.npy
+*.pt
+*.pth
+*.ubj
+*.exe
+*.dll
+*.pyd
+*.docx
+*.doc
+*.pdf
+*.zip
+!release/*.json
+!release/*.csv

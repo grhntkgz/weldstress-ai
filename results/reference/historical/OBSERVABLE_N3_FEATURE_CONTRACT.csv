@@ -1,0 +1,20 @@
+channel,name,formula,units,support,hidden_full_geometry,target_derived
+0,query_anchor_X,(X-query-plan center X)/60,dimensionless,"current visible measured surface, frozen geometric query plan and documented canonical loading frame",False,False
+1,query_anchor_Y,(Y-query-plan center Y)/60,dimensionless,"current visible measured surface, frozen geometric query plan and documented canonical loading frame",False,False
+2,local_anchor_Z,(Z-nearest visible anchor Z)/60,dimensionless,"current visible measured surface, frozen geometric query plan and documented canonical loading frame",False,False
+3,normal_X,visible normal oriented positive canonical Z,dimensionless,"current visible measured surface, frozen geometric query plan and documented canonical loading frame",False,False
+4,normal_Y,visible normal oriented positive canonical Z,dimensionless,"current visible measured surface, frozen geometric query plan and documented canonical loading frame",False,False
+5,normal_Z,visible normal oriented positive canonical Z,dimensionless,"current visible measured surface, frozen geometric query plan and documented canonical loading frame",False,False
+6,local_span_X,ptp visible16neighbor X/60,dimensionless,"current visible measured surface, frozen geometric query plan and documented canonical loading frame",False,False
+7,local_span_Y,ptp visible16neighbor Y/60,dimensionless,"current visible measured surface, frozen geometric query plan and documented canonical loading frame",False,False
+8,local_span_Z,ptp visible16neighbor Z/60,dimensionless,"current visible measured surface, frozen geometric query plan and documented canonical loading frame",False,False
+9,load_X,1,dimensionless,"current visible measured surface, frozen geometric query plan and documented canonical loading frame",False,False
+10,load_Y,0,dimensionless,"current visible measured surface, frozen geometric query plan and documented canonical loading frame",False,False
+11,load_Z,0,dimensionless,"current visible measured surface, frozen geometric query plan and documented canonical loading frame",False,False
+12,front_tag,0,dimensionless,"current visible measured surface, frozen geometric query plan and documented canonical loading frame",False,False
+13,height_relief,Z query-mean visible16neighbor Z,mm,"current visible measured surface, frozen geometric query plan and documented canonical loading frame",False,False
+14,normal_variation,norm(normal query-mean visible16neighbor normal),dimensionless,"current visible measured surface, frozen geometric query plan and documented canonical loading frame",False,False
+15,incident_area,log1p(visible triangle incident area / 1mm2),dimensionless,"current visible measured surface, frozen geometric query plan and documented canonical loading frame",False,False
+16,local_normal_std_X,population std visible16neighbor normal X,dimensionless,"current visible measured surface, frozen geometric query plan and documented canonical loading frame",False,False
+17,local_normal_std_Y,population std visible16neighbor normal Y,dimensionless,"current visible measured surface, frozen geometric query plan and documented canonical loading frame",False,False
+18,local_Z_std,population std visible16neighbor Z /60,dimensionless,"current visible measured surface, frozen geometric query plan and documented canonical loading frame",False,False

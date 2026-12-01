@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "canonical_fields": 299,
+  "rank_rows": 1196,
+  "common_rows": 897,
+  "geometry_rows": 78,
+  "checks": 15064,
+  "failures": 0,
+  "new_predictions": false,
+  "new_training": false,
+  "new_FEA": false
+}

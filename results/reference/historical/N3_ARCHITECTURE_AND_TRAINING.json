@@ -1,0 +1,43 @@
+{
+  "model": "N3_OBSERVABLE_GEOMETRY_PT",
+  "architecture": "SurfacePT S1",
+  "parameters": 7228,
+  "width": 24,
+  "blocks": 1,
+  "features": 19,
+  "context_points": 4096,
+  "neighbors_per_scale": 16,
+  "scales": "historical nearest16,1mm,3mm",
+  "seeds": [
+    20261021,
+    20261022
+  ],
+  "folds": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5"
+  ],
+  "epochs": 80,
+  "optimizer": "AdamW",
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "scheduler": "CosineAnnealingLR",
+  "eta_min": 1e-05,
+  "gradient_clip_norm": 1,
+  "queries_per_source_epoch": 512,
+  "target_normalization_MPa": 100,
+  "context_probabilities": {
+    "FULL": 0.3333333333333333,
+    "X50": 0.3333333333333333,
+    "X43": 0.3333333333333333
+  },
+  "checkpoint_policy": "final epoch80 only",
+  "initialization": "random from scratch",
+  "source_step_weight": "n_train_sources/(4*n_sources_on_training_plate)",
+  "query_sampling": "original area CDF with replacement",
+  "architecture_change": false,
+  "dryrun": "one backward finite-gradient check; ZERO optimizer steps; discarded random model",
+  "maximum_fits": 10
+}

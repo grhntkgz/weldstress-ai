@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "saved_fields_scored": 1911,
+  "factorial_included": true,
+  "checks": 4598,
+  "failures": 0,
+  "mesh_qualified": 13,
+  "new_training": false,
+  "new_inference": false,
+  "new_FEA": false
+}

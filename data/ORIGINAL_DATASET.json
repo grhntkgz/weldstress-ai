@@ -1,0 +1,14 @@
+{
+  "creator": "Christian Dänekas",
+  "year": 2025,
+  "title": "Research Data on Fatigue Tests of As-Welded, Deep-Rolled, and HFMI-Treated Joints",
+  "version": "1.0",
+  "publisher": "LUIS",
+  "DOI": "10.25835/0dojws6u",
+  "url": "https://data.uni-hannover.de/dataset/research-data-repository-deep-rolling",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "publisher_metadata_checked": "2026-12-01",
+  "raw_data_mirrored": false,
+  "scope": "The article uses thirteen publisher-processed as-welded S355 fronts. FE stresses in this repository are derived numerical fields, not the publisher's independently measured stresses."
+}
