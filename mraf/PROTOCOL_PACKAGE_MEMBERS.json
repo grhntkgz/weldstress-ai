@@ -1,6 +1,6 @@
 {
   "asset": "mraf-protocol-supplement-and-reuse-v2.zip",
-  "asset_SHA256": "bbb05febba025e461fbb8de050cb0eab7c85b598a5f5e2b66c568a70164c311c",
+  "asset_SHA256": "c1eee2556431e1762443d921cb06db28c8404335d97980935290086d112f7508",
   "files": [
     {
       "member": "mraf/documentation/CLAIM_TO_EVIDENCE_TRACEABILITY.csv",
@@ -589,8 +589,8 @@
     },
     {
       "member": "REPRODUCIBILITY.md",
-      "SHA256": "d53ce99fd1a8e0787777e20a6dc6561b5e568600f1af89bada362e8cd03a4ba6",
-      "bytes": 3579
+      "SHA256": "9b13a0287ea1637270dc9d572af96350996ec2b7df3367ea2ff9482ced005c36",
+      "bytes": 4521
     },
     {
       "member": "CITATION.cff",

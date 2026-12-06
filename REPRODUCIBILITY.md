@@ -6,6 +6,25 @@ Use [the v2 release](https://github.com/grhntkgz/weldstress-ai/releases/tag/manu
 
 The research ZIP mirrors original project-relative paths under `welding/`. Native DB/RST archives are optional for table/prediction inspection but necessary for independent native-result inspection. Supplementary CSVs retain complete precision and all adverse rows. Forty-four DB/RST files bind the 22 newly relevant FE cases; separately bound baseline dependencies are also included or referenced.
 
+## Install the saved-field assessor
+
+From the checked-out repository root, create an isolated environment:
+
+```text
+python -m venv .venv
+```
+
+On Windows:
+
+```text
+.venv\Scripts\python -m pip install numpy==2.2.6
+.venv\Scripts\python mraf/tools/mraf_saved_fields.py --input mraf/examples/saved_C02_B0_SITE0_primary.npz --output assessment.json
+```
+
+On Linux/macOS, use `.venv/bin/python` in both commands. NumPy 2.2.6 is the version used for the clean saved-field CLI check. This installation is sufficient for saved-field assessment; it does not install ANSYS or a training environment.
+
+The output JSON contains the declared regularization, query count, absolute-field metrics, available response metrics and the endpoints that remain unassessed. Compare the example with `mraf/examples/expected_assessment.json`, allowing the recorded 1e-12 floating-point tolerance. A metric table is not an overall MRAF qualification.
+
 ## Assess compatible saved fields
 
 `mraf/tools/mraf_saved_fields.py` extracts the unchanged verified metric functions from the original bounded scoring implementation. It validates array shape, finite values, positive areas, unique identities and required masks. Supply an NPZ with one common material-point order:
