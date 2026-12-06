@@ -1,0 +1,72 @@
+{
+  "status": "PASS_SAVED_FIELD_ADAPTER",
+  "source_hashes": [
+    {
+      "logical_path": "_mrglB_exec/C02/M2/SITE0_N010/SIGNED_FE_RESPONSE_FIELDS.npz",
+      "SHA256": "9925d32a24a0c9adb3284e4e761f441aca924dcb842bb3d171294e1fe04c2d7b"
+    },
+    {
+      "logical_path": "WeldScan-FEA/Q1_Extension/Mechanical_Relevance_Representation_Sensitivity/Mechanical_Relevance_Adaptive_Learning/13_bounded_mrgl/evaluation_float64/predictions/C02-V1-S355-AW/B0__FULL__NATIVE_CURRENT.npz",
+      "SHA256": "9e58891e8bac04815ab55ce96e94e0b8868b44e5a5b4b4b172b6105b5437e539"
+    },
+    {
+      "logical_path": "WeldScan-FEA/Q1_Extension/Mechanical_Relevance_Representation_Sensitivity/Mechanical_Relevance_Adaptive_Learning/13_bounded_mrgl/evaluation_float64/predictions/C02-V1-S355-AW/B0__SITE0__NATIVE_CURRENT.npz",
+      "SHA256": "7c7850105a68673a4fe64b958a65a88d9dd470a9fa4f1b691426dda8bfb9e637"
+    },
+    {
+      "logical_path": "WeldScan-FEA/Q1_Extension/Mechanical_Relevance_Representation_Sensitivity/Mechanical_Relevance_Adaptive_Learning/12_region_agnostic_execution/presolve/C02-V1-S355-AW_FROZEN_CRITICAL_MASKS.npz",
+      "SHA256": "a1b6bc58a8688adaa53228e48e3707434f0ca74fc7ce939e45bac6b63fea110b"
+    },
+    {
+      "logical_path": "WeldScan-FEA/Q1_Extension/Mechanical_Relevance_Representation_Sensitivity/Mechanical_Relevance_Adaptive_Learning/13_bounded_mrgl/evaluation_float64/metrics/G08-V1-S355-AW/RESPONSE_METRICS.csv",
+      "SHA256": "14465740bc25ed9d5ad9152f2ad71e14c7ab80f25406a6b2cda33a0a8ef94d2b"
+    },
+    {
+      "logical_path": "WeldScan-FEA/Q1_Extension/Mechanical_Relevance_Representation_Sensitivity/Mechanical_Relevance_Adaptive_Learning/13_bounded_mrgl/evaluation_float64/metrics/X10-V1-S355-AW/RESPONSE_METRICS.csv",
+      "SHA256": "fcab9e052779aa3d1f7dff7b78659f0dcad9f26d8507e83368a3096133467e50"
+    },
+    {
+      "logical_path": "WeldScan-FEA/Q1_Extension/Mechanical_Relevance_Representation_Sensitivity/Mechanical_Relevance_Adaptive_Learning/13_bounded_mrgl/evaluation_float64/metrics/C02-V1-S355-AW/RESPONSE_METRICS.csv",
+      "SHA256": "64d03e90a140ea340fafdc9986cb19b73519af99d915b32c0387e71af4cc807d"
+    },
+    {
+      "logical_path": "WeldScan-FEA/Q1_Extension/Mechanical_Relevance_Representation_Sensitivity/Mechanical_Relevance_Adaptive_Learning/12_region_agnostic_execution/independent/C02-V1-S355-AW/M1/SITE0_N010/INDEPENDENT_SIGNED_RESPONSE.npz",
+      "SHA256": "cda8aad5b905f389e508e6c8d21eae518e798c0e7dca4de5c4d47634730ea567"
+    },
+    {
+      "logical_path": "WeldScan-FEA/Q1_Extension/Mechanical_Relevance_Representation_Sensitivity/Mechanical_Relevance_Adaptive_Learning/12_region_agnostic_execution/independent/C02-V1-S355-AW/M2/SITE0_N010/INDEPENDENT_SIGNED_RESPONSE.npz",
+      "SHA256": "06adaa4da315a70aea16d8a0760c2b88dbc637a823cf15d3e57dd9a8a66b07ff"
+    },
+    {
+      "logical_path": "WeldScan-FEA/Q1_Extension/Mechanical_Relevance_Representation_Sensitivity/Mechanical_Relevance_Adaptive_Learning/12_region_agnostic_execution/presolve/C02-V1-S355-AW_M1_REUSED_NULL.npz",
+      "SHA256": "4ab896e9401d9179599c7263b64dd36fd8e14029729ad8b64f9615f66e1d47e2"
+    },
+    {
+      "logical_path": "WeldScan-FEA/Q1_Extension/Mechanical_Relevance_Representation_Sensitivity/Mechanical_Relevance_Adaptive_Learning/12_region_agnostic_execution/presolve/C02-V1-S355-AW_M2_REUSED_NULL.npz",
+      "SHA256": "147cac841d0f8e23012e61cdeb736cfc36d3cf614794c6256df67112bcf577a1"
+    }
+  ],
+  "example_SHA256": "2ebf048118211796c9520834f29f79fd840b0c122bc2376af9efc2cd6a67001a",
+  "verified_response_metrics": [
+    "response_L2",
+    "response_MAE_MPa",
+    "FE_response_RMS_MPa",
+    "predicted_response_RMS_MPa",
+    "magnitude_ratio",
+    "magnitude_relative_error",
+    "signed_mean_FE_MPa",
+    "signed_mean_predicted_MPa",
+    "spatial_correlation",
+    "signed_agreement",
+    "resolved_signed_area_fraction",
+    "numerical_FE_screen_norm",
+    "paired_software_screen_MPa",
+    "L2_lower_screen",
+    "L2_upper_screen"
+  ],
+  "tolerance": "rtol=atol=1e-12",
+  "exact_function_AST_match": true,
+  "FE_calls": 0,
+  "model_calls": 0,
+  "scope": "Software wiring against the existing reported row; no new scientific result"
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Beyond Stress Prediction Accuracy: Assessing Mechanical Relevance Learning in Deep Neural Networks Using High-Fidelity Scan-Derived Weld Models",
+  "version": "manuscript-v2.0.0",
+  "resource_type": "software/research data (author to select deposit type)",
+  "creators": [
+    {
+      "name": "Tokgöz, Gürhan",
+      "orcid": "0000-0002-3302-3992"
+    },
+    {
+      "name": "Avanoğlu Sıcacık, Eda",
+      "orcid": "0000-0003-4154-6758"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/grhntkgz/weldstress-ai/releases/tag/manuscript-v2.0.0",
+      "relation": "isIdenticalTo"
+    },
+    {
+      "identifier": "10.25835/0dojws6u",
+      "relation": "isDerivedFrom"
+    }
+  ],
+  "license_status": "Author software license not selected; upstream Hannover data CC BY 4.0",
+  "DOI_assigned": false
+}

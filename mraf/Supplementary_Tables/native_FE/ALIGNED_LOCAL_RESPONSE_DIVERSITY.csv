@@ -1,0 +1,16 @@
+source_A,case_A,source_B,case_B,relative_aligned_local_field_L2,aligned_local_correlation,window,statistical_independence_not_assumed
+C02-V1-S355-AW,SITE0_N010,C02-V1-S355-AW,SITE2_N010,0.07160152815581586,0.9974980246442954,"Fixed[-4,4]mmrelativeX/Y81x81,linearvisualdiagnosticnotnewFE/target",True
+C02-V1-S355-AW,SITE0_N010,X10-V1-S355-AW,SITE0_N010,0.31502052342670256,0.9923869021007654,"Fixed[-4,4]mmrelativeX/Y81x81,linearvisualdiagnosticnotnewFE/target",True
+C02-V1-S355-AW,SITE0_N010,X10-V1-S355-AW,SITE2_N010,0.2611041046632195,0.9858076517687043,"Fixed[-4,4]mmrelativeX/Y81x81,linearvisualdiagnosticnotnewFE/target",True
+C02-V1-S355-AW,SITE0_N010,G08-V1-S355-AW,SITE0_N010,0.3193583773459957,0.9700513999120094,"Fixed[-4,4]mmrelativeX/Y81x81,linearvisualdiagnosticnotnewFE/target",True
+C02-V1-S355-AW,SITE0_N010,G08-V1-S355-AW,SITE2_N010,0.296167846866749,0.9765488077580233,"Fixed[-4,4]mmrelativeX/Y81x81,linearvisualdiagnosticnotnewFE/target",True
+C02-V1-S355-AW,SITE2_N010,X10-V1-S355-AW,SITE0_N010,0.2975147141909307,0.9952815098154723,"Fixed[-4,4]mmrelativeX/Y81x81,linearvisualdiagnosticnotnewFE/target",True
+C02-V1-S355-AW,SITE2_N010,X10-V1-S355-AW,SITE2_N010,0.26220472116516197,0.983280556446964,"Fixed[-4,4]mmrelativeX/Y81x81,linearvisualdiagnosticnotnewFE/target",True
+C02-V1-S355-AW,SITE2_N010,G08-V1-S355-AW,SITE0_N010,0.30890814111189757,0.9707265112233107,"Fixed[-4,4]mmrelativeX/Y81x81,linearvisualdiagnosticnotnewFE/target",True
+C02-V1-S355-AW,SITE2_N010,G08-V1-S355-AW,SITE2_N010,0.28413452258642935,0.9774331451690639,"Fixed[-4,4]mmrelativeX/Y81x81,linearvisualdiagnosticnotnewFE/target",True
+X10-V1-S355-AW,SITE0_N010,X10-V1-S355-AW,SITE2_N010,0.270116414476639,0.982072031047219,"Fixed[-4,4]mmrelativeX/Y81x81,linearvisualdiagnosticnotnewFE/target",True
+X10-V1-S355-AW,SITE0_N010,G08-V1-S355-AW,SITE0_N010,0.3689204341921591,0.965687850759048,"Fixed[-4,4]mmrelativeX/Y81x81,linearvisualdiagnosticnotnewFE/target",True
+X10-V1-S355-AW,SITE0_N010,G08-V1-S355-AW,SITE2_N010,0.3402962289852277,0.9702670009028499,"Fixed[-4,4]mmrelativeX/Y81x81,linearvisualdiagnosticnotnewFE/target",True
+X10-V1-S355-AW,SITE2_N010,G08-V1-S355-AW,SITE0_N010,0.45001607117951387,0.9329432864569944,"Fixed[-4,4]mmrelativeX/Y81x81,linearvisualdiagnosticnotnewFE/target",True
+X10-V1-S355-AW,SITE2_N010,G08-V1-S355-AW,SITE2_N010,0.41372070626151425,0.9429292034477552,"Fixed[-4,4]mmrelativeX/Y81x81,linearvisualdiagnosticnotnewFE/target",True
+G08-V1-S355-AW,SITE0_N010,G08-V1-S355-AW,SITE2_N010,0.056781640541070905,0.9985045195219555,"Fixed[-4,4]mmrelativeX/Y81x81,linearvisualdiagnosticnotnewFE/target",True

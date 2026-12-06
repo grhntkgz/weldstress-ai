@@ -1,0 +1,385 @@
+{
+  "UTC": "2026-12-05T13:30:48.425521+00:00",
+  "files": [
+    {
+      "block": "frozen_independent",
+      "relative_path": "Supplementary_Tables/frozen_independent/INDEPENDENT_GEOMETRY_BINDING_CHECKS.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\07_independent\\INDEPENDENT_GEOMETRY_BINDING_CHECKS.csv",
+      "SHA256": "4dcaf48509abf214d5a541f9bd9acb2c5e721a91f3ea941d625f4b78e316883c",
+      "rows": 4
+    },
+    {
+      "block": "frozen_independent",
+      "relative_path": "Supplementary_Tables/frozen_independent/RECOMPUTED192_CRITICAL.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\07_independent\\RECOMPUTED192_CRITICAL.csv",
+      "SHA256": "8fe7b33b1d3188f1ebc2ee9d3f721eb1dcaef1da3c8ca27de70c879ffb859174",
+      "rows": 192
+    },
+    {
+      "block": "frozen_independent",
+      "relative_path": "Supplementary_Tables/frozen_independent/RECOMPUTED24_RANKS.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\07_independent\\RECOMPUTED24_RANKS.csv",
+      "SHA256": "2d867b16e9440e31b2dafce3cc6c76a325390b5d05d9b0eb48c50228992b3574",
+      "rows": 24
+    },
+    {
+      "block": "frozen_independent",
+      "relative_path": "Supplementary_Tables/frozen_independent/RECOMPUTED96_METRICS.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\07_independent\\RECOMPUTED96_METRICS.csv",
+      "SHA256": "6377c576b6c33c74dbd28b1c5ff070805d24a17d80de18bd4af8e0d1c6faf47f",
+      "rows": 96
+    },
+    {
+      "block": "frozen_independent",
+      "relative_path": "Supplementary_Tables/frozen_independent/SUPPLEMENTAL48_CONTEXT_CHECKS.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\07_independent\\SUPPLEMENTAL48_CONTEXT_CHECKS.csv",
+      "SHA256": "495b42796754ec6d28a45f897f95dfbd442f8c3c1b99f2084125f32572ffe6f1",
+      "rows": 48
+    },
+    {
+      "block": "frozen_synthesis",
+      "relative_path": "Supplementary_Tables/frozen_synthesis/ALL48_CONTEXT_ERROR_DECOMPOSITION.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\08_synthesis\\ALL48_CONTEXT_ERROR_DECOMPOSITION.csv",
+      "SHA256": "21396c0fdbb796349d81bd1077497f8f33266b2a7ec570c9130ca70825133c3c",
+      "rows": 48
+    },
+    {
+      "block": "frozen_synthesis",
+      "relative_path": "Supplementary_Tables/frozen_synthesis/ALL96_ABSOLUTE_RESPONSE_ERRORS.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\08_synthesis\\ALL96_ABSOLUTE_RESPONSE_ERRORS.csv",
+      "SHA256": "3c475b4e736bc816a64738b25619439bbc736e88868260338fb344ea4dfa1935",
+      "rows": 96
+    },
+    {
+      "block": "frozen_synthesis",
+      "relative_path": "Supplementary_Tables/frozen_synthesis/ALL96_ORDINARY_STRESS_ACCURACY_SUPPLEMENT.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\08_synthesis\\ALL96_ORDINARY_STRESS_ACCURACY_SUPPLEMENT.csv",
+      "SHA256": "bf45084faca41be8157f09b810e582940edc5fd373121aaf52db74dedf466f59",
+      "rows": 96
+    },
+    {
+      "block": "frozen_synthesis",
+      "relative_path": "Supplementary_Tables/frozen_synthesis/ARCHITECTURE_AND_CONTEXT_DECISION_TABLE.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\08_synthesis\\ARCHITECTURE_AND_CONTEXT_DECISION_TABLE.csv",
+      "SHA256": "2b95bb52c8c4b96e9939cad89d81d085be696b06ce40f45e36778308636133f5",
+      "rows": 12
+    },
+    {
+      "block": "frozen_synthesis",
+      "relative_path": "Supplementary_Tables/frozen_synthesis/ARCHITECTURE_FIGURE_VALUES.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\08_synthesis\\ARCHITECTURE_FIGURE_VALUES.csv",
+      "SHA256": "c7eafc6256eb9eadc21c9a1f64c8b2ff24981db0d90c3c5e0b23ee5bca46ac90",
+      "rows": 48
+    },
+    {
+      "block": "frozen_synthesis",
+      "relative_path": "Supplementary_Tables/frozen_synthesis/FINE24_CONTEXT_ERROR_DECOMPOSITION.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\08_synthesis\\FINE24_CONTEXT_ERROR_DECOMPOSITION.csv",
+      "SHA256": "1e946b5d5084f7ab9a0fb07ad4f664096d9ee490848c267bd61fb2e6b05f360d",
+      "rows": 24
+    },
+    {
+      "block": "frozen_synthesis",
+      "relative_path": "Supplementary_Tables/frozen_synthesis/GENUINE12_FINE_CONTEXT_CONTRASTS.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\08_synthesis\\GENUINE12_FINE_CONTEXT_CONTRASTS.csv",
+      "SHA256": "92cb9bac66ca53638e584032a1afa28da6e78e5c9d1dda67f0da83b9f47b0f48",
+      "rows": 12
+    },
+    {
+      "block": "native_FE",
+      "relative_path": "Supplementary_Tables/native_FE/ALIGNED_LOCAL_RESPONSE_DIVERSITY.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\12_region_agnostic_execution\\results\\ALIGNED_LOCAL_RESPONSE_DIVERSITY.csv",
+      "SHA256": "44cdf4a4039c5d5973fa86b5c934c6002010487898357c5ea0ca1e1fe0a3833a",
+      "rows": 15
+    },
+    {
+      "block": "native_FE",
+      "relative_path": "Supplementary_Tables/native_FE/ALL12_REGULARIZATION_CONTRASTS.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\12_region_agnostic_execution\\results\\ALL12_REGULARIZATION_CONTRASTS.csv",
+      "SHA256": "f536c551350bc3b199a2612c00a6dc4276cebdf29cbc1b274eb0af23aef3a561",
+      "rows": 12
+    },
+    {
+      "block": "native_FE",
+      "relative_path": "Supplementary_Tables/native_FE/ALL14_NATIVE_SOLUTIONS.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\12_region_agnostic_execution\\results\\ALL14_NATIVE_SOLUTIONS.csv",
+      "SHA256": "acf7be62d76fa1e53376de1e3404489d5426cd54c267d2a6f051d9d67e6c9e1a",
+      "rows": 14
+    },
+    {
+      "block": "native_FE",
+      "relative_path": "Supplementary_Tables/native_FE/ALL24_STRESS_RESPONSE_METRICS.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\12_region_agnostic_execution\\results\\ALL24_STRESS_RESPONSE_METRICS.csv",
+      "SHA256": "d373213ac13c6746709b5e75dcf5bb498be971de9b5a25f590ab9c324f8935cf",
+      "rows": 24
+    },
+    {
+      "block": "native_FE",
+      "relative_path": "Supplementary_Tables/native_FE/ALL48_CRITICAL_REGION_CHANGES.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\12_region_agnostic_execution\\results\\ALL48_CRITICAL_REGION_CHANGES.csv",
+      "SHA256": "bcf5094a45602f4ea533c6d5e0da6df7d37378d3c3f81ea3cf3bdd1ea4546167",
+      "rows": 48
+    },
+    {
+      "block": "native_FE",
+      "relative_path": "Supplementary_Tables/native_FE/CROSS_MESH_FOOTPRINT_AND_RESPONSE.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\12_region_agnostic_execution\\results\\CROSS_MESH_FOOTPRINT_AND_RESPONSE.csv",
+      "SHA256": "a5f21ec2e3d7fd20db12734aa0be647e570184e2c29dec052009aa70fedd59b5",
+      "rows": 6
+    },
+    {
+      "block": "native_FE",
+      "relative_path": "Supplementary_Tables/native_FE/CSV_ROUNDTRIP_CHECKS.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\12_region_agnostic_execution\\results\\CSV_ROUNDTRIP_CHECKS.csv",
+      "SHA256": "d815a9a644e1aa3501a911834fa50f604aa1ee9753f8484003c9959577fd20e4",
+      "rows": 12
+    },
+    {
+      "block": "native_FE",
+      "relative_path": "Supplementary_Tables/native_FE/GROUP_DISJOINT_DATA_FEASIBILITY.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\12_region_agnostic_execution\\results\\GROUP_DISJOINT_DATA_FEASIBILITY.csv",
+      "SHA256": "eca7826636b228919fa957d037c7bfc74b881b0141017441e227dcab321169d8",
+      "rows": 9
+    },
+    {
+      "block": "native_FE",
+      "relative_path": "Supplementary_Tables/native_FE/SIGNED_FE_FIELD_MANIFEST.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\12_region_agnostic_execution\\results\\SIGNED_FE_FIELD_MANIFEST.csv",
+      "SHA256": "050bf6a53e73c0ea01acbacee8547e541c943fc85096b1e5cc43978063dd7089",
+      "rows": 12
+    },
+    {
+      "block": "native_FE",
+      "relative_path": "Supplementary_Tables/native_FE/SIGNED_RESPONSE_EXTREMA_COORDINATES.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\12_region_agnostic_execution\\results\\SIGNED_RESPONSE_EXTREMA_COORDINATES.csv",
+      "SHA256": "90163118d83529da2a4d8c4021d28625b52ec27938632f2cd4beb6cb836aeecd",
+      "rows": 24
+    },
+    {
+      "block": "bounded_learning",
+      "relative_path": "Supplementary_Tables/bounded_learning/ALL156_RESPONSE_METRICS.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\evaluation_float64\\results_final\\ALL156_RESPONSE_METRICS.csv",
+      "SHA256": "fa92b4202049d5c9016f3e0accadb11897db0ae2723f0b2d5469c0f0aaab68e2",
+      "rows": 156
+    },
+    {
+      "block": "bounded_learning",
+      "relative_path": "Supplementary_Tables/bounded_learning/ALL24_OBSERVATION_METRICS.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\evaluation_float64\\results_final\\ALL24_OBSERVATION_METRICS.csv",
+      "SHA256": "4a4f504f11c58223f2f53c265435f8e0cb8597e746d8649282b5468f7f583e7a",
+      "rows": 24
+    },
+    {
+      "block": "bounded_learning",
+      "relative_path": "Supplementary_Tables/bounded_learning/ALL60_JOINT_GUARD_CHECKS.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\evaluation_float64\\results_final\\ALL60_JOINT_GUARD_CHECKS.csv",
+      "SHA256": "dafaa32eea43ed39db863966238bcd2cb0eec57238d021f8c7e8c1d4a61cf813",
+      "rows": 60
+    },
+    {
+      "block": "bounded_learning",
+      "relative_path": "Supplementary_Tables/bounded_learning/ALL72_CONTEXT_DECOMPOSITION.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\evaluation_float64\\results_final\\ALL72_CONTEXT_DECOMPOSITION.csv",
+      "SHA256": "510f663faeb0fa78c5f32a21b96409a460a0f45d125d368aa21c3e73c6d08431",
+      "rows": 72
+    },
+    {
+      "block": "bounded_learning",
+      "relative_path": "Supplementary_Tables/bounded_learning/ALL90_ORDINARY_STRESS_METRICS.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\evaluation_float64\\results_final\\ALL90_ORDINARY_STRESS_METRICS.csv",
+      "SHA256": "727916c608e5bfe3caceb9b19c6d2c636199aeaed5adba57bf1632f1b8ab3970",
+      "rows": 90
+    },
+    {
+      "block": "bounded_learning",
+      "relative_path": "Supplementary_Tables/bounded_learning/MODEL_SUMMARY.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\evaluation_float64\\results_final\\MODEL_SUMMARY.csv",
+      "SHA256": "24525405bbfd87d3a07e524216e1a35d8de958b418014815788aaeffb04e37dc",
+      "rows": 7
+    },
+    {
+      "block": "bounded_learning_independent",
+      "relative_path": "Supplementary_Tables/bounded_learning_independent/FINAL_ORIGINAL_Q99_SEMANTICS114.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\independent\\FINAL_ORIGINAL_Q99_SEMANTICS114.csv",
+      "SHA256": "203ad173488ca856c39a8a5859f97b2382f3ec295ec59ba0751d04e2b9b8b979",
+      "rows": 114
+    },
+    {
+      "block": "bounded_learning_independent",
+      "relative_path": "Supplementary_Tables/bounded_learning_independent/FINAL_VERIFIED_ALL156_RESPONSE_METRICS.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\independent\\FINAL_VERIFIED_ALL156_RESPONSE_METRICS.csv",
+      "SHA256": "e9418f790171664e6405a11cc5c1b6bafa9751692440aa88582be408f2b8222b",
+      "rows": 156
+    },
+    {
+      "block": "bounded_learning_independent",
+      "relative_path": "Supplementary_Tables/bounded_learning_independent/FINAL_VERIFIED_ALL24_OBSERVATION_METRICS.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\independent\\FINAL_VERIFIED_ALL24_OBSERVATION_METRICS.csv",
+      "SHA256": "b334d0b7007487e6cc39cc5c527e36c40ad29e22225b5de66404fbcef5cbf014",
+      "rows": 24
+    },
+    {
+      "block": "bounded_learning_independent",
+      "relative_path": "Supplementary_Tables/bounded_learning_independent/FINAL_VERIFIED_ALL60_JOINT_GUARD_CHECKS.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\independent\\FINAL_VERIFIED_ALL60_JOINT_GUARD_CHECKS.csv",
+      "SHA256": "9b776773f75116c020a4d3a37c2a8ff20e48dd1309c4fa6a2c4e2027ef83fe11",
+      "rows": 60
+    },
+    {
+      "block": "bounded_learning_independent",
+      "relative_path": "Supplementary_Tables/bounded_learning_independent/FINAL_VERIFIED_ALL72_CONTEXT_DECOMPOSITION.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\independent\\FINAL_VERIFIED_ALL72_CONTEXT_DECOMPOSITION.csv",
+      "SHA256": "8ef724896eb12a7c98fb35bcac1ea0c74abba0dfa76bb7fdf1fad005af012c92",
+      "rows": 72
+    },
+    {
+      "block": "bounded_learning_independent",
+      "relative_path": "Supplementary_Tables/bounded_learning_independent/FINAL_VERIFIED_ALL90_ORDINARY_STRESS_METRICS.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\independent\\FINAL_VERIFIED_ALL90_ORDINARY_STRESS_METRICS.csv",
+      "SHA256": "3a503b47bf93cec76e237f0117f5df00bd264bc8e4ded86ceb983d8cc6949c34",
+      "rows": 90
+    },
+    {
+      "block": "bounded_learning_independent",
+      "relative_path": "Supplementary_Tables/bounded_learning_independent/FINAL_VERIFIED_MODEL_SUMMARY.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\independent\\FINAL_VERIFIED_MODEL_SUMMARY.csv",
+      "SHA256": "202226b11873ebb67f6ecb28e14ac80b1ac69f25c0af3f7059b891bfd3124585",
+      "rows": 7
+    },
+    {
+      "block": "bounded_learning_independent",
+      "relative_path": "Supplementary_Tables/bounded_learning_independent/ORIGINAL_CRITERIA_ONLY_JOINT_GUARDS.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\independent\\ORIGINAL_CRITERIA_ONLY_JOINT_GUARDS.csv",
+      "SHA256": "423c721e927c1076b1173a119625183acd7ddbef006c928d2d1f421b2c3a6903",
+      "rows": 60
+    },
+    {
+      "block": "bounded_learning_independent",
+      "relative_path": "Supplementary_Tables/bounded_learning_independent/RECOMPUTED_ALL156_RESPONSE_METRICS.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\independent\\RECOMPUTED_ALL156_RESPONSE_METRICS.csv",
+      "SHA256": "e4d3889168319cefc30ddd2bf963620ec765177f38779140878bc5416e516287",
+      "rows": 156
+    },
+    {
+      "block": "bounded_learning_independent",
+      "relative_path": "Supplementary_Tables/bounded_learning_independent/RECOMPUTED_ALL24_OBSERVATION_METRICS.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\independent\\RECOMPUTED_ALL24_OBSERVATION_METRICS.csv",
+      "SHA256": "3f6aaaaa9e4fcaf2630e3d0c0b231c039f6be78ff647a764e0bb74a2526d8481",
+      "rows": 24
+    },
+    {
+      "block": "bounded_learning_independent",
+      "relative_path": "Supplementary_Tables/bounded_learning_independent/RECOMPUTED_ALL60_JOINT_GUARD_CHECKS.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\independent\\RECOMPUTED_ALL60_JOINT_GUARD_CHECKS.csv",
+      "SHA256": "9b776773f75116c020a4d3a37c2a8ff20e48dd1309c4fa6a2c4e2027ef83fe11",
+      "rows": 60
+    },
+    {
+      "block": "bounded_learning_independent",
+      "relative_path": "Supplementary_Tables/bounded_learning_independent/RECOMPUTED_ALL72_CONTEXT_DECOMPOSITION.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\independent\\RECOMPUTED_ALL72_CONTEXT_DECOMPOSITION.csv",
+      "SHA256": "8ef724896eb12a7c98fb35bcac1ea0c74abba0dfa76bb7fdf1fad005af012c92",
+      "rows": 72
+    },
+    {
+      "block": "bounded_learning_independent",
+      "relative_path": "Supplementary_Tables/bounded_learning_independent/RECOMPUTED_ALL90_ORDINARY_STRESS_METRICS.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\independent\\RECOMPUTED_ALL90_ORDINARY_STRESS_METRICS.csv",
+      "SHA256": "45c897388b2ae0f2a5abc5b9818ba872c99ef18bdd4feb29edd71f8b17c1c21c",
+      "rows": 90
+    },
+    {
+      "block": "template_residual",
+      "relative_path": "Supplementary_Tables/template_residual/ALL120_TEMPLATE_DOMAIN_ENERGY.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\14_geometry_specific_design\\ALL120_TEMPLATE_DOMAIN_ENERGY.csv",
+      "SHA256": "2b6c71dc278f78cb982dbfac956617a2a664730c704556919851709b99824549",
+      "rows": 120
+    },
+    {
+      "block": "template_residual",
+      "relative_path": "Supplementary_Tables/template_residual/ALL240_TEMPLATE_RESIDUAL_METRICS.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\14_geometry_specific_design\\ALL240_TEMPLATE_RESIDUAL_METRICS.csv",
+      "SHA256": "b38df9f40a7f36b5aa6956eb6cb00ab664603a00255686a86dd932cb80f9f106",
+      "rows": 240
+    },
+    {
+      "block": "template_residual",
+      "relative_path": "Supplementary_Tables/template_residual/OLD_PAIR_FAILURES_ADOPTED_UNCHANGED.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\14_geometry_specific_design\\OLD_PAIR_FAILURES_ADOPTED_UNCHANGED.csv",
+      "SHA256": "79e4e85c7d42ed1ec631475624514680d6ea5c1e43bac77157db54d212994e7f",
+      "rows": 26
+    },
+    {
+      "block": "template_residual",
+      "relative_path": "Supplementary_Tables/template_residual/POSITION_SOURCE_CONFOUNDING_RANK.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\14_geometry_specific_design\\POSITION_SOURCE_CONFOUNDING_RANK.csv",
+      "SHA256": "39c935a80dd3dff7c3f97d194ce1c0ac9fa4aa3e446690a781e2b17edaf598a2",
+      "rows": 3
+    },
+    {
+      "block": "template_residual",
+      "relative_path": "Supplementary_Tables/template_residual/PROSPECTIVE_GEOMETRY_ONLY_POSITIONS.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\14_geometry_specific_design\\PROSPECTIVE_GEOMETRY_ONLY_POSITIONS.csv",
+      "SHA256": "8acfcb32a1b4bda04d63ea89983a01dd12152752738a7debaee830b29326d3df",
+      "rows": 20
+    },
+    {
+      "block": "template_residual",
+      "relative_path": "Supplementary_Tables/template_residual/PROSPECTIVE_MAX54_FE_MATRIX_NOT_RELEASED.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\14_geometry_specific_design\\PROSPECTIVE_MAX54_FE_MATRIX_NOT_RELEASED.csv",
+      "SHA256": "417ef2f0e1f30951a865d8de05f30e3244d79454d6e17ef640220b54b97e169b",
+      "rows": 54
+    },
+    {
+      "block": "template_residual",
+      "relative_path": "Supplementary_Tables/template_residual/PROSPECTIVE_TEMPLATE_DOMAIN_FEASIBILITY.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\14_geometry_specific_design\\PROSPECTIVE_TEMPLATE_DOMAIN_FEASIBILITY.csv",
+      "SHA256": "69dad2a78c538b87dbdb73674b92b6238cc3ca07b15aa178abdcc8e2e4b6b3f4",
+      "rows": 20
+    },
+    {
+      "block": "template_residual",
+      "relative_path": "Supplementary_Tables/template_residual/PROSPECTIVE_TRAIN8_GEOMETRY_DESIGN.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\14_geometry_specific_design\\PROSPECTIVE_TRAIN8_GEOMETRY_DESIGN.csv",
+      "SHA256": "d541d51f07602c864a18ebf0db763f4b356d644954d1d14e3ecf6db59fc5b872",
+      "rows": 8
+    },
+    {
+      "block": "template_residual",
+      "relative_path": "Supplementary_Tables/template_residual/PROSPECTIVE_TRAIN_TEMPLATE_LIBRARY_DOMAINS.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\14_geometry_specific_design\\PROSPECTIVE_TRAIN_TEMPLATE_LIBRARY_DOMAINS.csv",
+      "SHA256": "10b436d2a3cadbd0f5c333cc4b20f5d0a37f9860cae038cca82a9590b1827e71",
+      "rows": 8
+    },
+    {
+      "block": "template_residual",
+      "relative_path": "Supplementary_Tables/template_residual/SELECTED_CORE14_PLUS24_MATRIX_NOT_RELEASED.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\14_geometry_specific_design\\SELECTED_CORE14_PLUS24_MATRIX_NOT_RELEASED.csv",
+      "SHA256": "d1930eb022494a5fa97952a8efb32d85575685be7bfa239a49a61f0abefff652",
+      "rows": 38
+    },
+    {
+      "block": "template_residual",
+      "relative_path": "Supplementary_Tables/template_residual/SELECTED_CORE_TEMPLATE_DOMAIN_FEASIBILITY.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\14_geometry_specific_design\\SELECTED_CORE_TEMPLATE_DOMAIN_FEASIBILITY.csv",
+      "SHA256": "e2f3fd883fe5295fa520b9d1cbea5ef5f4ed153e78f811ec0ec2fbe44c6c9f59",
+      "rows": 12
+    },
+    {
+      "block": "template_residual",
+      "relative_path": "Supplementary_Tables/template_residual/SELECTED_MINIMUM_CORE_POSITIONS.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\14_geometry_specific_design\\SELECTED_MINIMUM_CORE_POSITIONS.csv",
+      "SHA256": "362495e905cf713ff5a2cae4a321112ceee4279869ea77f36c0d24336ab0f747",
+      "rows": 12
+    },
+    {
+      "block": "template_residual",
+      "relative_path": "Supplementary_Tables/template_residual/SIX_PATCH_GEOMETRY_DESCRIPTORS.csv",
+      "source": "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\14_geometry_specific_design\\SIX_PATCH_GEOMETRY_DESCRIPTORS.csv",
+      "SHA256": "f06afd9ee3185054a3833fba37cb94bc3ef512647389ee6ef4bbff7d43fd8e2a",
+      "rows": 6
+    }
+  ],
+  "scientific_recalculation": false,
+  "note": "Exact copies of existing canonical result/verification CSVs. Initial seven printed tables reproduce all770rows in selected columns; attachments retain every original column."
+}

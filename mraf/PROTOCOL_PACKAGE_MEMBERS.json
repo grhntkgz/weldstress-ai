@@ -1,0 +1,622 @@
+{
+  "asset": "mraf-protocol-supplement-and-reuse-v2.zip",
+  "asset_SHA256": "bbb05febba025e461fbb8de050cb0eab7c85b598a5f5e2b66c568a70164c311c",
+  "files": [
+    {
+      "member": "mraf/documentation/CLAIM_TO_EVIDENCE_TRACEABILITY.csv",
+      "SHA256": "8b1c13707fcf6f6a563454bbe1b2fb5ea103b761b8653a23b223bc89c7c03161",
+      "bytes": 125598
+    },
+    {
+      "member": "mraf/documentation/CLAIM_TO_EVIDENCE_TRACEABILITY.json",
+      "SHA256": "87382b403665d3d45d6d76225a6e5a7894e7fce9e68b711b0c596e0611fdc232",
+      "bytes": 158813
+    },
+    {
+      "member": "mraf/documentation/EQUATION_DEFINITIONS.json",
+      "SHA256": "f58f3c23965f076fd67a45794fa86fc14df0c820757b8596a6b1c1de7f51afe7",
+      "bytes": 16659
+    },
+    {
+      "member": "mraf/documentation/FUTURE_RESEARCH_OPPORTUNITIES.md",
+      "SHA256": "8e8c94e1559f61a8ad1dace94b285831d16af91b723f2a3bd256c49061240711",
+      "bytes": 1815
+    },
+    {
+      "member": "mraf/documentation/IN_TEXT_CITATION_MAP.json",
+      "SHA256": "5fffedb1af32470dffb8fac8b2ca1a1c32b7fdde8cbee481bb2375d726ff5625",
+      "bytes": 82889
+    },
+    {
+      "member": "mraf/documentation/INTRODUCTION_CLAIM_TO_REFERENCE_MATRIX.md",
+      "SHA256": "f746b54f41d069686bee9ad30f585dce118890b382d19432609ef7e7c641fb19",
+      "bytes": 3969
+    },
+    {
+      "member": "mraf/documentation/LITERATURE_METHODOLOGICAL_COMPARISON_MATRIX.xlsx",
+      "SHA256": "3c234d4a5b3c85fca75ac843a28eeffed79e660484d3b4ec17c43f159eaf48bc",
+      "bytes": 20706
+    },
+    {
+      "member": "mraf/documentation/MANUSCRIPT_CLAIM_TO_EVIDENCE_TRACEABILITY.md",
+      "SHA256": "854da777fdae8d4271d94c3a04b5cea200e784405795d7b8d551d4b28d1f30a8",
+      "bytes": 16037
+    },
+    {
+      "member": "mraf/documentation/MRAF_NOVELTY_AND_PRIOR_ART_REPORT.md",
+      "SHA256": "010815eb4861df144b01dd600b2b39447dd13a002aa3c5f367c75f448955caac",
+      "bytes": 2262
+    },
+    {
+      "member": "mraf/documentation/SYSTEMATIC_LITERATURE_GAP_ASSESSMENT.md",
+      "SHA256": "3202aaeb0c2e831d87ec469aa1cff84ed0332dc989f99b723df2ec3ec63b9063",
+      "bytes": 4192
+    },
+    {
+      "member": "mraf/documentation/VERIFIED_LITERATURE_EVIDENCE_TABLE.csv",
+      "SHA256": "bfc42b7c8546130dcde18b051eccf60632e2bfa6f1c0d5e292ebcc9b75c1b847",
+      "bytes": 17149
+    },
+    {
+      "member": "mraf/documentation/VERIFIED_REFERENCE_AND_DOI_REPORT.md",
+      "SHA256": "eb7f47bd03a7a7715b0bfcf48bf8ab99e858c6554a2a1e871770b220c218aef9",
+      "bytes": 1755
+    },
+    {
+      "member": "mraf/examples/expected_assessment.json",
+      "SHA256": "c0b80c9b8cc283cc9b710df171a01b927c977898624b2e7e0bf925e20b0765e6",
+      "bytes": 1555
+    },
+    {
+      "member": "mraf/examples/PROVENANCE_AND_SMOKE_CHECK.json",
+      "SHA256": "68a7fc95529f64ab8daa26b70d92d6eb3c4fed2f3bf359173d468ad7b3677834",
+      "bytes": 4246
+    },
+    {
+      "member": "mraf/examples/saved_C02_B0_SITE0_primary.npz",
+      "SHA256": "2ebf048118211796c9520834f29f79fd840b0c122bc2376af9efc2cd6a67001a",
+      "bytes": 1225615
+    },
+    {
+      "member": "mraf/figure_source/make_figures.py",
+      "SHA256": "bbd7141320e19fe27cf22f4622370955e0c321d05331e7dc0126f9a6616be288",
+      "bytes": 18753
+    },
+    {
+      "member": "mraf/figure_source/resolved_figure6_builder.py",
+      "SHA256": "6fb8df3913f2ef6d41539d500ad88bd264e26811ece62515ceda418a13d2e41d",
+      "bytes": 6430
+    },
+    {
+      "member": "mraf/figure_source/revise_figure1.py",
+      "SHA256": "ad6dcc14c884a3f97c8125950e50267dd4f13c6ed6915a7633c615a756e6c645",
+      "bytes": 5782
+    },
+    {
+      "member": "mraf/figure_source/revise_figure6.py",
+      "SHA256": "c05df6be6d714547ab703f92f43a2ae30f61cb9bd77d8cfafd4db43a275fc5e7",
+      "bytes": 1599
+    },
+    {
+      "member": "mraf/FILE_MANIFEST_SHA256.csv",
+      "SHA256": "6d38f6137c9809437d698979422ca9914d5cc9ed0d99a7c9d81f2f91b712f315",
+      "bytes": 579360
+    },
+    {
+      "member": "mraf/FILE_MANIFEST_SHA256.json",
+      "SHA256": "87d0437b8d2f9a90b928045ef6b093242ecdeec5ce979a327f7208689b03a2db",
+      "bytes": 969312
+    },
+    {
+      "member": "mraf/protocol/MRAF_Assessment_Protocol.md",
+      "SHA256": "77722de1e9d9470cf83505952d5c1d3e4efe0db0eb75ed38c9c41e79f4a6dcf4",
+      "bytes": 10715
+    },
+    {
+      "member": "mraf/Publication_Quality_Figures/Figure_01_Methodology_and_MRAF.pdf",
+      "SHA256": "826226486090548bf93838143829adfb67036a4bca45e4ddf3e27daf8ef61325",
+      "bytes": 299388
+    },
+    {
+      "member": "mraf/Publication_Quality_Figures/Figure_01_Methodology_and_MRAF.png",
+      "SHA256": "fb2e06aa56f9e84150bd1005d4204db7e6496b6ebbbee95b7cedaefd87f03d7f",
+      "bytes": 783130
+    },
+    {
+      "member": "mraf/Publication_Quality_Figures/Figure_01_Methodology_and_MRAF.svg",
+      "SHA256": "31f4435d46d9854ff2c8aa22d81777bd19983d30a5d62a22928dbf2ad26cf210",
+      "bytes": 479713
+    },
+    {
+      "member": "mraf/Publication_Quality_Figures/Figure_02_Qualified_FE_Responses.pdf",
+      "SHA256": "57983f6eef254b1f480c67ae351ddc5caca77c165628469017fde0f5fc7b7783",
+      "bytes": 25161
+    },
+    {
+      "member": "mraf/Publication_Quality_Figures/Figure_02_Qualified_FE_Responses.png",
+      "SHA256": "0869ba3632ffca3eeb02345b0943d0de0ce8b5252172077eccec99ee929cbb42",
+      "bytes": 246047
+    },
+    {
+      "member": "mraf/Publication_Quality_Figures/Figure_02_Qualified_FE_Responses.svg",
+      "SHA256": "dddf5803a3bcfa75649a992087caf647b7b1bf28dca6ed43c9d60498ce6451cb",
+      "bytes": 52662
+    },
+    {
+      "member": "mraf/Publication_Quality_Figures/Figure_03_Observation_and_Critical_Reliability.pdf",
+      "SHA256": "ce9ca2184bbb290d57b67f9f0c0e0d98e2a0d867bf7860fe7375deaa8c50b8f2",
+      "bytes": 22538
+    },
+    {
+      "member": "mraf/Publication_Quality_Figures/Figure_03_Observation_and_Critical_Reliability.png",
+      "SHA256": "cc2f67321a78a69690d300fb2978ef1f310e40aa9c825e40b790558e24e94beb",
+      "bytes": 422833
+    },
+    {
+      "member": "mraf/Publication_Quality_Figures/Figure_03_Observation_and_Critical_Reliability.svg",
+      "SHA256": "e1cba8a203b4bb6ff200ab4cc5e8fe9b8658c84feb8b4c8db8c6422213d3441d",
+      "bytes": 54017
+    },
+    {
+      "member": "mraf/Publication_Quality_Figures/Figure_04_Architecture_and_Context.pdf",
+      "SHA256": "814ab1cf121493184fd635802bc3625f3f472e7a7e75f38532e457cb5145d62b",
+      "bytes": 20354
+    },
+    {
+      "member": "mraf/Publication_Quality_Figures/Figure_04_Architecture_and_Context.png",
+      "SHA256": "4e7a3faa026b7e5b971cdc8c24de896c97bc1cdb6acb3d7010286ca28f7eb624",
+      "bytes": 330363
+    },
+    {
+      "member": "mraf/Publication_Quality_Figures/Figure_04_Architecture_and_Context.svg",
+      "SHA256": "bbd95ed1536a85af91d3826cd4e55ff57fc141f775f30dbac4a6942a99f5098a",
+      "bytes": 54319
+    },
+    {
+      "member": "mraf/Publication_Quality_Figures/Figure_05_Learning_and_Global_Critical_Tradeoff.pdf",
+      "SHA256": "cc914ef7493f13c96c66f454db190f06a7aa22ce74a419429b6b25cf7a6562b8",
+      "bytes": 28466
+    },
+    {
+      "member": "mraf/Publication_Quality_Figures/Figure_05_Learning_and_Global_Critical_Tradeoff.png",
+      "SHA256": "7d666d30091b82d483e9f2d111921392e7cf8268b5fbaf0d693a084a50e92e8c",
+      "bytes": 318139
+    },
+    {
+      "member": "mraf/Publication_Quality_Figures/Figure_05_Learning_and_Global_Critical_Tradeoff.svg",
+      "SHA256": "1e6b38bb83fe0cb10d7445fcf4d628614554713b2ae0dbaa3ec6a912fa342f6f",
+      "bytes": 50095
+    },
+    {
+      "member": "mraf/Publication_Quality_Figures/Figure_06_Templates_and_Identifiability.pdf",
+      "SHA256": "942bdc6d14243fe7ff910b4f491825b36a57b97d34ce155f1404298c5f6b5087",
+      "bytes": 49112
+    },
+    {
+      "member": "mraf/Publication_Quality_Figures/Figure_06_Templates_and_Identifiability.png",
+      "SHA256": "af76184ffea8bca8b92341bd5f2ea8ec32936615c36947a1604ecea1e467e525",
+      "bytes": 319537
+    },
+    {
+      "member": "mraf/Publication_Quality_Figures/Figure_06_Templates_and_Identifiability.svg",
+      "SHA256": "a33a5f77d72a45c1e144153b892a500bca25e01866e599c43ab9f8724c5e3e36",
+      "bytes": 120423
+    },
+    {
+      "member": "mraf/Publication_Quality_Figures/FIGURE_INDEX.json",
+      "SHA256": "2afafab2ae341f643d47c68ddb024383cbe3afb712bf9288e6a6b1fe99fa2dd5",
+      "bytes": 11510
+    },
+    {
+      "member": "mraf/RESEARCH_ASSETS.json",
+      "SHA256": "80f489e4113ac5d89712c3c40c1be74f4d3f159fbad33a34360cee10d23b37f1",
+      "bytes": 9103
+    },
+    {
+      "member": "mraf/supplement/Supplementary_Material_Revised.docx",
+      "SHA256": "c15370206868f41a2f355a32faaa451d75f60428e0d3faf5384eb52b7d708ad9",
+      "bytes": 72441
+    },
+    {
+      "member": "mraf/Supplementary_Tables/ALL14_NATIVE_SOLUTIONS.csv",
+      "SHA256": "acf7be62d76fa1e53376de1e3404489d5426cd54c267d2a6f051d9d67e6c9e1a",
+      "bytes": 2850
+    },
+    {
+      "member": "mraf/Supplementary_Tables/ALL156_RESPONSE_METRICS.csv",
+      "SHA256": "fa92b4202049d5c9016f3e0accadb11897db0ae2723f0b2d5469c0f0aaab68e2",
+      "bytes": 87640
+    },
+    {
+      "member": "mraf/Supplementary_Tables/ALL240_TEMPLATE_RESIDUAL_METRICS.csv",
+      "SHA256": "b38df9f40a7f36b5aa6956eb6cb00ab664603a00255686a86dd932cb80f9f106",
+      "bytes": 105694
+    },
+    {
+      "member": "mraf/Supplementary_Tables/ALL24_OBSERVATION_METRICS.csv",
+      "SHA256": "4a4f504f11c58223f2f53c265435f8e0cb8597e746d8649282b5468f7f583e7a",
+      "bytes": 4733
+    },
+    {
+      "member": "mraf/Supplementary_Tables/ALL48_CRITICAL_REGION_CHANGES.csv",
+      "SHA256": "bcf5094a45602f4ea533c6d5e0da6df7d37378d3c3f81ea3cf3bdd1ea4546167",
+      "bytes": 13232
+    },
+    {
+      "member": "mraf/Supplementary_Tables/ALL90_ORDINARY_STRESS_METRICS.csv",
+      "SHA256": "727916c608e5bfe3caceb9b19c6d2c636199aeaed5adba57bf1632f1b8ab3970",
+      "bytes": 14558
+    },
+    {
+      "member": "mraf/Supplementary_Tables/ALL96_ABSOLUTE_RESPONSE_ERRORS.csv",
+      "SHA256": "3c475b4e736bc816a64738b25619439bbc736e88868260338fb344ea4dfa1935",
+      "bytes": 19073
+    },
+    {
+      "member": "mraf/Supplementary_Tables/BASELINE_AND_PERTURBATION_REGIONAL_METRICS.csv",
+      "SHA256": "f759d0f11e3c15f7e03d07d6a855829ce21f68baf22a89fabf893063c55138db",
+      "bytes": 10902
+    },
+    {
+      "member": "mraf/Supplementary_Tables/bounded_learning/ALL156_RESPONSE_METRICS.csv",
+      "SHA256": "fa92b4202049d5c9016f3e0accadb11897db0ae2723f0b2d5469c0f0aaab68e2",
+      "bytes": 87640
+    },
+    {
+      "member": "mraf/Supplementary_Tables/bounded_learning/ALL24_OBSERVATION_METRICS.csv",
+      "SHA256": "4a4f504f11c58223f2f53c265435f8e0cb8597e746d8649282b5468f7f583e7a",
+      "bytes": 4733
+    },
+    {
+      "member": "mraf/Supplementary_Tables/bounded_learning/ALL60_JOINT_GUARD_CHECKS.csv",
+      "SHA256": "dafaa32eea43ed39db863966238bcd2cb0eec57238d021f8c7e8c1d4a61cf813",
+      "bytes": 19472
+    },
+    {
+      "member": "mraf/Supplementary_Tables/bounded_learning/ALL72_CONTEXT_DECOMPOSITION.csv",
+      "SHA256": "510f663faeb0fa78c5f32a21b96409a460a0f45d125d368aa21c3e73c6d08431",
+      "bytes": 17195
+    },
+    {
+      "member": "mraf/Supplementary_Tables/bounded_learning/ALL90_ORDINARY_STRESS_METRICS.csv",
+      "SHA256": "727916c608e5bfe3caceb9b19c6d2c636199aeaed5adba57bf1632f1b8ab3970",
+      "bytes": 14558
+    },
+    {
+      "member": "mraf/Supplementary_Tables/bounded_learning/MODEL_SUMMARY.csv",
+      "SHA256": "24525405bbfd87d3a07e524216e1a35d8de958b418014815788aaeffb04e37dc",
+      "bytes": 768
+    },
+    {
+      "member": "mraf/Supplementary_Tables/bounded_learning_independent/FINAL_ORIGINAL_Q99_SEMANTICS114.csv",
+      "SHA256": "203ad173488ca856c39a8a5859f97b2382f3ec295ec59ba0751d04e2b9b8b979",
+      "bytes": 9200
+    },
+    {
+      "member": "mraf/Supplementary_Tables/bounded_learning_independent/FINAL_VERIFIED_ALL156_RESPONSE_METRICS.csv",
+      "SHA256": "e9418f790171664e6405a11cc5c1b6bafa9751692440aa88582be408f2b8222b",
+      "bytes": 86456
+    },
+    {
+      "member": "mraf/Supplementary_Tables/bounded_learning_independent/FINAL_VERIFIED_ALL24_OBSERVATION_METRICS.csv",
+      "SHA256": "b334d0b7007487e6cc39cc5c527e36c40ad29e22225b5de66404fbcef5cbf014",
+      "bytes": 4600
+    },
+    {
+      "member": "mraf/Supplementary_Tables/bounded_learning_independent/FINAL_VERIFIED_ALL60_JOINT_GUARD_CHECKS.csv",
+      "SHA256": "9b776773f75116c020a4d3a37c2a8ff20e48dd1309c4fa6a2c4e2027ef83fe11",
+      "bytes": 19483
+    },
+    {
+      "member": "mraf/Supplementary_Tables/bounded_learning_independent/FINAL_VERIFIED_ALL72_CONTEXT_DECOMPOSITION.csv",
+      "SHA256": "8ef724896eb12a7c98fb35bcac1ea0c74abba0dfa76bb7fdf1fad005af012c92",
+      "bytes": 17196
+    },
+    {
+      "member": "mraf/Supplementary_Tables/bounded_learning_independent/FINAL_VERIFIED_ALL90_ORDINARY_STRESS_METRICS.csv",
+      "SHA256": "3a503b47bf93cec76e237f0117f5df00bd264bc8e4ded86ceb983d8cc6949c34",
+      "bytes": 13888
+    },
+    {
+      "member": "mraf/Supplementary_Tables/bounded_learning_independent/FINAL_VERIFIED_MODEL_SUMMARY.csv",
+      "SHA256": "202226b11873ebb67f6ecb28e14ac80b1ac69f25c0af3f7059b891bfd3124585",
+      "bytes": 768
+    },
+    {
+      "member": "mraf/Supplementary_Tables/bounded_learning_independent/ORIGINAL_CRITERIA_ONLY_JOINT_GUARDS.csv",
+      "SHA256": "423c721e927c1076b1173a119625183acd7ddbef006c928d2d1f421b2c3a6903",
+      "bytes": 3425
+    },
+    {
+      "member": "mraf/Supplementary_Tables/bounded_learning_independent/RECOMPUTED_ALL156_RESPONSE_METRICS.csv",
+      "SHA256": "e4d3889168319cefc30ddd2bf963620ec765177f38779140878bc5416e516287",
+      "bytes": 86432
+    },
+    {
+      "member": "mraf/Supplementary_Tables/bounded_learning_independent/RECOMPUTED_ALL24_OBSERVATION_METRICS.csv",
+      "SHA256": "3f6aaaaa9e4fcaf2630e3d0c0b231c039f6be78ff647a764e0bb74a2526d8481",
+      "bytes": 4287
+    },
+    {
+      "member": "mraf/Supplementary_Tables/bounded_learning_independent/RECOMPUTED_ALL60_JOINT_GUARD_CHECKS.csv",
+      "SHA256": "9b776773f75116c020a4d3a37c2a8ff20e48dd1309c4fa6a2c4e2027ef83fe11",
+      "bytes": 19483
+    },
+    {
+      "member": "mraf/Supplementary_Tables/bounded_learning_independent/RECOMPUTED_ALL72_CONTEXT_DECOMPOSITION.csv",
+      "SHA256": "8ef724896eb12a7c98fb35bcac1ea0c74abba0dfa76bb7fdf1fad005af012c92",
+      "bytes": 17196
+    },
+    {
+      "member": "mraf/Supplementary_Tables/bounded_learning_independent/RECOMPUTED_ALL90_ORDINARY_STRESS_METRICS.csv",
+      "SHA256": "45c897388b2ae0f2a5abc5b9818ba872c99ef18bdd4feb29edd71f8b17c1c21c",
+      "bytes": 13113
+    },
+    {
+      "member": "mraf/Supplementary_Tables/COMPLETE_CASE_METRICS.csv",
+      "SHA256": "8f87801b9fe7abf43b6051089c2b1f6d6a48cfdcd7b025ec0f7803a609a98d3c",
+      "bytes": 112344
+    },
+    {
+      "member": "mraf/Supplementary_Tables/COMPLETE_TABLE_ATTACHMENT_INDEX.json",
+      "SHA256": "822bf1d619e2c96d2f4ae303c36b697241dc977589bf2132387b31f7aaec9eb7",
+      "bytes": 26079
+    },
+    {
+      "member": "mraf/Supplementary_Tables/FINAL_VERIFIED_ALL60_JOINT_GUARD_CHECKS.csv",
+      "SHA256": "9b776773f75116c020a4d3a37c2a8ff20e48dd1309c4fa6a2c4e2027ef83fe11",
+      "bytes": 19483
+    },
+    {
+      "member": "mraf/Supplementary_Tables/frozen_independent/INDEPENDENT_GEOMETRY_BINDING_CHECKS.csv",
+      "SHA256": "4dcaf48509abf214d5a541f9bd9acb2c5e721a91f3ea941d625f4b78e316883c",
+      "bytes": 238
+    },
+    {
+      "member": "mraf/Supplementary_Tables/frozen_independent/RECOMPUTED192_CRITICAL.csv",
+      "SHA256": "8fe7b33b1d3188f1ebc2ee9d3f721eb1dcaef1da3c8ca27de70c879ffb859174",
+      "bytes": 55240
+    },
+    {
+      "member": "mraf/Supplementary_Tables/frozen_independent/RECOMPUTED24_RANKS.csv",
+      "SHA256": "2d867b16e9440e31b2dafce3cc6c76a325390b5d05d9b0eb48c50228992b3574",
+      "bytes": 4336
+    },
+    {
+      "member": "mraf/Supplementary_Tables/frozen_independent/RECOMPUTED96_METRICS.csv",
+      "SHA256": "6377c576b6c33c74dbd28b1c5ff070805d24a17d80de18bd4af8e0d1c6faf47f",
+      "bytes": 45887
+    },
+    {
+      "member": "mraf/Supplementary_Tables/frozen_independent/SUPPLEMENTAL48_CONTEXT_CHECKS.csv",
+      "SHA256": "495b42796754ec6d28a45f897f95dfbd442f8c3c1b99f2084125f32572ffe6f1",
+      "bytes": 3094
+    },
+    {
+      "member": "mraf/Supplementary_Tables/frozen_synthesis/ALL48_CONTEXT_ERROR_DECOMPOSITION.csv",
+      "SHA256": "21396c0fdbb796349d81bd1077497f8f33266b2a7ec570c9130ca70825133c3c",
+      "bytes": 17031
+    },
+    {
+      "member": "mraf/Supplementary_Tables/frozen_synthesis/ALL96_ABSOLUTE_RESPONSE_ERRORS.csv",
+      "SHA256": "3c475b4e736bc816a64738b25619439bbc736e88868260338fb344ea4dfa1935",
+      "bytes": 19073
+    },
+    {
+      "member": "mraf/Supplementary_Tables/frozen_synthesis/ALL96_ORDINARY_STRESS_ACCURACY_SUPPLEMENT.csv",
+      "SHA256": "bf45084faca41be8157f09b810e582940edc5fd373121aaf52db74dedf466f59",
+      "bytes": 35981
+    },
+    {
+      "member": "mraf/Supplementary_Tables/frozen_synthesis/ARCHITECTURE_AND_CONTEXT_DECISION_TABLE.csv",
+      "SHA256": "2b95bb52c8c4b96e9939cad89d81d085be696b06ce40f45e36778308636133f5",
+      "bytes": 3767
+    },
+    {
+      "member": "mraf/Supplementary_Tables/frozen_synthesis/ARCHITECTURE_FIGURE_VALUES.csv",
+      "SHA256": "c7eafc6256eb9eadc21c9a1f64c8b2ff24981db0d90c3c5e0b23ee5bca46ac90",
+      "bytes": 6619
+    },
+    {
+      "member": "mraf/Supplementary_Tables/frozen_synthesis/FINE24_CONTEXT_ERROR_DECOMPOSITION.csv",
+      "SHA256": "1e946b5d5084f7ab9a0fb07ad4f664096d9ee490848c267bd61fb2e6b05f360d",
+      "bytes": 8727
+    },
+    {
+      "member": "mraf/Supplementary_Tables/frozen_synthesis/GENUINE12_FINE_CONTEXT_CONTRASTS.csv",
+      "SHA256": "92cb9bac66ca53638e584032a1afa28da6e78e5c9d1dda67f0da83b9f47b0f48",
+      "bytes": 4705
+    },
+    {
+      "member": "mraf/Supplementary_Tables/native_FE/ALIGNED_LOCAL_RESPONSE_DIVERSITY.csv",
+      "SHA256": "44cdf4a4039c5d5973fa86b5c934c6002010487898357c5ea0ca1e1fe0a3833a",
+      "bytes": 2629
+    },
+    {
+      "member": "mraf/Supplementary_Tables/native_FE/ALL12_REGULARIZATION_CONTRASTS.csv",
+      "SHA256": "f536c551350bc3b199a2612c00a6dc4276cebdf29cbc1b274eb0af23aef3a561",
+      "bytes": 1705
+    },
+    {
+      "member": "mraf/Supplementary_Tables/native_FE/ALL14_NATIVE_SOLUTIONS.csv",
+      "SHA256": "acf7be62d76fa1e53376de1e3404489d5426cd54c267d2a6f051d9d67e6c9e1a",
+      "bytes": 2850
+    },
+    {
+      "member": "mraf/Supplementary_Tables/native_FE/ALL24_STRESS_RESPONSE_METRICS.csv",
+      "SHA256": "d373213ac13c6746709b5e75dcf5bb498be971de9b5a25f590ab9c324f8935cf",
+      "bytes": 7813
+    },
+    {
+      "member": "mraf/Supplementary_Tables/native_FE/ALL48_CRITICAL_REGION_CHANGES.csv",
+      "SHA256": "bcf5094a45602f4ea533c6d5e0da6df7d37378d3c3f81ea3cf3bdd1ea4546167",
+      "bytes": 13232
+    },
+    {
+      "member": "mraf/Supplementary_Tables/native_FE/CROSS_MESH_FOOTPRINT_AND_RESPONSE.csv",
+      "SHA256": "a5f21ec2e3d7fd20db12734aa0be647e570184e2c29dec052009aa70fedd59b5",
+      "bytes": 2609
+    },
+    {
+      "member": "mraf/Supplementary_Tables/native_FE/CSV_ROUNDTRIP_CHECKS.csv",
+      "SHA256": "d815a9a644e1aa3501a911834fa50f604aa1ee9753f8484003c9959577fd20e4",
+      "bytes": 1583
+    },
+    {
+      "member": "mraf/Supplementary_Tables/native_FE/GROUP_DISJOINT_DATA_FEASIBILITY.csv",
+      "SHA256": "eca7826636b228919fa957d037c7bfc74b881b0141017441e227dcab321169d8",
+      "bytes": 801
+    },
+    {
+      "member": "mraf/Supplementary_Tables/native_FE/SIGNED_FE_FIELD_MANIFEST.csv",
+      "SHA256": "050bf6a53e73c0ea01acbacee8547e541c943fc85096b1e5cc43978063dd7089",
+      "bytes": 4136
+    },
+    {
+      "member": "mraf/Supplementary_Tables/native_FE/SIGNED_RESPONSE_EXTREMA_COORDINATES.csv",
+      "SHA256": "90163118d83529da2a4d8c4021d28625b52ec27938632f2cd4beb6cb836aeecd",
+      "bytes": 4176
+    },
+    {
+      "member": "mraf/Supplementary_Tables/POSITION_SOURCE_CONFOUNDING_RANK.csv",
+      "SHA256": "39c935a80dd3dff7c3f97d194ce1c0ac9fa4aa3e446690a781e2b17edaf598a2",
+      "bytes": 540
+    },
+    {
+      "member": "mraf/Supplementary_Tables/README.md",
+      "SHA256": "d263229ad6229a4c418a2bcc80fe1dea8d0122db474f27bd3d652c7fe3abf186",
+      "bytes": 1075
+    },
+    {
+      "member": "mraf/Supplementary_Tables/TABLE_MANIFEST.json",
+      "SHA256": "afa9130ed822cb4f84a0364a3828f719ab7790e739f7c6e87ed1d6289a98a4a8",
+      "bytes": 9069
+    },
+    {
+      "member": "mraf/Supplementary_Tables/template_residual/ALL120_TEMPLATE_DOMAIN_ENERGY.csv",
+      "SHA256": "2b6c71dc278f78cb982dbfac956617a2a664730c704556919851709b99824549",
+      "bytes": 21033
+    },
+    {
+      "member": "mraf/Supplementary_Tables/template_residual/ALL240_TEMPLATE_RESIDUAL_METRICS.csv",
+      "SHA256": "b38df9f40a7f36b5aa6956eb6cb00ab664603a00255686a86dd932cb80f9f106",
+      "bytes": 105694
+    },
+    {
+      "member": "mraf/Supplementary_Tables/template_residual/OLD_PAIR_FAILURES_ADOPTED_UNCHANGED.csv",
+      "SHA256": "79e4e85c7d42ed1ec631475624514680d6ea5c1e43bac77157db54d212994e7f",
+      "bytes": 3491
+    },
+    {
+      "member": "mraf/Supplementary_Tables/template_residual/POSITION_SOURCE_CONFOUNDING_RANK.csv",
+      "SHA256": "39c935a80dd3dff7c3f97d194ce1c0ac9fa4aa3e446690a781e2b17edaf598a2",
+      "bytes": 540
+    },
+    {
+      "member": "mraf/Supplementary_Tables/template_residual/PROSPECTIVE_GEOMETRY_ONLY_POSITIONS.csv",
+      "SHA256": "8acfcb32a1b4bda04d63ea89983a01dd12152752738a7debaee830b29326d3df",
+      "bytes": 3606
+    },
+    {
+      "member": "mraf/Supplementary_Tables/template_residual/PROSPECTIVE_MAX54_FE_MATRIX_NOT_RELEASED.csv",
+      "SHA256": "417ef2f0e1f30951a865d8de05f30e3244d79454d6e17ef640220b54b97e169b",
+      "bytes": 6812
+    },
+    {
+      "member": "mraf/Supplementary_Tables/template_residual/PROSPECTIVE_TEMPLATE_DOMAIN_FEASIBILITY.csv",
+      "SHA256": "69dad2a78c538b87dbdb73674b92b6238cc3ca07b15aa178abdcc8e2e4b6b3f4",
+      "bytes": 3347
+    },
+    {
+      "member": "mraf/Supplementary_Tables/template_residual/PROSPECTIVE_TRAIN8_GEOMETRY_DESIGN.csv",
+      "SHA256": "d541d51f07602c864a18ebf0db763f4b356d644954d1d14e3ecf6db59fc5b872",
+      "bytes": 982
+    },
+    {
+      "member": "mraf/Supplementary_Tables/template_residual/PROSPECTIVE_TRAIN_TEMPLATE_LIBRARY_DOMAINS.csv",
+      "SHA256": "10b436d2a3cadbd0f5c333cc4b20f5d0a37f9860cae038cca82a9590b1827e71",
+      "bytes": 1019
+    },
+    {
+      "member": "mraf/Supplementary_Tables/template_residual/SELECTED_CORE14_PLUS24_MATRIX_NOT_RELEASED.csv",
+      "SHA256": "d1930eb022494a5fa97952a8efb32d85575685be7bfa239a49a61f0abefff652",
+      "bytes": 4658
+    },
+    {
+      "member": "mraf/Supplementary_Tables/template_residual/SELECTED_CORE_TEMPLATE_DOMAIN_FEASIBILITY.csv",
+      "SHA256": "e2f3fd883fe5295fa520b9d1cbea5ef5f4ed153e78f811ec0ec2fbe44c6c9f59",
+      "bytes": 603
+    },
+    {
+      "member": "mraf/Supplementary_Tables/template_residual/SELECTED_MINIMUM_CORE_POSITIONS.csv",
+      "SHA256": "362495e905cf713ff5a2cae4a321112ceee4279869ea77f36c0d24336ab0f747",
+      "bytes": 2221
+    },
+    {
+      "member": "mraf/Supplementary_Tables/template_residual/SIX_PATCH_GEOMETRY_DESCRIPTORS.csv",
+      "SHA256": "f06afd9ee3185054a3833fba37cb94bc3ef512647389ee6ef4bbff7d43fd8e2a",
+      "bytes": 2154
+    },
+    {
+      "member": "mraf/tools/METRIC_IMPLEMENTATION_PROVENANCE.json",
+      "SHA256": "d0bf8d6a34bfa8b0cc11bb142a63ba25ef594718d1b479f3594f81cedee60b50",
+      "bytes": 857
+    },
+    {
+      "member": "mraf/tools/mraf_saved_fields.py",
+      "SHA256": "0e70e0a1fd8618df3bb7e177fd37fc068efc2941c0b168072c7e0b2ef5e1ed5f",
+      "bytes": 3394
+    },
+    {
+      "member": "mraf/tools/verified_metrics.py",
+      "SHA256": "d8b2d9ea8d1e439dfb43df6bffcc9cfe869a0de7a3a59c5ea9daac7cc439914c",
+      "bytes": 2024
+    },
+    {
+      "member": "mraf/zenodo/ZENODO_ACTIVATION.md",
+      "SHA256": "2c581f2981afe4564a7a7a45c53c1bc9535ff1b9b6001ff798a54a06ac38b9ff",
+      "bytes": 1521
+    },
+    {
+      "member": "mraf/zenodo/ZENODO_METADATA_DRAFT.json",
+      "SHA256": "18c0b7f18411fd484acb6f2c3e704316ccc2a10bf4cb5baf1c5c8b4d78a30cfe",
+      "bytes": 874
+    },
+    {
+      "member": "README.md",
+      "SHA256": "882370ed94985e630c9a5b83e8812eae50539982c04b990aa99d2c245ee0bc9a",
+      "bytes": 4036
+    },
+    {
+      "member": "REPRODUCIBILITY.md",
+      "SHA256": "d53ce99fd1a8e0787777e20a6dc6561b5e568600f1af89bada362e8cd03a4ba6",
+      "bytes": 3579
+    },
+    {
+      "member": "CITATION.cff",
+      "SHA256": "5e6f3e9cf81e5665ebf009cee2b1c7f068420703741ccc188888fc373e76d62d",
+      "bytes": 883
+    },
+    {
+      "member": "DATA_PROVENANCE.md",
+      "SHA256": "a6be969dd243018129dfba1f3fc017ed5a6482530ccd98d90aa33fa5b70590d2",
+      "bytes": 1608
+    },
+    {
+      "member": "ENVIRONMENT.md",
+      "SHA256": "24b4f4a1ffd8ec4ff7fc756d192b2db21a141ba6201666b3b3824639f397ccca",
+      "bytes": 1315
+    },
+    {
+      "member": "LICENSE.md",
+      "SHA256": "c6e330c2be6c7f1f8848ef9c85280573f2e2deb4b90277db591c6059a614e1e3",
+      "bytes": 1063
+    },
+    {
+      "member": "MRAF_Assessment_Protocol.md",
+      "SHA256": "77722de1e9d9470cf83505952d5c1d3e4efe0db0eb75ed38c9c41e79f4a6dcf4",
+      "bytes": 10715
+    }
+  ],
+  "scope": "Small protocol/supplement/reuse container; research/native member hashes are in FILE_MANIFEST_SHA256.json"
+}

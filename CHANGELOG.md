@@ -1,5 +1,13 @@
 # Changelog
 
+## manuscript-v2.0.0 — 2026-12-06
+
+Adds the diagnostic MRAF study package, saved mechanical/ML response fields, native FE outputs, frozen bounded and architecture checkpoints, complete supplementary tables, protocol, literature comparison and practical saved-field assessment. Documents numerical limitations and failed methods. Earlier releases and tags are preserved. This release includes editorial refinement and archival/verification operations only; it adds no FE solve, model training or inference.
+
+The earlier changelog is retained below and in docs/archive/.
+
+# Changelog
+
 ## manuscript-v1.0.0 — manuscript reproducibility release
 
 - Reposition documentation around representation-induced sensitivity at unchanged physical query points.

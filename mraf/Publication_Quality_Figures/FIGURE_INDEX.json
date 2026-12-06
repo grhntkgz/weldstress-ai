@@ -1,0 +1,82 @@
+{
+  "figures": [
+    {
+      "number": 1,
+      "stem": "Figure_01_Methodology_and_MRAF",
+      "PNG_SHA256": "fb2e06aa56f9e84150bd1005d4204db7e6496b6ebbbee95b7cedaefd87f03d7f",
+      "new_methodological_overview": true,
+      "caption": "Complete assessment methodology and the six MRAF dimensions. Upper panels show actual provider-processed C02 front coordinates, native quadratic-volume nodes and sampled corner edges, and the saved baseline FE T2 field. The native volume view is a display subset rather than an exact curved-edge rendering. The planar rear, nominal thickness and tensile boundary construction are assumptions, whereas the front is measurement-derived. Two controlled branches distinguish observation-only changes under fixed physics from physical geometric changes with paired FE references. D4 denotes quantitative mechanical adaptability. Their outputs feed six separately reported assessments; no aggregate relevance score is used. Boxes and arrows are conceptual workflow annotations, not synthetic quantitative evidence."
+    },
+    {
+      "number": 2,
+      "stem": "Figure_02_Qualified_FE_Responses",
+      "original_plot_number": 2,
+      "original_plot_stem": "Figure_2_Qualified_FE_Responses",
+      "PNG_SHA256": "0869ba3632ffca3eeb02345b0943d0de0ce8b5252172077eccec99ee929cbb42",
+      "caption": "Qualified mechanical response under the region-agnostic native-volume family. (a,b) Actual saved G08 Site 0 and Site 2 primary signed T2 fields, plotted on the same ±7.5 MPa scale; white circles locate the prescribed R4 supports and black contours mark original High95 regions. (c) Fine-mesh whole-P2 and fixed-High95 response RMS for all six interventions; the logarithmic scale retains small critical changes. Both target definitions pass the archived numerical screens, but the plotted primary values are not interchangeable with the earlier C02 conforming-family values."
+    },
+    {
+      "number": 3,
+      "stem": "Figure_03_Observation_and_Critical_Reliability",
+      "original_plot_number": 4,
+      "original_plot_stem": "Figure_4_Observation_and_Critical_Reliability",
+      "PNG_SHA256": "cc2f67321a78a69690d300fb2978ef1f310e40aa9c825e40b790558e24e94beb",
+      "caption": "Observation-only sensitivity and critical reliability. Upper panels show progressive removed visible area versus FE-normalized drift on C02 and X10. Lines are descriptive two-seed means; shading spans the two seeds and is not a confidence interval. Lower panels retain both seeds at the maximum crop, linking native circles to privileged F111 triangles for original-High95 MAE. The FE solid, loading and reference stresses remain unchanged. Protected geometry and all original queries are retained; natural neighborhood/context covariates remain disclosed."
+    },
+    {
+      "number": 4,
+      "stem": "Figure_04_Architecture_and_Context",
+      "original_plot_number": 3,
+      "original_plot_stem": "Figure_3_Architecture_and_Context",
+      "PNG_SHA256": "4e7a3faa026b7e5b971cdc8c24de896c97bc1cdb6acb3d7010286ca28f7eb624",
+      "caption": "Genuine architecture adaptations under physical changes of C02. All fine-mesh cases for two seeds and two context policies are shown; the 48 historical feature-variant fields are tabulated separately in the supplement. Left panels give response-normalized L2 with the 0.20 criterion dashed and the algebraic zero-response reference dotted. Right panels give response-error RMS, with the corresponding FE response RMS dotted. Fixed IDs retain current physical coordinates and features. The log scales preserve large relative changes and small absolute responses; neither mesh copies nor seeds are independent specimens."
+    },
+    {
+      "number": 5,
+      "stem": "Figure_05_Learning_and_Global_Critical_Tradeoff",
+      "original_plot_number": 5,
+      "original_plot_stem": "Figure_5_Learning_and_Global_Critical_Tradeoff",
+      "PNG_SHA256": "7d666d30091b82d483e9f2d111921392e7cf8268b5fbaf0d693a084a50e92e8c",
+      "caption": "Bounded response learning and the global–critical tradeoff. (a) X10 primary response L2 for Sites 0/2, including position and historical translated-template controls; the dashed limit is 0.20. (b) FULL ordinary L2 versus original-High95 MAE for B0–B4. (c,d) Actual saved FE and B3 prediction response fields for X10/Site 0 on the same ±9 MPa scale, with original High95 contours. The study uses one seed and one unique physical training intervention. Template* is a privileged-centre diagnostic with incomplete historical support, not a qualified complete-domain predictor."
+    },
+    {
+      "number": 6,
+      "stem": "Figure_06_Templates_and_Identifiability",
+      "original_plot_number": 6,
+      "original_plot_stem": "Figure_6_Templates_and_Identifiability",
+      "PNG_SHA256": "af76184ffea8bca8b92341bd5f2ea8ec32936615c36947a1604ecea1e467e525",
+      "caption": "Historical template-support and identifiability diagnostics. (a) Actual G08/Site 2 FE response. (b) Saved C02/Site 0 transferred pattern reconstructed from the archived target and residual arrays. (c) Residual displayed only on historical supported points. Grey hatching marks unavailable support, not physical zero. All three maps use the same signed scale. (d) Primary residual ratios for all fully covered cross-source local R4 comparisons, retaining their correlated nature. (e) Six-case design-rank limits and the incomplete extended-domain result. Local numerical residuals do not establish geometry-specific causal learnability.",
+      "revision": "Explanatory annotation only: incomplete response support, no project stopping terminology; same saved fields and axes"
+    }
+  ],
+  "source_inputs_SHA256": {
+    "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\18_manuscript_development\\Publication_Quality_Figures\\FIGURE_INDEX.json": "6d71cc5027de76f5c40ba0297196d0957e446a2252a8a3e52aa387a4640ce0c7",
+    "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\18_manuscript_development\\Publication_Quality_Figures\\Figure_02_Qualified_FE_Responses.png": "0869ba3632ffca3eeb02345b0943d0de0ce8b5252172077eccec99ee929cbb42",
+    "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\18_manuscript_development\\Publication_Quality_Figures\\Figure_02_Qualified_FE_Responses.pdf": "57983f6eef254b1f480c67ae351ddc5caca77c165628469017fde0f5fc7b7783",
+    "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\18_manuscript_development\\Publication_Quality_Figures\\Figure_02_Qualified_FE_Responses.svg": "dddf5803a3bcfa75649a992087caf647b7b1bf28dca6ed43c9d60498ce6451cb",
+    "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\18_manuscript_development\\Publication_Quality_Figures\\Figure_03_Observation_and_Critical_Reliability.png": "cc2f67321a78a69690d300fb2978ef1f310e40aa9c825e40b790558e24e94beb",
+    "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\18_manuscript_development\\Publication_Quality_Figures\\Figure_03_Observation_and_Critical_Reliability.pdf": "ce9ca2184bbb290d57b67f9f0c0e0d98e2a0d867bf7860fe7375deaa8c50b8f2",
+    "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\18_manuscript_development\\Publication_Quality_Figures\\Figure_03_Observation_and_Critical_Reliability.svg": "e1cba8a203b4bb6ff200ab4cc5e8fe9b8658c84feb8b4c8db8c6422213d3441d",
+    "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\18_manuscript_development\\Publication_Quality_Figures\\Figure_04_Architecture_and_Context.png": "4e7a3faa026b7e5b971cdc8c24de896c97bc1cdb6acb3d7010286ca28f7eb624",
+    "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\18_manuscript_development\\Publication_Quality_Figures\\Figure_04_Architecture_and_Context.pdf": "814ab1cf121493184fd635802bc3625f3f472e7a7e75f38532e457cb5145d62b",
+    "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\18_manuscript_development\\Publication_Quality_Figures\\Figure_04_Architecture_and_Context.svg": "bbd95ed1536a85af91d3826cd4e55ff57fc141f775f30dbac4a6942a99f5098a",
+    "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\18_manuscript_development\\Publication_Quality_Figures\\Figure_05_Learning_and_Global_Critical_Tradeoff.png": "7d666d30091b82d483e9f2d111921392e7cf8268b5fbaf0d693a084a50e92e8c",
+    "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\18_manuscript_development\\Publication_Quality_Figures\\Figure_05_Learning_and_Global_Critical_Tradeoff.pdf": "cc914ef7493f13c96c66f454db190f06a7aa22ce74a419429b6b25cf7a6562b8",
+    "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\18_manuscript_development\\Publication_Quality_Figures\\Figure_05_Learning_and_Global_Critical_Tradeoff.svg": "1e6b38bb83fe0cb10d7445fcf4d628614554713b2ae0dbaa3ec6a912fa342f6f",
+    "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\18_manuscript_development\\Publication_Quality_Figures\\Figure_06_Templates_and_Identifiability.png": "0bbb2578f3d65d052053b9facf0b26541b4c00a3e4d30bf66811f5f53ad55b1f",
+    "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\18_manuscript_development\\Publication_Quality_Figures\\Figure_06_Templates_and_Identifiability.pdf": "2f269f0873f108f0e3d2858dfbfb9b090aecedb37f2ab61676e81c122e1d5d39",
+    "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\18_manuscript_development\\Publication_Quality_Figures\\Figure_06_Templates_and_Identifiability.svg": "dd8e00aeec46aaa84d3582f73a750923551108cc111bf16afe648b3d2d7dabaa",
+    "E:\\welding\\outputs\\WeldStressAI_PlateHeldOutAI_PhaseR8E13\\02_geometry\\C02-V1-S355-AW.npz": "cbd1c3d2dd39797896b27d5a4ac5f5bcc57e5ed5891e51e1345f47d307880c05",
+    "E:\\welding\\_mrglB_exec\\C02\\M2\\SITE0_N010\\SIGNED_FE_RESPONSE_FIELDS.npz": "9925d32a24a0c9adb3284e4e761f441aca924dcb842bb3d171294e1fe04c2d7b",
+    "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\11_region_agnostic_design\\REUSABLE_NATIVE_REFERENCE_BINDINGS.json": "1dcb4feb10ba6c386e92bf08d6457c62075508dacd8ce29226cc33c966bdd9ca",
+    "E:\\welding\\outputs\\WeldStressAI_C02_Tet10Recovery_PhaseR8E10R1\\07_refined_M2\\M2_C1\\mesh.npz": "24190fc14d87267b4891c8eed721fac29d01d21e7e33915f1af75d604beee04b"
+  },
+  "unchanged_figures": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "no_new_scientific_results": true
+}

@@ -1,0 +1,185 @@
+{
+  "version": "manuscript-v2.0.0",
+  "assets": [
+    {
+      "name": "mraf-research-fields-and-source-v2.zip",
+      "bytes": 947670958,
+      "SHA256": "4f5552aae930a1ee4679b2e174e0d5b3d48c04bc7a5e9925913b8c187e0828e0",
+      "url": "https://github.com/grhntkgz/weldstress-ai/releases/download/manuscript-v2.0.0/mraf-research-fields-and-source-v2.zip"
+    },
+    {
+      "name": "native-dependency-G08-V1-S355-AW-06_native_M1.zip",
+      "bytes": 19725466,
+      "SHA256": "bd5541e2fcb748f66cfa7b111becb803b9f3db0b33164e1753aa7d635efb5f2e",
+      "url": "https://github.com/grhntkgz/weldstress-ai/releases/download/manuscript-v2.0.0/native-dependency-G08-V1-S355-AW-06_native_M1.zip"
+    },
+    {
+      "name": "native-dependency-G08-V1-S355-AW-07_native_M2.zip",
+      "bytes": 25776020,
+      "SHA256": "7fa104fe4fefe6ff9da2c2f59d1042bd1f872ac781785d2a9d9f00bd6515e12d",
+      "url": "https://github.com/grhntkgz/weldstress-ai/releases/download/manuscript-v2.0.0/native-dependency-G08-V1-S355-AW-07_native_M2.zip"
+    },
+    {
+      "name": "native-dependency-WeldStressAI_C02_NativeV1_PhaseR8E10R2-06_native_M1.zip",
+      "bytes": 20573840,
+      "SHA256": "c0610a8f0b92d48c0446f12ebe604fc9842385536b81696ba5153aa9923f983e",
+      "url": "https://github.com/grhntkgz/weldstress-ai/releases/download/manuscript-v2.0.0/native-dependency-WeldStressAI_C02_NativeV1_PhaseR8E10R2-06_native_M1.zip"
+    },
+    {
+      "name": "native-dependency-WeldStressAI_C02_NativeV1_PhaseR8E10R2-07_native_M2.zip",
+      "bytes": 27535421,
+      "SHA256": "b22009661c562a66c538d52f3fb741bcd76311c8d43ddbed8ff7178afcd740e4",
+      "url": "https://github.com/grhntkgz/weldstress-ai/releases/download/manuscript-v2.0.0/native-dependency-WeldStressAI_C02_NativeV1_PhaseR8E10R2-07_native_M2.zip"
+    },
+    {
+      "name": "native-dependency-X10-V1-S355-AW-06_native_M1.zip",
+      "bytes": 19801240,
+      "SHA256": "69479cf3ba0db4e6d890b030eeb9633339bcdce9e2a8d5a3c5cae8a4b2c05219",
+      "url": "https://github.com/grhntkgz/weldstress-ai/releases/download/manuscript-v2.0.0/native-dependency-X10-V1-S355-AW-06_native_M1.zip"
+    },
+    {
+      "name": "native-dependency-X10-V1-S355-AW-07_native_M2.zip",
+      "bytes": 25953448,
+      "SHA256": "24fd68b1d8e1741aa900c7581b2686e9b6051589e6b9d8b5d2f90cbeafc1bbd1",
+      "url": "https://github.com/grhntkgz/weldstress-ai/releases/download/manuscript-v2.0.0/native-dependency-X10-V1-S355-AW-07_native_M2.zip"
+    },
+    {
+      "name": "native14-C02-M1-SITE0_N010.zip",
+      "bytes": 148226337,
+      "SHA256": "5432035eed5aa192292b6da6f1a0656eabbbeccce8f316c8e2ecd127d9440062",
+      "url": "https://github.com/grhntkgz/weldstress-ai/releases/download/manuscript-v2.0.0/native14-C02-M1-SITE0_N010.zip"
+    },
+    {
+      "name": "native14-C02-M1-SITE2_N010.zip",
+      "bytes": 148188670,
+      "SHA256": "f0c40c3ddbc1a07d052beb2471134b1669f4525108d06a6339566fb487c0a8dc",
+      "url": "https://github.com/grhntkgz/weldstress-ai/releases/download/manuscript-v2.0.0/native14-C02-M1-SITE2_N010.zip"
+    },
+    {
+      "name": "native14-C02-M2-SITE0_N010.zip",
+      "bytes": 197535785,
+      "SHA256": "5c5c00cc6806e85f397f5c8953e923aeb947a48559a2e162bcba0941fe8f6074",
+      "url": "https://github.com/grhntkgz/weldstress-ai/releases/download/manuscript-v2.0.0/native14-C02-M2-SITE0_N010.zip"
+    },
+    {
+      "name": "native14-C02-M2-SITE2_N010.zip",
+      "bytes": 197538214,
+      "SHA256": "55a2654194fe19377ca8cafa3d32d9c1ee236235d3c00fdbc9578cadfbcbfac4",
+      "url": "https://github.com/grhntkgz/weldstress-ai/releases/download/manuscript-v2.0.0/native14-C02-M2-SITE2_N010.zip"
+    },
+    {
+      "name": "native14-G08-M1-NULL_REPEAT.zip",
+      "bytes": 141898927,
+      "SHA256": "ff272b19eb7130cbac67ceb8e972e2a5c64993b959484d7a2f21eb0071767588",
+      "url": "https://github.com/grhntkgz/weldstress-ai/releases/download/manuscript-v2.0.0/native14-G08-M1-NULL_REPEAT.zip"
+    },
+    {
+      "name": "native14-G08-M1-SITE0_N010.zip",
+      "bytes": 142059734,
+      "SHA256": "d345929ed3e6c3913a668a41e5cfadf76beb0bbf31ee75e13e14cdb2ecc150d2",
+      "url": "https://github.com/grhntkgz/weldstress-ai/releases/download/manuscript-v2.0.0/native14-G08-M1-SITE0_N010.zip"
+    },
+    {
+      "name": "native14-G08-M1-SITE2_N010.zip",
+      "bytes": 142057154,
+      "SHA256": "0b0296ad86d411c5c2849ac2bf3623754b268a949b92ffd4c635841f2ab56a91",
+      "url": "https://github.com/grhntkgz/weldstress-ai/releases/download/manuscript-v2.0.0/native14-G08-M1-SITE2_N010.zip"
+    },
+    {
+      "name": "native14-G08-M2-NULL_REPEAT.zip",
+      "bytes": 184319830,
+      "SHA256": "f92634c5de819ee0afa8bee19c7ffb928a79afefd831e23dac7f2a3e42120d50",
+      "url": "https://github.com/grhntkgz/weldstress-ai/releases/download/manuscript-v2.0.0/native14-G08-M2-NULL_REPEAT.zip"
+    },
+    {
+      "name": "native14-G08-M2-SITE0_N010.zip",
+      "bytes": 184592517,
+      "SHA256": "b9e8280f3b071f994e0748c1069e47b8258179864d4fb7b412513b8da95db6cf",
+      "url": "https://github.com/grhntkgz/weldstress-ai/releases/download/manuscript-v2.0.0/native14-G08-M2-SITE0_N010.zip"
+    },
+    {
+      "name": "native14-G08-M2-SITE2_N010.zip",
+      "bytes": 184592204,
+      "SHA256": "fb8fbe6e629a78e62a07aa6808c52d64aa34104fdd2921e2cb749b03d596c24f",
+      "url": "https://github.com/grhntkgz/weldstress-ai/releases/download/manuscript-v2.0.0/native14-G08-M2-SITE2_N010.zip"
+    },
+    {
+      "name": "native14-X10-M1-SITE0_N010.zip",
+      "bytes": 142444575,
+      "SHA256": "2860368070198dd3bffcbf8a15a27a549fb0fd96fc7a4a8f693bdf492556cc96",
+      "url": "https://github.com/grhntkgz/weldstress-ai/releases/download/manuscript-v2.0.0/native14-X10-M1-SITE0_N010.zip"
+    },
+    {
+      "name": "native14-X10-M1-SITE2_N010.zip",
+      "bytes": 142475549,
+      "SHA256": "89d8d263c4bd1a9d10475f265674c23e92839c1d75c491269ad360951720bd00",
+      "url": "https://github.com/grhntkgz/weldstress-ai/releases/download/manuscript-v2.0.0/native14-X10-M1-SITE2_N010.zip"
+    },
+    {
+      "name": "native14-X10-M2-SITE0_N010.zip",
+      "bytes": 185838911,
+      "SHA256": "f277f5a0b2251d683c9a93320d4a8f169b469835d8c03a105ed278ce040cd536",
+      "url": "https://github.com/grhntkgz/weldstress-ai/releases/download/manuscript-v2.0.0/native14-X10-M2-SITE0_N010.zip"
+    },
+    {
+      "name": "native14-X10-M2-SITE2_N010.zip",
+      "bytes": 185866617,
+      "SHA256": "916ae1917f2c824dc546b26886764979829abac6998133309b17ed53820746d8",
+      "url": "https://github.com/grhntkgz/weldstress-ai/releases/download/manuscript-v2.0.0/native14-X10-M2-SITE2_N010.zip"
+    },
+    {
+      "name": "native8-h0p05-BASELINE.zip",
+      "bytes": 397810870,
+      "SHA256": "9ff9a123082d9e0d2e902ede7e9f596e374c274b95813b81be8652fab4e48d40",
+      "url": "https://github.com/grhntkgz/weldstress-ai/releases/download/manuscript-v2.0.0/native8-h0p05-BASELINE.zip"
+    },
+    {
+      "name": "native8-h0p05-FAR_N010.zip",
+      "bytes": 400707347,
+      "SHA256": "812b233851654ac7c6beb6c4f8d5a0a5e06fd9922cb38275c6da1aa7f2b348df",
+      "url": "https://github.com/grhntkgz/weldstress-ai/releases/download/manuscript-v2.0.0/native8-h0p05-FAR_N010.zip"
+    },
+    {
+      "name": "native8-h0p05-NULL_REPEAT.zip",
+      "bytes": 397810631,
+      "SHA256": "cabb5420eb160c6bbcaeaab749789c29473c36df7efc690e3bc20e9e48868db1",
+      "url": "https://github.com/grhntkgz/weldstress-ai/releases/download/manuscript-v2.0.0/native8-h0p05-NULL_REPEAT.zip"
+    },
+    {
+      "name": "native8-h0p05-TRANSITION_N010.zip",
+      "bytes": 400212791,
+      "SHA256": "bd3b0ddc5c5c696d64da9f65d37d57dcfac6dddf66058639c90e5701e5701a1f",
+      "url": "https://github.com/grhntkgz/weldstress-ai/releases/download/manuscript-v2.0.0/native8-h0p05-TRANSITION_N010.zip"
+    },
+    {
+      "name": "native8-h0p10-BASELINE.zip",
+      "bytes": 267482325,
+      "SHA256": "fa6f31943b6457278da158a81e1ad2abb8238a08290951199d2bb12df4b5f2e5",
+      "url": "https://github.com/grhntkgz/weldstress-ai/releases/download/manuscript-v2.0.0/native8-h0p10-BASELINE.zip"
+    },
+    {
+      "name": "native8-h0p10-FAR_N010.zip",
+      "bytes": 268292916,
+      "SHA256": "a678ec89fa9b04043e44026e9dfc58d09be5dea9909956e849190a818223b499",
+      "url": "https://github.com/grhntkgz/weldstress-ai/releases/download/manuscript-v2.0.0/native8-h0p10-FAR_N010.zip"
+    },
+    {
+      "name": "native8-h0p10-NULL_REPEAT.zip",
+      "bytes": 267481535,
+      "SHA256": "83d794adf176a34cd1b093acdc548f97970ecc65dc93a79d2cc44ce18b6be3e1",
+      "url": "https://github.com/grhntkgz/weldstress-ai/releases/download/manuscript-v2.0.0/native8-h0p10-NULL_REPEAT.zip"
+    },
+    {
+      "name": "native8-h0p10-TRANSITION_N010.zip",
+      "bytes": 268129589,
+      "SHA256": "d8e44d01babbf7eca60a9666fcdecee3a69ea2de7553322522d5a156be3cf2a3",
+      "url": "https://github.com/grhntkgz/weldstress-ai/releases/download/manuscript-v2.0.0/native8-h0p10-TRANSITION_N010.zip"
+    },
+    {
+      "name": "mraf-protocol-supplement-and-reuse-v2.zip",
+      "bytes": 4894964,
+      "SHA256": "bbb05febba025e461fbb8de050cb0eab7c85b598a5f5e2b66c568a70164c311c",
+      "url": "https://github.com/grhntkgz/weldstress-ai/releases/download/manuscript-v2.0.0/mraf-protocol-supplement-and-reuse-v2.zip"
+    }
+  ]
+}

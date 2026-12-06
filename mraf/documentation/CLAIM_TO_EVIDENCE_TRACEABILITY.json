@@ -1,0 +1,2301 @@
+[
+  {
+    "claim_id": "C001",
+    "section": "Abstract",
+    "type": "p",
+    "claim": "A stress surrogate used in engineering design must predict how stresses change when a component is modified. Agreement with the initial stress field alone cannot establish whether a proposed change will raise or lower critical stresses. We test the hypothesis that accurate field approximation and correct mechanical response to geometric change are distinct capabilities. Volumetric finite-element (FE) models derived from real, provider-processed weld scans retain manufacturing asymmetry and local geometric variation. Predicted signed stress changes are compared with paired FE responses at corresponding material points, while observation-only controls keep the physical component unchanged. The proposed Mechanical Relevance Assessment Framework (MRAF) separately evaluates geometric fidelity, stress accuracy, mechanical relevance ranking, quantitative adaptability, observation robustness and critical-region reliability. In the frozen-model diagnostic, 22 of 24 regional rankings were correct, but none of 96 response fields met the normalized response-error criterion. Context controls reduced some errors without recovering adequate adaptability. Bounded response supervision improved global response prediction, yet all 16 held-out joint assessments failed; lower aggregate stress error could accompany poorer critical-region predictions. Spatial-template controls further limited attribution of response residuals specifically to geometry. Within the tested specimens and interventions, MRAF exposes mechanical deficiencies that ordinary accuracy and correct ranking can miss. The engineering contribution is a reproducible diagnostic assessment, motivating separate qualification of geometry-induced responses and critical-region reliability before surrogate-assisted modification decisions.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E04",
+      "E07",
+      "E11",
+      "E13",
+      "E18"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\03_independent\\PERIPHERAL_OBSERVATION_INDEPENDENT_FINAL_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\07_independent\\INDEPENDENT_96_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\12_region_agnostic_execution\\independent\\FINAL_MECHANICAL_RESPONSE_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\independent\\INDEPENDENT_MRGL_PILOT_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\14_geometry_specific_design\\independent\\INDEPENDENT_RESIDUAL_IDENTIFIABILITY_GATE.json"
+    ],
+    "source_SHA256": [
+      "91bce2b29f90da760600f0ca6766eae3196e2a0a5ae06f34cf51bf98f687a152",
+      "4975f6b14a18d19d8131f4d473ef374b037c680076b58c0267ed74583214b80c",
+      "e50a74ffe9c450538123d62d730cae20d16e378c7fb6f2ea3e0e7a02f700b2e9",
+      "5d42cd13350f2e564585cd3cd0fe495036b51d2ee9a2df0de79dcd7376e4ccfb",
+      "62b9ecec579cad5734f328d7023908a55271749621812f20f779b2a7b4abd29b"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C002",
+    "section": "Abstract",
+    "type": "p",
+    "claim": "Keywords: measured weld geometry; finite element verification; mechanical relevance; geometric adaptability; point-cloud learning; critical-region reliability.",
+    "status": "Author definition, interpretation or retained declaration",
+    "evidence_ids": [],
+    "source_paths": [],
+    "source_SHA256": [],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C003",
+    "section": "1. Introduction",
+    "type": "p",
+    "claim": "A geometric stress surrogate used to compare manufacturing variations or proposed design changes must predict more than the stress distribution of the starting component. Design decisions depend on whether a modification increases or decreases stress, where that change occurs and whether a critical region is protected. A plausible initial stress map does not by itself qualify these responses. This distinction motivates the present investigation of mechanical adaptability: the agreement between predicted and reference stress changes under a realized geometric modification.",
+    "status": "Author definition, interpretation or retained declaration",
+    "evidence_ids": [],
+    "source_paths": [],
+    "source_SHA256": [],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C004",
+    "section": "1. Introduction",
+    "type": "p",
+    "claim": "A simple hypothetical example illustrates the design risk. Suppose the reference stress at a design-critical material point is 200 MPa and a surrogate predicts 198 MPa for the initial geometry. After a proposed shape modification, suppose the reference increases to 240 MPa while the surrogate predicts 180 MPa. The initial prediction is close, but the actual change is +40 MPa whereas the predicted change is −18 MPa. An optimizer using that prediction could favor a change that raises the critical stress. All values in this example are hypothetical and are not results of the present study; the same distinction motivates the field-based tests below.",
+    "status": "Hypothetical conceptual illustration; not experimental or computed study evidence",
+    "evidence_ids": [],
+    "source_paths": [],
+    "source_SHA256": [],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C005",
+    "section": "1. Introduction",
+    "type": "p",
+    "claim": "Stress-field learning already provides useful engineering approximations. Nie et al. evaluated a CNN using field errors and maximum-stress prediction for cantilevers. He et al. predicted elastoplastic stresses on topology-generated designs using a ResUNet-based DeepONet. Both discuss design applications, while their examined assessments emphasize fields across geometries rather than paired signed incremental fields at corresponding material points. This is a difference in evaluation target, not evidence that either model fails a test it did not report.",
+    "status": "Verified primary literature",
+    "evidence_ids": [],
+    "source_paths": [],
+    "source_SHA256": [],
+    "reference_keys": [
+      "STRESSNET",
+      "STRESS_DEEPONET"
+    ]
+  },
+  {
+    "claim_id": "C006",
+    "section": "1. Introduction",
+    "type": "p",
+    "claim": "Geometry-aware models also address representation changes. Geom-DeepONet tests dissimilar parameterized shapes and different meshes of an unchanged solid, and identifies smoothing of sharp stress gradients. Geo-FNO verifies an optimized airfoil with a traditional flow solver, while GINO assesses integrated drag from predicted surface fields. These are substantive design and sampling assessments. They prevent a general claim that changing-domain surrogates are evaluated only by ordinary field accuracy.",
+    "status": "Verified primary literature",
+    "evidence_ids": [],
+    "source_paths": [],
+    "source_SHA256": [],
+    "reference_keys": [
+      "GEOM_DEEPONET",
+      "GEO_FNO",
+      "GINO"
+    ]
+  },
+  {
+    "claim_id": "C007",
+    "section": "1. Introduction",
+    "type": "p",
+    "claim": "Sensitivity and optimization reliability have direct prior art. Sobolev training and Jacobian matching explicitly supervise derivatives. Tsay shows that function-fit quality and derivative-based optimization behavior can differ, and that better gradients do not invariably improve an optimum. Kilicsoy et al. learn stress-triaxiality shape sensitivities. Najmon and Tovar compare ANN-derived compliance sensitivities with finite differences, and Persia et al. verify stress outputs of an optimized balance using ANSYS. The need to examine sensitivities is therefore established; the present study does not claim to discover it.",
+    "status": "Verified primary literature",
+    "evidence_ids": [],
+    "source_paths": [],
+    "source_SHA256": [],
+    "reference_keys": [
+      "SOBOLEV_TRAINING",
+      "JACOBIAN_MATCHING",
+      "SOBOLEV_OPTIMIZATION",
+      "SOBOLEV_MECHANICS",
+      "NAJMON_SENS",
+      "PERSIA_DESIGN"
+    ]
+  },
+  {
+    "claim_id": "C008",
+    "section": "1. Introduction",
+    "type": "p",
+    "claim": "The narrower question is how these capabilities coexist for measurement-derived manufacturing geometry. Scanned butt-weld studies already combine measured geometry with FE stress-concentration assessment, and scanned-versus-ideal comparisons motivate retaining specimen-specific shape. Here the Hannover data are provider-processed, aligned and smoothed measurement-derived surfaces, rather than untouched raw scans. They retain asymmetry and local variation beyond a prescribed symmetric crown. The supplied surface is the datum: reconstruction discrepancies are quantified separately from intentional changes. Scan-derived FE modelling is an established foundation, not a claimed invention.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E23",
+      "E28"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\01_inventory\\INVENTORY_SUMMARY.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\03_independent\\FINAL_BASELINE_PRESERVATION_INDEPENDENT_REVIEW.md"
+    ],
+    "source_SHA256": [
+      "27ae47e539a19f3e2a6501d77cd5a2ab95bbec24824f9eb6346dc6463c5431cc",
+      "c890bd63c614cf75e34ba39934f390cee2e103f6ceb4ff63c9b81a8619deaa0d"
+    ],
+    "reference_keys": [
+      "WELD_SCF",
+      "SCANNED_VS_IDEAL",
+      "DATA_HANNOVER"
+    ]
+  },
+  {
+    "claim_id": "C009",
+    "section": "1. Introduction",
+    "type": "p",
+    "claim": "Observation loss poses a complementary question. Hiding a peripheral surface changes what the network sees but leaves the component and FE stress unchanged; physically modifying that surface changes the mechanical problem. A useful representation should be stable to the first and appropriately sensitive to the second. Point-cloud corruption benchmarks address observation robustness, whereas learned simulators and geometry-conditioned operators address physical prediction. Neither task alone establishes the coordinated distinction examined here. The point-set, graph and attention regressors are controlled implementations of established architectural ideas.",
+    "status": "Verified primary literature",
+    "evidence_ids": [],
+    "source_paths": [],
+    "source_SHA256": [],
+    "reference_keys": [
+      "POINT_CORRUPT",
+      "GNS",
+      "MESHGRAPHNETS",
+      "GEOMETRIC_DL",
+      "POINTNET",
+      "DGCNN",
+      "POINT_TRANSFORMER"
+    ]
+  },
+  {
+    "claim_id": "C010",
+    "section": "1. Introduction",
+    "type": "p",
+    "claim": "For corresponding material points, write the absolute error as e(G)=σML(G)−σFE(G), with ΔσFE=σFE(G¹)−σFE(G⁰) and ΔσML=σML(G¹)−σML(G⁰). Their difference satisfies the elementary identity below. This is an algebraic explanation, not a new theorem. Even modest absolute errors can be large relative to a small physical change; conversely, correlated absolute errors can cancel. Ordinary error therefore neither guarantees nor rules out accurate change prediction.",
+    "status": "Author definition, interpretation or retained declaration",
+    "evidence_ids": [],
+    "source_paths": [],
+    "source_SHA256": [],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C011",
+    "section": "1. Introduction",
+    "type": "equation",
+    "claim": "ΔσML−ΔσFE=e(G¹)−e(G⁰).",
+    "status": "Elementary algebraic identity explaining distinct evaluation targets; not an experimental result",
+    "evidence_ids": [],
+    "source_paths": [],
+    "source_SHA256": [],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C012",
+    "section": "1. Introduction",
+    "type": "p",
+    "claim": "MRAF combines six separately reported assessments: geometric fidelity, stress prediction accuracy, mechanical relevance ranking, quantitative mechanical adaptability, observation robustness and critical-region reliability. The application-specific contribution is their coordinated use with numerically qualified scan-derived FE fields, material-point correspondence, fixed critical masks, context controls and spatial comparators. Physics-informed learning and shape-sensitivity theory offer related methodological foundations; MRAF diagnoses a predictor rather than adding a governing-equation residual or correcting its weights.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E26"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\00_protocol\\PROPOSED_METHOD_JOINT_ACCEPTANCE.json"
+    ],
+    "source_SHA256": [
+      "6c21d1b1f48d92fdfd664c339a35c8fcd7bfb5bd6f7b5b1a599700b52b8082aa"
+    ],
+    "reference_keys": [
+      "PHYSICS_ML",
+      "PINN",
+      "SHAPE_OPTIMIZATION"
+    ]
+  },
+  {
+    "claim_id": "C013",
+    "section": "1. Introduction",
+    "type": "p",
+    "claim": "We ask whether frozen models reproduce signed FE responses, whether observation changes alter predictions under fixed mechanics, and whether bounded response supervision preserves ordinary and critical-region accuracy together. Numerical verification is distinguished from experimental validation. The criteria were fixed before their respective evaluations; their synthesis into MRAF is application-specific, not a universal standard. The contribution is controlled evidence that correct regional ordering and comparatively good absolute prediction can coexist with inadequate quantitative adaptability. Potential consequences for optimization motivate the tests; no failed physical design or optimization campaign is claimed.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E01",
+      "E04",
+      "E07",
+      "E11",
+      "E13"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\03_independent\\FINAL_PAIRED_MECHANICS_INDEPENDENT_REVIEW.md",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\03_independent\\PERIPHERAL_OBSERVATION_INDEPENDENT_FINAL_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\07_independent\\INDEPENDENT_96_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\12_region_agnostic_execution\\independent\\FINAL_MECHANICAL_RESPONSE_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\independent\\INDEPENDENT_MRGL_PILOT_GATE.json"
+    ],
+    "source_SHA256": [
+      "698f1b96343587f879786b8c8083343d7be34354f2de26564a0872ff49f10b97",
+      "91bce2b29f90da760600f0ca6766eae3196e2a0a5ae06f34cf51bf98f687a152",
+      "4975f6b14a18d19d8131f4d473ef374b037c680076b58c0267ed74583214b80c",
+      "e50a74ffe9c450538123d62d730cae20d16e378c7fb6f2ea3e0e7a02f700b2e9",
+      "5d42cd13350f2e564585cd3cd0fe495036b51d2ee9a2df0de79dcd7376e4ccfb"
+    ],
+    "reference_keys": [
+      "VV_BOOK"
+    ]
+  },
+  {
+    "claim_id": "C014",
+    "section": "2.1. Data origin, observation domain and experimental units",
+    "type": "p",
+    "claim": "The ordinary stress-learning foundation comprises 13 specimens with the V1-S355-AW suffix: C02, C05, C16, E21, G04, G07, G08, G16, G25, H12, H19, X10 and X23. Their documentary parent identifiers define five groups, C, E, G, H and X, containing 3, 1, 5, 2 and 2 specimens. These identifiers support group-aware computational partitions, but manufacturing-batch and scan-session independence are not fully certified. The source scans and experimental metadata are attributed to Christian Dänekas, repository version 1.0. ",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E23"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\01_inventory\\INVENTORY_SUMMARY.json"
+    ],
+    "source_SHA256": [
+      "27ae47e539a19f3e2a6501d77cd5a2ab95bbec24824f9eb6346dc6463c5431cc"
+    ],
+    "reference_keys": [
+      "DATA_HANNOVER"
+    ]
+  },
+  {
+    "claim_id": "C015",
+    "section": "2.1. Data origin, observation domain and experimental units",
+    "type": "p",
+    "claim": "The diagnostic cohorts have different purposes and sizes. Peripheral observation is examined on C02 and X10. The frozen architecture response diagnostic uses C02 only. A later region-agnostic FE family supplies six unique physical interventions on C02, X10 and G08. The bounded method pilot fits one of those interventions, C02/Site 0, with G08 as validation and X10 as an internal test source. These sources had historical exposure during the research program; the final synthesis is not fresh blind external validation. Table 1 states the actual units, preventing prediction files, mesh levels and vertices from being counted as independent specimens.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E04",
+      "E07",
+      "E11",
+      "E13"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\03_independent\\PERIPHERAL_OBSERVATION_INDEPENDENT_FINAL_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\07_independent\\INDEPENDENT_96_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\12_region_agnostic_execution\\independent\\FINAL_MECHANICAL_RESPONSE_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\independent\\INDEPENDENT_MRGL_PILOT_GATE.json"
+    ],
+    "source_SHA256": [
+      "91bce2b29f90da760600f0ca6766eae3196e2a0a5ae06f34cf51bf98f687a152",
+      "4975f6b14a18d19d8131f4d473ef374b037c680076b58c0267ed74583214b80c",
+      "e50a74ffe9c450538123d62d730cae20d16e378c7fb6f2ea3e0e7a02f700b2e9",
+      "5d42cd13350f2e564585cd3cd0fe495036b51d2ee9a2df0de79dcd7376e4ccfb"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C016",
+    "section": "2.1. Data origin, observation domain and experimental units",
+    "type": "table",
+    "claim": "Evidence cohorts and information boundaries",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E04",
+      "E07",
+      "E11",
+      "E13",
+      "E23"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\03_independent\\PERIPHERAL_OBSERVATION_INDEPENDENT_FINAL_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\07_independent\\INDEPENDENT_96_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\12_region_agnostic_execution\\independent\\FINAL_MECHANICAL_RESPONSE_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\independent\\INDEPENDENT_MRGL_PILOT_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\01_inventory\\INVENTORY_SUMMARY.json"
+    ],
+    "source_SHA256": [
+      "91bce2b29f90da760600f0ca6766eae3196e2a0a5ae06f34cf51bf98f687a152",
+      "4975f6b14a18d19d8131f4d473ef374b037c680076b58c0267ed74583214b80c",
+      "e50a74ffe9c450538123d62d730cae20d16e378c7fb6f2ea3e0e7a02f700b2e9",
+      "5d42cd13350f2e564585cd3cd0fe495036b51d2ee9a2df0de79dcd7376e4ccfb",
+      "27ae47e539a19f3e2a6501d77cd5a2ab95bbec24824f9eb6346dc6463c5431cc"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C017",
+    "section": "2.1. Data origin, observation domain and experimental units",
+    "type": "p",
+    "claim": "Original source identities, surface triangles and vertex-area weights are preserved in the evaluation. The supplied front surface extends nominally 60 mm transversely and 28 mm longitudinally; the canonical P2 query domain is a fixed subset of 34,200 original points. A retained query is not re-centred, replaced or discarded to improve an error metric. Model descriptors may depend on observation, but the reference query identity and physical units do not. This permits paired changes to be measured at corresponding material points rather than by comparing unrelated point-cloud samples.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E04",
+      "E07",
+      "E12"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\03_independent\\PERIPHERAL_OBSERVATION_INDEPENDENT_FINAL_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\07_independent\\INDEPENDENT_96_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\12_region_agnostic_execution\\ALTERNATIVE_B_FE_RESPONSE_REPORT.md"
+    ],
+    "source_SHA256": [
+      "91bce2b29f90da760600f0ca6766eae3196e2a0a5ae06f34cf51bf98f687a152",
+      "4975f6b14a18d19d8131f4d473ef374b037c680076b58c0267ed74583214b80c",
+      "8c2ea8570dd9b197ad9f53982d9837bd079d6a04272f628ce1826c56d590404e"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C018",
+    "section": "2.2. Scan-derived volume, material and tensile boundary conditions",
+    "type": "p",
+    "claim": "The mechanical references use native ANSYS MAPDL 2023 R1 quadratic SOLID187 volumes derived from the supplied front surfaces. The front preserves the processed scan-derived manufacturing shape; the planar rear at nominal 19 mm thickness, inaccessible geometry, ports and the boundary construction remain model assumptions. The numerical study uses small-displacement isotropic linear elasticity with E = 210 GPa and Poisson ratio ν = 0.30. These are assumed properties, not independently measured specimen constants. A nominal tensile stress of 100 MPa provides a common numerical reference load and is not asserted to be the original fatigue-test stress.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E01",
+      "E12"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\03_independent\\FINAL_PAIRED_MECHANICS_INDEPENDENT_REVIEW.md",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\12_region_agnostic_execution\\ALTERNATIVE_B_FE_RESPONSE_REPORT.md"
+    ],
+    "source_SHA256": [
+      "698f1b96343587f879786b8c8083343d7be34354f2de26564a0872ff49f10b97",
+      "8c2ea8570dd9b197ad9f53982d9837bd079d6a04272f628ce1826c56d590404e"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C019",
+    "section": "2.2. Scan-derived volume, material and tensile boundary conditions",
+    "type": "p",
+    "claim": "The archived tensile formulation applies opposing port resultants of 53,200 N along canonical X at the documented load-line origin, with zero net applied bending moment. Six independent rigid-motion gauge constraints retain their archived locations and degrees of freedom. Their role is to remove rigid motion rather than introduce a newly tuned lateral clamp. Native databases, connectivity, load vectors and gauges are bound to the corresponding reference solution. This investigation reuses that verified formulation; it does not claim a newly tested boundary-condition ensemble or eliminate the influence of the truncated domain and assumed rear geometry.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E01",
+      "E12"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\03_independent\\FINAL_PAIRED_MECHANICS_INDEPENDENT_REVIEW.md",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\12_region_agnostic_execution\\ALTERNATIVE_B_FE_RESPONSE_REPORT.md"
+    ],
+    "source_SHA256": [
+      "698f1b96343587f879786b8c8083343d7be34354f2de26564a0872ff49f10b97",
+      "8c2ea8570dd9b197ad9f53982d9837bd079d6a04272f628ce1826c56d590404e"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C020",
+    "section": "2.2. Scan-derived volume, material and tensile boundary conditions",
+    "type": "p",
+    "claim": "For every physical comparison, the changed model is paired with its own unmodified reference on the same native or qualified conforming mesh. The reference is not replaced with an independently remeshed geometry during subtraction. Unchanged portions retain the corresponding baseline representation, while the prescribed physical displacement is applied only within the qualified field. The current source input to the neural model is the supplied measured coordinate plus the actual FE-realized change. No additional intervention-stage smoothing or substitution of a parametric weld is used to construct the learned input.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E01",
+      "E07",
+      "E12"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\03_independent\\FINAL_PAIRED_MECHANICS_INDEPENDENT_REVIEW.md",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\07_independent\\INDEPENDENT_96_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\12_region_agnostic_execution\\ALTERNATIVE_B_FE_RESPONSE_REPORT.md"
+    ],
+    "source_SHA256": [
+      "698f1b96343587f879786b8c8083343d7be34354f2de26564a0872ff49f10b97",
+      "4975f6b14a18d19d8131f4d473ef374b037c680076b58c0267ed74583214b80c",
+      "8c2ea8570dd9b197ad9f53982d9837bd079d6a04272f628ce1826c56d590404e"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C021",
+    "section": "2.3. Geometric and numerical qualification",
+    "type": "p",
+    "claim": "Geometric qualification separates baseline reconstruction error from intentional displacement. Regional RMS, maxima and area-weighted Q95/Q99 reconstruction quantities, together with the defined surface-overlay checks, are archived in Supplementary Section S1. For the final C02 fine conforming baseline, regional RMS values are approximately 0.00050–0.00097 mm and the maximum across the listed regions is approximately 0.01122 mm. These quantities describe the numerical reconstruction relative to the supplied geometry; they do not certify raw-scan registration accuracy, a physical weld-toe radius or an independently measured notch shape.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E02",
+      "E03",
+      "E28"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\03_independent\\FINAL_BASELINE_PRESERVATION_INDEPENDENT_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\05_main_resume\\final_baseline_fidelity\\BASELINE_AND_PERTURBATION_REGIONAL_METRICS.csv",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\03_independent\\FINAL_BASELINE_PRESERVATION_INDEPENDENT_REVIEW.md"
+    ],
+    "source_SHA256": [
+      "92ab1be5dd467aaf24d94059ab648b08b0de56079fdfbfe17d87ab5715ef0d67",
+      "f759d0f11e3c15f7e03d07d6a855829ce21f68baf22a89fabf893063c55138db",
+      "c890bd63c614cf75e34ba39934f390cee2e103f6ceb4ff63c9b81a8619deaa0d"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C022",
+    "section": "2.3. Geometric and numerical qualification",
+    "type": "p",
+    "claim": "The unmodified C02 conforming references differ from the original verified FE field by whole-field normalized L2 errors of 0.5548% and 0.5810% for coarse and fine levels. Maximum regional errors are 1.0060% and 1.0696%, respectively. Coarse-to-fine baseline L2 is 0.15134%, High95 overlap is 0.993831542 and mapping coverage is 1.000. These absolute reference differences remain distinct from paired perturbation responses. Passing them supports numerical consistency within the model; it is not a bound on all physical surface or model-form uncertainty.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E01"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\03_independent\\FINAL_PAIRED_MECHANICS_INDEPENDENT_REVIEW.md"
+    ],
+    "source_SHA256": [
+      "698f1b96343587f879786b8c8083343d7be34354f2de26564a0872ff49f10b97"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C023",
+    "section": "2.3. Geometric and numerical qualification",
+    "type": "p",
+    "claim": "Independent recovery uses a separately implemented quadratic tetrahedral constitutive calculation from saved native displacements. For the first eight-case pilot, maximum raw tensile-stress and regularized-field discrepancies are 3.29×10⁻¹⁰ MPa and 1.22×10⁻¹¹ MPa; selected native tensor comparisons agree within 5.28×10⁻⁶ MPa. Force and moment residuals are approximately 10⁻¹¹ in the archived normalizations. Positive continuous changed-element Jacobian bounds and adopted unchanged-element certificates support the deformed volume. These floating-precision polynomial checks are not interval-arithmetic or experimental certification.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E01"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\03_independent\\FINAL_PAIRED_MECHANICS_INDEPENDENT_REVIEW.md"
+    ],
+    "source_SHA256": [
+      "698f1b96343587f879786b8c8083343d7be34354f2de26564a0872ff49f10b97"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C024",
+    "section": "2.3. Geometric and numerical qualification",
+    "type": "p",
+    "claim": "Two-mesh, NULL-repeat and mapping contrasts quantify numerical response resolution. A response norm must exceed three times the applicable empirical numerical screen, and its relative coarse-to-fine discrepancy must not exceed 0.20. The region-agnostic family satisfies all 12 whole-field and 24 critical resolution tests. The maximum whole-field and critical mesh fractions are 1.503% and 2.890%. Primary and secondary target definitions can differ more than these mesh fractions, so they remain distinct required evaluations rather than interchangeable opportunities to select a favorable result.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E11",
+      "E12"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\12_region_agnostic_execution\\independent\\FINAL_MECHANICAL_RESPONSE_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\12_region_agnostic_execution\\ALTERNATIVE_B_FE_RESPONSE_REPORT.md"
+    ],
+    "source_SHA256": [
+      "e50a74ffe9c450538123d62d730cae20d16e378c7fb6f2ea3e0e7a02f700b2e9",
+      "8c2ea8570dd9b197ad9f53982d9837bd079d6a04272f628ce1826c56d590404e"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C025",
+    "section": "2.3. Geometric and numerical qualification",
+    "type": "figure",
+    "claim": "Complete assessment methodology and the six MRAF dimensions. Upper panels show actual provider-processed C02 front coordinates, native quadratic-volume nodes and sampled corner edges, and the saved baseline FE T2 field. The native volume view is a display subset rather than an exact curved-edge rendering. The planar rear, nominal thickness and tensile boundary construction are assumptions, whereas the front is measurement-derived. Two controlled branches distinguish observation-only changes under fixed physics from physical geometric changes with paired FE references. D4 denotes quantitative mechanical adaptability. Their outputs feed six separately reported assessments; no aggregate relevance score is used. Boxes and arrows are conceptual workflow annotations, not synthetic quantitative evidence.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E12",
+      "E23"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\12_region_agnostic_execution\\ALTERNATIVE_B_FE_RESPONSE_REPORT.md",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\01_inventory\\INVENTORY_SUMMARY.json"
+    ],
+    "source_SHA256": [
+      "8c2ea8570dd9b197ad9f53982d9837bd079d6a04272f628ce1826c56d590404e",
+      "27ae47e539a19f3e2a6501d77cd5a2ab95bbec24824f9eb6346dc6463c5431cc"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C026",
+    "section": "3.1. Required inputs and assessment contract",
+    "type": "p",
+    "claim": "Figure 1 outlines the assessment workflow. MRAF takes the supplied surface S, a reference geometry X⁰, a physically changed geometry X¹, observation operators O, corresponding FE fields y⁰ and y¹, and physical stress predictors gθ=100fθ, where fθ is the implemented dimensionless output. The common evaluation set Q contains the original material identities with positive areas aᵢ. Coordinates are in millimetres and stresses in MPa. Geometry/mesh/BVP bindings, numerical uncertainty screens and original High95/Q99 masks complete the input contract. Predictions and references are compared only after identity and coverage checks. The six dimensions are reported separately as measured quantities with pass, fail or not-testable status; no weighted aggregate relevance score is constructed.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E01",
+      "E07",
+      "E11",
+      "E26"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\03_independent\\FINAL_PAIRED_MECHANICS_INDEPENDENT_REVIEW.md",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\07_independent\\INDEPENDENT_96_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\12_region_agnostic_execution\\independent\\FINAL_MECHANICAL_RESPONSE_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\00_protocol\\PROPOSED_METHOD_JOINT_ACCEPTANCE.json"
+    ],
+    "source_SHA256": [
+      "698f1b96343587f879786b8c8083343d7be34354f2de26564a0872ff49f10b97",
+      "4975f6b14a18d19d8131f4d473ef374b037c680076b58c0267ed74583214b80c",
+      "e50a74ffe9c450538123d62d730cae20d16e378c7fb6f2ea3e0e7a02f700b2e9",
+      "6c21d1b1f48d92fdfd664c339a35c8fcd7bfb5bd6f7b5b1a599700b52b8082aa"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C027",
+    "section": "3.1. Required inputs and assessment contract",
+    "type": "p",
+    "claim": "The scalar reference is the clipped maximum principal tensile stress, averaged with original vertex-area weights over a 1 mm material neighborhood for primary T2. Secondary T2 uses current-coordinate 3D chord distance and the same areas. Both definitions are retained. The operator averages principal scalars, not tensors; the physical-change response uses each mesh’s own unperturbed reference.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E01",
+      "E12"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\03_independent\\FINAL_PAIRED_MECHANICS_INDEPENDENT_REVIEW.md",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\12_region_agnostic_execution\\ALTERNATIVE_B_FE_RESPONSE_REPORT.md"
+    ],
+    "source_SHA256": [
+      "698f1b96343587f879786b8c8083343d7be34354f2de26564a0872ff49f10b97",
+      "8c2ea8570dd9b197ad9f53982d9837bd079d6a04272f628ce1826c56d590404e"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C028",
+    "section": "3.1. Required inputs and assessment contract",
+    "type": "equation",
+    "claim": "sᵢ=max(λmax(σᵢ),0); yᵢ=Σⱼ∈Nᵢ aⱼsⱼ / Σⱼ∈Nᵢ aⱼ.",
+    "status": "Implementation transcription / existing metric formalization",
+    "evidence_ids": [
+      "E12"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\12_region_agnostic_execution\\ALTERNATIVE_B_FE_RESPONSE_REPORT.md"
+    ],
+    "source_SHA256": [
+      "8c2ea8570dd9b197ad9f53982d9837bd079d6a04272f628ce1826c56d590404e"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C029",
+    "section": "3.1. Required inputs and assessment contract",
+    "type": "equation",
+    "claim": "‖v‖a²=Σᵢ∈Q aᵢvᵢ²; Δy=y¹−y⁰; Δŷ=gθ(X¹)−gθ(X⁰).",
+    "status": "Implementation transcription / existing metric formalization",
+    "evidence_ids": [
+      "E07",
+      "E12"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\07_independent\\INDEPENDENT_96_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\12_region_agnostic_execution\\ALTERNATIVE_B_FE_RESPONSE_REPORT.md"
+    ],
+    "source_SHA256": [
+      "4975f6b14a18d19d8131f4d473ef374b037c680076b58c0267ed74583214b80c",
+      "8c2ea8570dd9b197ad9f53982d9837bd079d6a04272f628ce1826c56d590404e"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C030",
+    "section": "3.2. Dimension-specific procedures and operational criteria",
+    "type": "p",
+    "claim": "D1 — Geometric fidelity. Register original identities and weights, quantify the baseline reconstruction discrepancy, then verify that the changed field is confined to its prescribed support. For the tabulated regional reconstruction quantities, eᵢ is the vertical discrepancy between the reconstructed and supplied surfaces at common XY. Report its area-weighted RMS, maximum absolute value and weighted Q95/Q99. Separate these baseline quantities from intentional displacement. Admissibility additionally requires the archived topology, positive-Jacobian, mapping and within-source/site-pair footprint/RMS gates. No new universal geometric error tolerance is introduced; the numerical surface-preservation certificates define admissibility for each model.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E02",
+      "E03",
+      "E28"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\03_independent\\FINAL_BASELINE_PRESERVATION_INDEPENDENT_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\05_main_resume\\final_baseline_fidelity\\BASELINE_AND_PERTURBATION_REGIONAL_METRICS.csv",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\03_independent\\FINAL_BASELINE_PRESERVATION_INDEPENDENT_REVIEW.md"
+    ],
+    "source_SHA256": [
+      "92ab1be5dd467aaf24d94059ab648b08b0de56079fdfbfe17d87ab5715ef0d67",
+      "f759d0f11e3c15f7e03d07d6a855829ce21f68baf22a89fabf893063c55138db",
+      "c890bd63c614cf75e34ba39934f390cee2e103f6ceb4ff63c9b81a8619deaa0d"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C031",
+    "section": "3.2. Dimension-specific procedures and operational criteria",
+    "type": "equation",
+    "claim": "RMSg=√(Σaᵢeᵢ²/Σaᵢ); dg,max=maxᵢ|eᵢ|.",
+    "status": "Implementation transcription / existing metric formalization",
+    "evidence_ids": [
+      "E03"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\05_main_resume\\final_baseline_fidelity\\BASELINE_AND_PERTURBATION_REGIONAL_METRICS.csv"
+    ],
+    "source_SHA256": [
+      "f759d0f11e3c15f7e03d07d6a855829ce21f68baf22a89fabf893063c55138db"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C032",
+    "section": "3.2. Dimension-specific procedures and operational criteria",
+    "type": "p",
+    "claim": "D2 — Stress prediction accuracy. Score the absolute predicted field against the corresponding FE reference using normalized L2 and area-weighted MAE. In the model comparison, accuracy is constrained by the existing noninferiority rules relative to B0: whole-field L2, MAE and High95 MAE ratios cannot exceed 1.02. The FE reference’s separate 2% whole-field/3% regional mesh checks are not absolute neural-network accuracy thresholds. Thus an acceptable baseline comparison does not automatically qualify the predicted response.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E13",
+      "E16",
+      "E26"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\independent\\INDEPENDENT_MRGL_PILOT_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\evaluation_float64\\results_final\\ALL90_ORDINARY_STRESS_METRICS.csv",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\00_protocol\\PROPOSED_METHOD_JOINT_ACCEPTANCE.json"
+    ],
+    "source_SHA256": [
+      "5d42cd13350f2e564585cd3cd0fe495036b51d2ee9a2df0de79dcd7376e4ccfb",
+      "727916c608e5bfe3caceb9b19c6d2c636199aeaed5adba57bf1632f1b8ab3970",
+      "6c21d1b1f48d92fdfd664c339a35c8fcd7bfb5bd6f7b5b1a599700b52b8082aa"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C033",
+    "section": "3.2. Dimension-specific procedures and operational criteria",
+    "type": "equation",
+    "claim": "Eσ=‖ŷ−y‖a/‖y‖a; MAEσ=Σaᵢ|ŷᵢ−yᵢ|/Σaᵢ.",
+    "status": "Implementation transcription / existing metric formalization",
+    "evidence_ids": [
+      "E16"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\evaluation_float64\\results_final\\ALL90_ORDINARY_STRESS_METRICS.csv"
+    ],
+    "source_SHA256": [
+      "727916c608e5bfe3caceb9b19c6d2c636199aeaed5adba57bf1632f1b8ab3970"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C034",
+    "section": "3.2. Dimension-specific procedures and operational criteria",
+    "type": "p",
+    "claim": "D3 — Mechanical relevance ranking. Within each qualified source and intervention family, compare FE response norms under the prescribed area/displacement matching. The first C02 family uses Mᵣ=‖Δyᵣ‖a/‖yref‖a with a common fixed reference denominator. An FE pair is eligible only when its gap exceeds three times the summed numerical norm screens uᵣ and uₛ, normalized by that same denominator. The predicted order passes only if it matches the eligible FE order and its own gap exceeds three times the summed ML screens. Each ML screen is the maximum of the norm of the coarse–fine predicted response-field difference and paired software replay norm, using the same normalization. A mismatch or unresolved predicted gap cannot pass; these adverse outcomes remain in the eligible-pair accounting. An unresolved FE pair is not scored. No regional importance is assigned in advance.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E01",
+      "E07",
+      "E11"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\03_independent\\FINAL_PAIRED_MECHANICS_INDEPENDENT_REVIEW.md",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\07_independent\\INDEPENDENT_96_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\12_region_agnostic_execution\\independent\\FINAL_MECHANICAL_RESPONSE_GATE.json"
+    ],
+    "source_SHA256": [
+      "698f1b96343587f879786b8c8083343d7be34354f2de26564a0872ff49f10b97",
+      "4975f6b14a18d19d8131f4d473ef374b037c680076b58c0267ed74583214b80c",
+      "e50a74ffe9c450538123d62d730cae20d16e378c7fb6f2ea3e0e7a02f700b2e9"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C035",
+    "section": "3.2. Dimension-specific procedures and operational criteria",
+    "type": "equation",
+    "claim": "Mᵣ=‖Δyᵣ‖a/‖yref‖a; |Mᵣ−Mₛ|>3(uᵣ+uₛ).",
+    "status": "Implementation transcription / existing metric formalization",
+    "evidence_ids": [
+      "E01"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\03_independent\\FINAL_PAIRED_MECHANICS_INDEPENDENT_REVIEW.md"
+    ],
+    "source_SHA256": [
+      "698f1b96343587f879786b8c8083343d7be34354f2de26564a0872ff49f10b97"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C036",
+    "section": "3.2. Dimension-specific procedures and operational criteria",
+    "type": "p",
+    "claim": "D4 — Quantitative mechanical adaptability. Evaluate the signed difference field using response L2 EΔ, relative magnitude error AΔ, weighted spatial correlation ρa and area-weighted sign agreement SΔ. The retained criteria are EΔ≤0.20, AΔ≤0.20, ρa≥0.80 and SΔ≥0.80. The sign mask R contains points satisfying the protocol’s FE numerical-resolution condition; empty or otherwise unresolved cases are not testable. Report response/error RMS in MPa beside relative errors. A norm match or correct ranking cannot replace any field criterion.",
+    "status": "Implementation transcription / existing metric formalization",
+    "evidence_ids": [
+      "E07",
+      "E09",
+      "E26",
+      "E29"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\07_independent\\INDEPENDENT_96_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\GEOMETRIC_ADAPTABILITY_REPORT.md",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\00_protocol\\PROPOSED_METHOD_JOINT_ACCEPTANCE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\score_pilot.py"
+    ],
+    "source_SHA256": [
+      "4975f6b14a18d19d8131f4d473ef374b037c680076b58c0267ed74583214b80c",
+      "43bcffb56fad1b90be59cee26e4352a3774858421e064d9a341dd276c7ea8012",
+      "6c21d1b1f48d92fdfd664c339a35c8fcd7bfb5bd6f7b5b1a599700b52b8082aa",
+      "43f1facf18a173f6c2ed9dde851980bc3acb2bad9592027e25517a60a0a5c46c"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C037",
+    "section": "3.2. Dimension-specific procedures and operational criteria",
+    "type": "equation",
+    "claim": "EΔ=‖Δŷ−Δy‖a/‖Δy‖a; AΔ=|‖Δŷ‖a/‖Δy‖a−1|.",
+    "status": "Implementation transcription / existing metric formalization",
+    "evidence_ids": [
+      "E29"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\score_pilot.py"
+    ],
+    "source_SHA256": [
+      "43f1facf18a173f6c2ed9dde851980bc3acb2bad9592027e25517a60a0a5c46c"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C038",
+    "section": "3.2. Dimension-specific procedures and operational criteria",
+    "type": "equation",
+    "claim": "ρa=Σaᵢ(Δŷᵢ−meanₐΔŷ)(Δyᵢ−meanₐΔy)/(‖Δŷ−meanₐΔŷ‖a‖Δy−meanₐΔy‖a).",
+    "status": "Implementation transcription / existing metric formalization",
+    "evidence_ids": [
+      "E29"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\score_pilot.py"
+    ],
+    "source_SHA256": [
+      "43f1facf18a173f6c2ed9dde851980bc3acb2bad9592027e25517a60a0a5c46c"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C039",
+    "section": "3.2. Dimension-specific procedures and operational criteria",
+    "type": "p",
+    "claim": "In the correlation definition, μŷ and μy are original-area-weighted means of the two response fields. Sign agreement is the weighted fraction of eligible points having identical predicted and FE signs. The bounded pilot uses R={i:|Δyᵢ|>3uᵢ}, with uᵢ from the corresponding FE mesh/NULL/mapping screen. The earlier frozen diagnostic also retains its separately declared conservative software-qualified mask as a secondary result.",
+    "status": "Implementation transcription / existing metric formalization",
+    "evidence_ids": [
+      "E07",
+      "E29"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\07_independent\\INDEPENDENT_96_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\score_pilot.py"
+    ],
+    "source_SHA256": [
+      "4975f6b14a18d19d8131f4d473ef374b037c680076b58c0267ed74583214b80c",
+      "43f1facf18a173f6c2ed9dde851980bc3acb2bad9592027e25517a60a0a5c46c"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C040",
+    "section": "3.2. Dimension-specific procedures and operational criteria",
+    "type": "equation",
+    "claim": "SΔ=Σᵢ∈R aᵢ I[sign(Δŷᵢ)=sign(Δyᵢ)]/Σᵢ∈R aᵢ.",
+    "status": "Implementation transcription / existing metric formalization",
+    "evidence_ids": [
+      "E29"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\score_pilot.py"
+    ],
+    "source_SHA256": [
+      "43f1facf18a173f6c2ed9dde851980bc3acb2bad9592027e25517a60a0a5c46c"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C041",
+    "section": "3.2. Dimension-specific procedures and operational criteria",
+    "type": "p",
+    "claim": "D5 — Observation robustness. Keep FE geometry, loading, queries and targets fixed while applying the qualified observation operator O. Drift D is the norm of the changed prediction relative to the FULL prediction, divided by the unchanged reference norm. The operational limit is D≤0.02. When B0 drift is at least 0.02, a candidate also requires at least 50% reduction and an improvement exceeding three times the sum of the candidate and B0 paired software bounds. F111 is a privileged descriptor control, not a deployable reconstruction. Physically changed inputs and observation-only inputs are never merged into one robustness quantity.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E04",
+      "E26"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\03_independent\\PERIPHERAL_OBSERVATION_INDEPENDENT_FINAL_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\00_protocol\\PROPOSED_METHOD_JOINT_ACCEPTANCE.json"
+    ],
+    "source_SHA256": [
+      "91bce2b29f90da760600f0ca6766eae3196e2a0a5ae06f34cf51bf98f687a152",
+      "6c21d1b1f48d92fdfd664c339a35c8fcd7bfb5bd6f7b5b1a599700b52b8082aa"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C042",
+    "section": "3.2. Dimension-specific procedures and operational criteria",
+    "type": "equation",
+    "claim": "D(O)=‖gθ(OX)−gθ(X)‖a/‖y⁰‖a.",
+    "status": "Implementation transcription / existing metric formalization",
+    "evidence_ids": [
+      "E04"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\03_independent\\PERIPHERAL_OBSERVATION_INDEPENDENT_FINAL_GATE.json"
+    ],
+    "source_SHA256": [
+      "91bce2b29f90da760600f0ca6766eae3196e2a0a5ae06f34cf51bf98f687a152"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C043",
+    "section": "3.2. Dimension-specific procedures and operational criteria",
+    "type": "p",
+    "claim": "D6 — Critical-region reliability. Evaluate response error on the fixed original High95 and Q99 material masks C, and evaluate absolute stress MAE, own95 IoU and original-Q99 missed area separately. The response limit is EΔ,C≤0.30 on numerically resolved critical fields. Noninferiority additionally limits High95 MAE to 1.02 times B0, High95 IoU decrease to 0.01 and Q99 missed-fraction increase to 0.01. H and Ĥ below use their respective area-weighted 95th-percentile thresholds on the same full query domain. Missing masks or unresolved fields remain not testable.",
+    "status": "Implementation transcription / existing metric formalization",
+    "evidence_ids": [
+      "E13",
+      "E26",
+      "E29"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\independent\\INDEPENDENT_MRGL_PILOT_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\00_protocol\\PROPOSED_METHOD_JOINT_ACCEPTANCE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\score_pilot.py"
+    ],
+    "source_SHA256": [
+      "5d42cd13350f2e564585cd3cd0fe495036b51d2ee9a2df0de79dcd7376e4ccfb",
+      "6c21d1b1f48d92fdfd664c339a35c8fcd7bfb5bd6f7b5b1a599700b52b8082aa",
+      "43f1facf18a173f6c2ed9dde851980bc3acb2bad9592027e25517a60a0a5c46c"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C044",
+    "section": "3.2. Dimension-specific procedures and operational criteria",
+    "type": "equation",
+    "claim": "EΔ,C=‖(Δŷ−Δy)|C‖a/‖Δy|C‖a; IoU95=A(H∩Ĥ)/A(H∪Ĥ).",
+    "status": "Implementation transcription / existing metric formalization",
+    "evidence_ids": [
+      "E29"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\score_pilot.py"
+    ],
+    "source_SHA256": [
+      "43f1facf18a173f6c2ed9dde851980bc3acb2bad9592027e25517a60a0a5c46c"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C045",
+    "section": "3.2. Dimension-specific procedures and operational criteria",
+    "type": "p",
+    "claim": "Critical response qualification also uses the archived empirical upper screen E⁺. Let uC be the FE numerical norm screen on C, ε the paired software replay bound in MPa and AC=Σᵢ∈C aᵢ. When ‖Δy|C‖a>uC, the upper screen below must not exceed 0.30; otherwise the bound is unavailable. These are operational numerical screens, not statistical confidence limits. The original-Q99 missed fraction is the area fraction of Q99 points predicted below the original FE 99th-percentile threshold q99.",
+    "status": "Implementation transcription / existing metric formalization",
+    "evidence_ids": [
+      "E13",
+      "E29",
+      "E36"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\independent\\INDEPENDENT_MRGL_PILOT_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\score_pilot.py",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\restore_original_guard_semantics.py"
+    ],
+    "source_SHA256": [
+      "5d42cd13350f2e564585cd3cd0fe495036b51d2ee9a2df0de79dcd7376e4ccfb",
+      "43f1facf18a173f6c2ed9dde851980bc3acb2bad9592027e25517a60a0a5c46c",
+      "d8377dbf637b92cfb92f180a3e5eec627f0a212df43ae1690a46ee2152f25f5d"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C046",
+    "section": "3.2. Dimension-specific procedures and operational criteria",
+    "type": "equation",
+    "claim": "E⁺Δ,C=(‖error|C‖a+uC+ε√AC)/(‖Δy|C‖a−uC).",
+    "status": "Implementation transcription / existing metric formalization",
+    "evidence_ids": [
+      "E29"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\score_pilot.py"
+    ],
+    "source_SHA256": [
+      "43f1facf18a173f6c2ed9dde851980bc3acb2bad9592027e25517a60a0a5c46c"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C047",
+    "section": "3.2. Dimension-specific procedures and operational criteria",
+    "type": "equation",
+    "claim": "Miss99=A({i∈Q99:ŷᵢ<q99})/A(Q99).",
+    "status": "Implementation transcription / existing metric formalization",
+    "evidence_ids": [
+      "E36"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\restore_original_guard_semantics.py"
+    ],
+    "source_SHA256": [
+      "d8377dbf637b92cfb92f180a3e5eec627f0a212df43ae1690a46ee2152f25f5d"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C048",
+    "section": "3.2. Dimension-specific procedures and operational criteria",
+    "type": "p",
+    "claim": "MRAF reports the six dimensions jointly without collapsing them into one score. The existing method-comparison rule requires all applicable response, observation and noninferiority guards, plus at least 20% response improvement over B0 beyond paired numerical screens. For whole-field qualification the empirical upper response error E⁺Δ,Q obtained from the upper-screen formula with C=Q must also be ≤0.20; point EΔ alone is descriptive. A not-testable mandatory endpoint prevents a complete qualification claim. Table 2 summarizes the six dimensions and their rules. Favorable aggregate error cannot compensate for a critical mechanical failure.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E26"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\00_protocol\\PROPOSED_METHOD_JOINT_ACCEPTANCE.json"
+    ],
+    "source_SHA256": [
+      "6c21d1b1f48d92fdfd664c339a35c8fcd7bfb5bd6f7b5b1a599700b52b8082aa"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C049",
+    "section": "3.2. Dimension-specific procedures and operational criteria",
+    "type": "table",
+    "claim": "MRAF inputs, procedures and unchanged interpretation rules",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E01",
+      "E04",
+      "E13",
+      "E26"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\03_independent\\FINAL_PAIRED_MECHANICS_INDEPENDENT_REVIEW.md",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\03_independent\\PERIPHERAL_OBSERVATION_INDEPENDENT_FINAL_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\independent\\INDEPENDENT_MRGL_PILOT_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\00_protocol\\PROPOSED_METHOD_JOINT_ACCEPTANCE.json"
+    ],
+    "source_SHA256": [
+      "698f1b96343587f879786b8c8083343d7be34354f2de26564a0872ff49f10b97",
+      "91bce2b29f90da760600f0ca6766eae3196e2a0a5ae06f34cf51bf98f687a152",
+      "5d42cd13350f2e564585cd3cd0fe495036b51d2ee9a2df0de79dcd7376e4ccfb",
+      "6c21d1b1f48d92fdfd664c339a35c8fcd7bfb5bd6f7b5b1a599700b52b8082aa"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C050",
+    "section": "3.3. Observation-only and descriptor controls",
+    "type": "p",
+    "claim": "The peripheral observation experiment progressively removes qualified parent-metal visibility on C02 and X10 while retaining the protected computational crown/transition envelope, all original P2 queries, original critical reference regions and required local geometric support. Nominal study fractions are approximately 1%, 5%, 10% and the maximum admissible crop; actual removed areas are used in figures. This digital operation does not remove material from the FE solid or change loading. The FE reference therefore remains exactly the same, and prediction drift is a model/input effect rather than a physical response.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E04",
+      "E05"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\03_independent\\PERIPHERAL_OBSERVATION_INDEPENDENT_FINAL_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\06_peripheral_digital_cropping\\INDEPENDENT_PERIPHERAL_CROPPING_REPORT.md"
+    ],
+    "source_SHA256": [
+      "91bce2b29f90da760600f0ca6766eae3196e2a0a5ae06f34cf51bf98f687a152",
+      "15ccdf6f48bba43cec933b0ce58635af2357fe322ace891c42edfb6521671d08"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C051",
+    "section": "3.3. Observation-only and descriptor controls",
+    "type": "p",
+    "claim": "Native F000 descriptors are computed from the restricted observation. F111 replaces three selected groups with FULL-derived values: coordinate centering, geometric coordinate spans and surface-normal statistics. It does so inside the corresponding cropped input rather than restoring hidden geometry. This is a privileged information diagnostic. Comparing F000 with F111 isolates the effect of those replacements conditionally on that cropped graph/context; comparing FULL with a crop also changes visible context and may alter local tie selections after rebuilding the search structure. F111 cannot be treated as a deployable missing-data reconstruction.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E04",
+      "E05"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\03_independent\\PERIPHERAL_OBSERVATION_INDEPENDENT_FINAL_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\06_peripheral_digital_cropping\\INDEPENDENT_PERIPHERAL_CROPPING_REPORT.md"
+    ],
+    "source_SHA256": [
+      "91bce2b29f90da760600f0ca6766eae3196e2a0a5ae06f34cf51bf98f687a152",
+      "15ccdf6f48bba43cec933b0ce58635af2357fe322ace891c42edfb6521671d08"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C052",
+    "section": "3.3. Observation-only and descriptor controls",
+    "type": "p",
+    "claim": "The 92-field grid includes 12 reused archived FULL predictions and 80 restricted predictions. N1 and N2 are evaluated with F000 and F111 for two frozen seeds, while N3 retains its own descriptor formulation and visible global context. N1, N2 and N3 are feature/training variants of the same historical SurfacePT backbone. Their display names are not evidence of three different neural architectures. Every seed and progressive fraction is retained in the complete tables, including cases where reduced drift accompanies worse critical-region accuracy.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E04",
+      "E06"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\03_independent\\PERIPHERAL_OBSERVATION_INDEPENDENT_FINAL_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\06_peripheral_digital_cropping\\COMPLETE_CASE_METRICS.csv"
+    ],
+    "source_SHA256": [
+      "91bce2b29f90da760600f0ca6766eae3196e2a0a5ae06f34cf51bf98f687a152",
+      "8f87801b9fe7abf43b6051089c2b1f6d6a48cfdcd7b025ec0f7803a609a98d3c"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C053",
+    "section": "3.4. Physical interventions and frozen architecture diagnostic",
+    "type": "p",
+    "claim": "The first physical family contains two qualified C02 supports, described as transition and far-parent proxies, on two conforming mesh levels. Each level has its own baseline, NULL repeat and two changed solutions. Their finite Global-Z cap is negative 0.10 mm. Footprint and RMS matching are assessed using the original unrounded geometry criteria, without accepting a nearly passing discrepancy by rounding. This family provides the paired regional order used in the frozen-model assessment. It remains separate from the later region-agnostic native-volume family.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E01",
+      "E07"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\03_independent\\FINAL_PAIRED_MECHANICS_INDEPENDENT_REVIEW.md",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\07_independent\\INDEPENDENT_96_GATE.json"
+    ],
+    "source_SHA256": [
+      "698f1b96343587f879786b8c8083343d7be34354f2de26564a0872ff49f10b97",
+      "4975f6b14a18d19d8131f4d473ef374b037c680076b58c0267ed74583214b80c"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C054",
+    "section": "3.4. Physical interventions and frozen architecture diagnostic",
+    "type": "p",
+    "claim": "The 96 frozen physical prediction fields contain two blocks. The genuine architecture block uses PointNet-derived regression, Static EdgeConv and SurfacePT adaptations with 6,817, 6,946 and 7,228 parameters. The other block evaluates historical SurfacePT feature variants. Both use two frozen seeds, two physical supports, two mesh levels and two context policies. These are small project-specific regressors, not exact replicas of the original classification benchmarks. The experiment tests the trained implementations and their representations, not an architecture family in isolation.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E07",
+      "E08"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\07_independent\\INDEPENDENT_96_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\AUTONOMOUS_MECHANICAL_RELEVANCE_REPORT.md"
+    ],
+    "source_SHA256": [
+      "4975f6b14a18d19d8131f4d473ef374b037c680076b58c0267ed74583214b80c",
+      "43c274a25aa5d31e891f9dd42ceaf91d4f6d67fd09586d4ad13e47327aad1737"
+    ],
+    "reference_keys": [
+      "POINTNET",
+      "DGCNN",
+      "POINT_TRANSFORMER"
+    ]
+  },
+  {
+    "claim_id": "C055",
+    "section": "3.4. Physical interventions and frozen architecture diagnostic",
+    "type": "p",
+    "claim": "Native context is recomputed from the current physical input. The paired control fixes baseline context source identities but supplies their current coordinates and current features. It therefore removes context-point reselection without replacing the physical geometry with old values. Legitimate changes in geometric neighborhoods and their interactions can remain. The comparison is a diagnostic control and is not equivalent to F111. Its error difference cannot identify a unique architectural cause or an additive percentage of error caused by sampling.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E09",
+      "E10"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\GEOMETRIC_ADAPTABILITY_REPORT.md",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\08_synthesis\\GENUINE12_FINE_CONTEXT_CONTRASTS.csv"
+    ],
+    "source_SHA256": [
+      "43bcffb56fad1b90be59cee26e4352a3774858421e064d9a341dd276c7ea8012",
+      "92cb9bac66ca53638e584032a1afa28da6e78e5c9d1dda67f0da83b9f47b0f48"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C056",
+    "section": "3.5. Region-agnostic FE labels and bounded response supervision",
+    "type": "p",
+    "claim": "The later family selects admissible compact supports by geometry-only rules without requiring a TRANS, FAR or toe class as a model input or importance target. Two supports on each of C02, X10 and G08 yield six unique physical interventions. The existing native volumes are reused, with M1 and M2 physical cases and two G08 NULL repeats requiring 14 new solutions. The cap is negative 0.10 mm and the analytic compact kernel radius is 4 mm. Its analytic smoothness does not make the quadratic FE surface trace globally C2. A recorded opposite-sign interpolation excursion of 0.000121511 mm also prevents interpreting the field as a strict removal-only grinding instruction.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E11",
+      "E12"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\12_region_agnostic_execution\\independent\\FINAL_MECHANICAL_RESPONSE_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\12_region_agnostic_execution\\ALTERNATIVE_B_FE_RESPONSE_REPORT.md"
+    ],
+    "source_SHA256": [
+      "e50a74ffe9c450538123d62d730cae20d16e378c7fb6f2ea3e0e7a02f700b2e9",
+      "8c2ea8570dd9b197ad9f53982d9837bd079d6a04272f628ce1826c56d590404e"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C057",
+    "section": "3.5. Region-agnostic FE labels and bounded response supervision",
+    "type": "p",
+    "claim": "The original 2% realized footprint-area and RMS matching criteria apply within each source/site pair at each mesh level; the largest accepted discrepancy is 1.709756944%. Cross-mesh source and curved-area discrepancies reach 3.044307855% and 2.339793243%. They are separately disclosed diagnostics, not passes against an invented 2% cross-mesh criterion. Response mesh differences include both discretization and the slightly different realized physical fields. All selected supports lie on the left side of the transverse domain, so side and position diversity remain restricted.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E12"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\12_region_agnostic_execution\\ALTERNATIVE_B_FE_RESPONSE_REPORT.md"
+    ],
+    "source_SHA256": [
+      "8c2ea8570dd9b197ad9f53982d9837bd079d6a04272f628ce1826c56d590404e"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C058",
+    "section": "3.5. Region-agnostic FE labels and bounded response supervision",
+    "type": "p",
+    "claim": "The bounded learning comparison uses B0 ordinary absolute-stress supervision, B1 altered representation/support, B2 observation augmentation and consistency, B3 signed-response coupling, and B4 combined response and observation objectives. All B0–B4 variants receive the same baseline and Site 0 absolute FE targets, query sequence, architecture size and update budget. The signed response is derivable from those same paired absolute labels. B3 and B4 change objective coupling and scaling; they do not receive an independent extra mechanical dataset. No manual weld-region importance multiplier, critical-region weight or source/site class is supplied to the predictor.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E13",
+      "E14"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\independent\\INDEPENDENT_MRGL_PILOT_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\MRGL_BOUNDED_METHOD_DEVELOPMENT_REPORT.md"
+    ],
+    "source_SHA256": [
+      "5d42cd13350f2e564585cd3cd0fe495036b51d2ee9a2df0de79dcd7376e4ccfb",
+      "3fcb50597f329a2464d57fe051657cd5462954da8ebf01c8abb42d35248e0b18"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C059",
+    "section": "3.5. Region-agnostic FE labels and bounded response supervision",
+    "type": "p",
+    "claim": "Let bᵢ=fθ(X⁰)ᵢ, vᵢ=fθ(X¹)ᵢ and cᵢ=fθ(OX⁰)ᵢ denote the implemented dimensionless outputs, with physical prediction 100fθ MPa. Training targets are tᵢ=y⁰ᵢ/100 and dᵢ=y¹ᵢ−y⁰ᵢ in MPa. Every update draws B=512 query indices with replacement using probability aᵢ/Σa. The following are unweighted minibatch means because the area weighting is already implemented by sampling. There is no second area multiplier in the loss.",
+    "status": "Implementation transcription / existing metric formalization",
+    "evidence_ids": [
+      "E30",
+      "E31"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\train_pilot.py",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\EXECUTABLE_PROTOCOL.json"
+    ],
+    "source_SHA256": [
+      "e8ed1086b3c6613c400424ad22091e00ff7c3013debd40feca845733aa06c7ce",
+      "f6bc4abf9c4af57e147eee03223c5e429a746ae33e5ec57993748644f1d99305"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C060",
+    "section": "3.5. Region-agnostic FE labels and bounded response supervision",
+    "type": "equation",
+    "claim": "Labs=(1/(2B))Σ[(bᵢ−tᵢ)²+(vᵢ−tᵢ−dᵢ/100)²].",
+    "status": "Implementation transcription / existing metric formalization",
+    "evidence_ids": [
+      "E30"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\train_pilot.py"
+    ],
+    "source_SHA256": [
+      "e8ed1086b3c6613c400424ad22091e00ff7c3013debd40feca845733aa06c7ce"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C061",
+    "section": "3.5. Region-agnostic FE labels and bounded response supervision",
+    "type": "equation",
+    "claim": "Lm=(1/B)Σ[(100(vᵢ−bᵢ)−dᵢ)/sΔ]².",
+    "status": "Implementation transcription / existing metric formalization",
+    "evidence_ids": [
+      "E30"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\train_pilot.py"
+    ],
+    "source_SHA256": [
+      "e8ed1086b3c6613c400424ad22091e00ff7c3013debd40feca845733aa06c7ce"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C062",
+    "section": "3.5. Region-agnostic FE labels and bounded response supervision",
+    "type": "equation",
+    "claim": "Lo=(1/B)Σ[(cᵢ−bᵢ)²+(cᵢ−tᵢ)²].",
+    "status": "Implementation transcription / existing metric formalization",
+    "evidence_ids": [
+      "E30"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\train_pilot.py"
+    ],
+    "source_SHA256": [
+      "e8ed1086b3c6613c400424ad22091e00ff7c3013debd40feca845733aa06c7ce"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C063",
+    "section": "3.5. Region-agnostic FE labels and bounded response supervision",
+    "type": "equation",
+    "claim": "L=Labs+λmLm+λoLo.",
+    "status": "Implementation transcription / existing metric formalization",
+    "evidence_ids": [
+      "E30"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\train_pilot.py"
+    ],
+    "source_SHA256": [
+      "e8ed1086b3c6613c400424ad22091e00ff7c3013debd40feca845733aa06c7ce"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C064",
+    "section": "3.5. Region-agnostic FE labels and bounded response supervision",
+    "type": "p",
+    "claim": "Table 3 gives the exact objective coefficients. The observation objective is the sum of a prediction-consistency term and a crop absolute-target term; it has no factor of one half. Gradients propagate through both paired predictions—neither branch is detached. The single training response scale is sΔ=max(RMSa(d),3unoise)=0.511389061064216 MPa, where the recorded TRAIN noise RMS is 0.001592879374235384 MPa. Only C02/Site0 supplies this scale and the primary response labels. Secondary T2 is evaluated separately, not used to fit the model.",
+    "status": "Implementation transcription / existing metric formalization",
+    "evidence_ids": [
+      "E30",
+      "E31"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\train_pilot.py",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\EXECUTABLE_PROTOCOL.json"
+    ],
+    "source_SHA256": [
+      "e8ed1086b3c6613c400424ad22091e00ff7c3013debd40feca845733aa06c7ce",
+      "f6bc4abf9c4af57e147eee03223c5e429a746ae33e5ec57993748644f1d99305"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C065",
+    "section": "3.5. Region-agnostic FE labels and bounded response supervision",
+    "type": "table",
+    "claim": "Exact objective coefficients and representations in the bounded comparison",
+    "status": "Implementation transcription / existing metric formalization",
+    "evidence_ids": [
+      "E30",
+      "E31",
+      "E32"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\train_pilot.py",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\EXECUTABLE_PROTOCOL.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\architectures.py"
+    ],
+    "source_SHA256": [
+      "e8ed1086b3c6613c400424ad22091e00ff7c3013debd40feca845733aa06c7ce",
+      "f6bc4abf9c4af57e147eee03223c5e429a746ae33e5ec57993748644f1d99305",
+      "7eedab2b428e824c22167264722caacde2cd4c53f90b1ee9c3eae4de3aaebc90"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C066",
+    "section": "3.5. Region-agnostic FE labels and bounded response supervision",
+    "type": "p",
+    "claim": "All variants execute the same baseline, changed and crop forwards. OBS0 and OBS1 alternate by update index. Thus B0/B1 have zero observation-loss weight despite executing the crop forward; B2/B4 receive both consistency and crop labels. The optimizer is AdamW with learning rate 0.001 and weight decay 0.0001, 80 epochs of 10 updates, cosine scheduling to 0.00001 and global gradient-norm clipping at 1.0. The seed is 20261021 and epoch80 is fixed before evaluation. No validation/test normalization fitting or response-based checkpoint selection is used.",
+    "status": "Implementation transcription / existing metric formalization",
+    "evidence_ids": [
+      "E30",
+      "E31"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\train_pilot.py",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\EXECUTABLE_PROTOCOL.json"
+    ],
+    "source_SHA256": [
+      "e8ed1086b3c6613c400424ad22091e00ff7c3013debd40feca845733aa06c7ce",
+      "f6bc4abf9c4af57e147eee03223c5e429a746ae33e5ec57993748644f1d99305"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C067",
+    "section": "3.5. Region-agnostic FE labels and bounded response supervision",
+    "type": "p",
+    "claim": "The SurfacePT encoder is Linear(19,24)–GELU–Linear(24,24). For query feature Fᵢ, hᵢ=φ(Fᵢ). Its first bank contains 16 nearest 3D vertices; the other two select nearest observed vertices to 16 XY-ring offsets at 1 and 3 mm, with the query Z retained. They are ring-sampled banks, not ball neighborhoods. For each set, positional embedding pᵢⱼ=MLP(Fᵢ,1:3−Fⱼ,1:3) and vector attention are applied as written below, with softmax over neighbors separately in each feature channel. Learned softmax coefficients β combine the three scales. Mean-encoded visible context is concatenated with the local aggregate, followed by an MLP update, residual LayerNorm and MLP(24,24,1) output.",
+    "status": "Implementation transcription / existing metric formalization",
+    "evidence_ids": [
+      "E32",
+      "E33"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\architectures.py",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\phase_A\\src\\models.py"
+    ],
+    "source_SHA256": [
+      "7eedab2b428e824c22167264722caacde2cd4c53f90b1ee9c3eae4de3aaebc90",
+      "4bfa0bf123ab9e728bcb4b8e58f966df50ef7e00b5389bc0b8b0b6829ab9d9da"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C068",
+    "section": "3.5. Region-agnostic FE labels and bounded response supervision",
+    "type": "equation",
+    "claim": "αᵢⱼ=softmaxⱼ Att(Qhᵢ−Khⱼ+pᵢⱼ); zᵢ=Σₛ βₛΣⱼ∈Nᵢₛ αᵢⱼ⊙(Vhⱼ+pᵢⱼ).",
+    "status": "Implementation transcription / existing metric formalization",
+    "evidence_ids": [
+      "E33"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\phase_A\\src\\models.py"
+    ],
+    "source_SHA256": [
+      "4bfa0bf123ab9e728bcb4b8e58f966df50ef7e00b5389bc0b8b0b6829ab9d9da"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C069",
+    "section": "3.5. Region-agnostic FE labels and bounded response supervision",
+    "type": "p",
+    "claim": "B1 retains the same 7,228-parameter SurfacePT but changes input construction and context support. It uses physical XYZ/60 without observed recentering, current normals, local spans and local statistics. Its 4×4 query-centred XY token offsets span −6 to 6 mm; tokens with observed XY proximity above 0.8 mm are masked to zero before encoding, and all 16 encoded tokens are averaged. This is not a mask-normalized mean of occupied tokens. Other variants use 4,096 visible area-quantile context points. The 19-channel map and all MLP dimensions are provided in Supplementary Sections S7–S8.",
+    "status": "Implementation transcription / existing metric formalization",
+    "evidence_ids": [
+      "E31",
+      "E32"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\EXECUTABLE_PROTOCOL.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\architectures.py"
+    ],
+    "source_SHA256": [
+      "f6bc4abf9c4af57e147eee03223c5e429a746ae33e5ec57993748644f1d99305",
+      "7eedab2b428e824c22167264722caacde2cd4c53f90b1ee9c3eae4de3aaebc90"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C070",
+    "section": "3.5. Region-agnostic FE labels and bounded response supervision",
+    "type": "p",
+    "claim": "The genuine frozen PointNet-derived regressor uses a 19→28→28 encoder and concatenates query, context-mean and context-max embeddings before a 84→40→28 fusion, residual LayerNorm and 28→28→1 output. Static EdgeConv uses width26; an edge MLP consumes [hᵢ,hⱼ−hᵢ,Fⱼ,1:3−Fᵢ,1:3], followed by Linear–GELU and neighbor max pooling at three stored scales. Learned scale coefficients, a global-context mean, 52→26→26 fusion, residual LayerNorm and a 26→26→1 output complete the model. Its graph is not recomputed in latent feature space. Parameter counts are 6,817 and 6,946, respectively. These are size-controlled regression implementations of the cited architectural ideas.",
+    "status": "Implementation transcription / existing metric formalization",
+    "evidence_ids": [
+      "E33"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\phase_A\\src\\models.py"
+    ],
+    "source_SHA256": [
+      "4bfa0bf123ab9e728bcb4b8e58f966df50ef7e00b5389bc0b8b0b6829ab9d9da"
+    ],
+    "reference_keys": [
+      "POINTNET",
+      "DGCNN"
+    ]
+  },
+  {
+    "claim_id": "C071",
+    "section": "3.5. Region-agnostic FE labels and bounded response supervision",
+    "type": "p",
+    "claim": "The XYZ-only control is a 3→82→82→1 GELU MLP with 7,217 parameters, fed only current XYZ/60. Evaluation uses frozen weights and actual current geometry. Native and fixed-context policies share the same predicted task, and each prediction is scored against both required T2 definitions with all original queries retained.",
+    "status": "Implementation transcription / existing metric formalization",
+    "evidence_ids": [
+      "E32",
+      "E34"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\architectures.py",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\SOURCE_METADATA_ERRATUM.md"
+    ],
+    "source_SHA256": [
+      "7eedab2b428e824c22167264722caacde2cd4c53f90b1ee9c3eae4de3aaebc90",
+      "2899d72b16a34e896124c0e1162c017629d054b18fb6c03abc55b34778f5043d"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C072",
+    "section": "3.5. Region-agnostic FE labels and bounded response supervision",
+    "type": "p",
+    "claim": "The six-run comparison fits C02/Site0, validates on G08/Site0 and evaluates X10 as an internal held-out source. Site2 is excluded from fitting and selection on every source. B1 changes both descriptors and context support; B2/B4 combine augmentation with consistency. These information differences are part of the interpretation, rather than isolated single-factor ablations.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E13",
+      "E14"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\independent\\INDEPENDENT_MRGL_PILOT_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\MRGL_BOUNDED_METHOD_DEVELOPMENT_REPORT.md"
+    ],
+    "source_SHA256": [
+      "5d42cd13350f2e564585cd3cd0fe495036b51d2ee9a2df0de79dcd7376e4ccfb",
+      "3fcb50597f329a2464d57fe051657cd5462954da8ebf01c8abb42d35248e0b18"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C073",
+    "section": "3.5. Region-agnostic FE labels and bounded response supervision",
+    "type": "p",
+    "claim": "The bounded-pilot checkpoints are evaluated in float64 with exact casts of the original float32 input values. Chunk and query-subset consistency are checked before scoring; the maximum canonical replay discrepancy is approximately 3.55×10⁻¹³ MPa. Absolute and response metrics retain the original own95-IoU and Q99 definitions. G08 lacks qualified peripheral observation pairs in this pilot and is reported as not testable for that endpoint.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E13",
+      "E14"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\independent\\INDEPENDENT_MRGL_PILOT_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\MRGL_BOUNDED_METHOD_DEVELOPMENT_REPORT.md"
+    ],
+    "source_SHA256": [
+      "5d42cd13350f2e564585cd3cd0fe495036b51d2ee9a2df0de79dcd7376e4ccfb",
+      "3fcb50597f329a2464d57fe051657cd5462954da8ebf01c8abb42d35248e0b18"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C074",
+    "section": "3.6. Position, template and residual-identifiability controls",
+    "type": "p",
+    "claim": "A position-only predictor and translated TRAIN-only response template challenge the neural comparisons. Translation uses known intervention centres without fitting to target response labels. Such centre information is privileged relative to an arbitrary single-geometry prediction task, and the template is a diagnostic comparator. Its historical finite query domain can leave target queries unsupported. Previously zero-filled values are retained as a historical implementation diagnostic but are not qualified physical responses. All original target queries remain in the account, and unsupported regions are identified explicitly.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E14",
+      "E17"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\MRGL_BOUNDED_METHOD_DEVELOPMENT_REPORT.md",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\14_geometry_specific_design\\GEOMETRY_SPECIFIC_IDENTIFIABILITY_REPORT.md"
+    ],
+    "source_SHA256": [
+      "3fcb50597f329a2464d57fe051657cd5462954da8ebf01c8abb42d35248e0b18",
+      "c107910656162bb86d09ec537a1d2b63aab1faac58e0b30238ee10a36914a2fe"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C075",
+    "section": "3.6. Position, template and residual-identifiability controls",
+    "type": "p",
+    "claim": "The residual assessment compares 30 nonself directed transfers among six interventions under both required T2 definitions. It retains whole-domain, fixed critical-region and fully covered local R4 quantities. Descriptive template skill is 1 − ‖residual‖²/‖target response‖². This is not an orthogonal explained-variance decomposition or a causal percentage of mechanics explained by position. A nonzero residual can contain geometry, source, location, boundary context and interpolation/domain effects. Source/position design-rank checks therefore precede any claim that measured geometry provides identifiable residual learning information.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E17",
+      "E18"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\14_geometry_specific_design\\GEOMETRY_SPECIFIC_IDENTIFIABILITY_REPORT.md",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\14_geometry_specific_design\\independent\\INDEPENDENT_RESIDUAL_IDENTIFIABILITY_GATE.json"
+    ],
+    "source_SHA256": [
+      "c107910656162bb86d09ec537a1d2b63aab1faac58e0b30238ee10a36914a2fe",
+      "62b9ecec579cad5734f328d7023908a55271749621812f20f779b2a7b4abd29b"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C076",
+    "section": "4.1. Qualified responses separate global and critical mechanical effects",
+    "type": "p",
+    "claim": "The first C02 family resolves the two physical response magnitudes and their order. The fine transition and far-parent normalized responses are 0.0011463833 and 0.0000953420, respectively. Their paired mesh fractions are 0.38159% and 0.19366%, and the difference exceeds the specified separation margin. This is a larger response for the transition proxy in this particular experiment, not a stress reduction or a fatigue-strength improvement. It supplies a resolved ordering target while leaving quantitative signed response as a separate test.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E01"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\03_independent\\FINAL_PAIRED_MECHANICS_INDEPENDENT_REVIEW.md"
+    ],
+    "source_SHA256": [
+      "698f1b96343587f879786b8c8083343d7be34354f2de26564a0872ff49f10b97"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C077",
+    "section": "4.1. Qualified responses separate global and critical mechanical effects",
+    "type": "p",
+    "claim": "For the six region-agnostic interventions, primary response RMS spans approximately 0.511–0.721 MPa. Positive and negative lobes coexist, with fine primary changes ranging from −4.317149 to 7.236452 MPa. A near-zero signed mean can therefore reflect cancellation. The required material-patch and current-distance targets give field contrasts of 2.009–11.805%, exceeding mesh effects in several cases. Both definitions pass resolution, but their numerical agreement is not exact and they are not counted as separate physical specimens.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E11",
+      "E12"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\12_region_agnostic_execution\\independent\\FINAL_MECHANICAL_RESPONSE_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\12_region_agnostic_execution\\ALTERNATIVE_B_FE_RESPONSE_REPORT.md"
+    ],
+    "source_SHA256": [
+      "e50a74ffe9c450538123d62d730cae20d16e378c7fb6f2ea3e0e7a02f700b2e9",
+      "8c2ea8570dd9b197ad9f53982d9837bd079d6a04272f628ce1826c56d590404e"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C078",
+    "section": "4.1. Qualified responses separate global and critical mechanical effects",
+    "type": "p",
+    "claim": "G08 illustrates why global response magnitude is insufficient. Sites 0 and2 produce primary whole-field RMS changes of 0.612760 and 0.617350 MPa, but their original-High95 response RMS values are 0.344676 and 0.0053135 MPa, approximately 64.87-fold apart. Both critical changes are numerically resolved. Figure 2 shows the signed fields and fixed critical region together with all six global/critical magnitudes. Conversely, nearly equal site norms must not be converted into certain importance labels: only two of six within-source norm-order comparisons across the required target definitions pass the independent separation margin.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E11",
+      "E12"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\12_region_agnostic_execution\\independent\\FINAL_MECHANICAL_RESPONSE_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\12_region_agnostic_execution\\ALTERNATIVE_B_FE_RESPONSE_REPORT.md"
+    ],
+    "source_SHA256": [
+      "e50a74ffe9c450538123d62d730cae20d16e378c7fb6f2ea3e0e7a02f700b2e9",
+      "8c2ea8570dd9b197ad9f53982d9837bd079d6a04272f628ce1826c56d590404e"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C079",
+    "section": "4.1. Qualified responses separate global and critical mechanical effects",
+    "type": "figure",
+    "claim": "Qualified mechanical response under the region-agnostic native-volume family. (a,b) Actual saved G08 Site 0 and Site 2 primary signed T2 fields, plotted on the same ±7.5 MPa scale; white circles locate the prescribed R4 supports and black contours mark original High95 regions. (c) Fine-mesh whole-P2 and fixed-High95 response RMS for all six interventions; the logarithmic scale retains small critical changes. Both target definitions pass the archived numerical screens, but the plotted primary values are not interchangeable with the earlier C02 conforming-family values.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E11",
+      "E12"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\12_region_agnostic_execution\\independent\\FINAL_MECHANICAL_RESPONSE_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\12_region_agnostic_execution\\ALTERNATIVE_B_FE_RESPONSE_REPORT.md"
+    ],
+    "source_SHA256": [
+      "e50a74ffe9c450538123d62d730cae20d16e378c7fb6f2ea3e0e7a02f700b2e9",
+      "8c2ea8570dd9b197ad9f53982d9837bd079d6a04272f628ce1826c56d590404e"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C080",
+    "section": "4.2. Observation stability does not ensure critical-region reliability",
+    "type": "p",
+    "claim": "At the maximum admissible crops, removed visible area is 12.191% on C02 and 12.379% on X10. The two-seed mean native N1 drift is 9.489% and 6.231%, respectively, normalized by the unchanged FE field. F111 reduces these values to 0.214% and 0.957%. N2 has smaller but still appreciable native drifts of 4.496% and 3.615%, reduced to 0.588% and 1.084%. N3 is less observation-sensitive in these examples but does not thereby establish mechanically correct physical adaptability.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E04",
+      "E05"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\03_independent\\PERIPHERAL_OBSERVATION_INDEPENDENT_FINAL_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\06_peripheral_digital_cropping\\INDEPENDENT_PERIPHERAL_CROPPING_REPORT.md"
+    ],
+    "source_SHA256": [
+      "91bce2b29f90da760600f0ca6766eae3196e2a0a5ae06f34cf51bf98f687a152",
+      "15ccdf6f48bba43cec933b0ce58635af2357fe322ace891c42edfb6521671d08"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C081",
+    "section": "4.2. Observation stability does not ensure critical-region reliability",
+    "type": "p",
+    "claim": "The progressive results and maximum-crop seedwise critical errors are shown in Figure 3. Across the 32 native/F111 paired comparisons, F111 reduces drift in all cases. Nevertheless, 20 cases have worse original-High95 MAE and 16 have lower High95 IoU. These counts preserve all qualifying sources, seeds and progressive fractions rather than selecting a favorable crop. Descriptor replacement explains an important representation dependence, but a more stable output is not necessarily a more accurate or more reliable critical field.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E04",
+      "E06"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\03_independent\\PERIPHERAL_OBSERVATION_INDEPENDENT_FINAL_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\06_peripheral_digital_cropping\\COMPLETE_CASE_METRICS.csv"
+    ],
+    "source_SHA256": [
+      "91bce2b29f90da760600f0ca6766eae3196e2a0a5ae06f34cf51bf98f687a152",
+      "8f87801b9fe7abf43b6051089c2b1f6d6a48cfdcd7b025ec0f7803a609a98d3c"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C082",
+    "section": "4.2. Observation stability does not ensure critical-region reliability",
+    "type": "p",
+    "claim": "The observation result does not demonstrate that peripheral material is mechanically unimportant. The FE problem remains unchanged by experimental construction; a physical modification of that material would require its own qualified FE response. Likewise, the observation and regional physical experiments do not establish a strict matched mechanical/ML rank reversal or a meaningful ratio of observation drift to physical importance. They provide complementary diagnostics with different interventions and denominators.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E01",
+      "E04"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\03_independent\\FINAL_PAIRED_MECHANICS_INDEPENDENT_REVIEW.md",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\03_independent\\PERIPHERAL_OBSERVATION_INDEPENDENT_FINAL_GATE.json"
+    ],
+    "source_SHA256": [
+      "698f1b96343587f879786b8c8083343d7be34354f2de26564a0872ff49f10b97",
+      "91bce2b29f90da760600f0ca6766eae3196e2a0a5ae06f34cf51bf98f687a152"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C083",
+    "section": "4.2. Observation stability does not ensure critical-region reliability",
+    "type": "figure",
+    "claim": "Observation-only sensitivity and critical reliability. Upper panels show progressive removed visible area versus FE-normalized drift on C02 and X10. Lines are descriptive two-seed means; shading spans the two seeds and is not a confidence interval. Lower panels retain both seeds at the maximum crop, linking native circles to privileged F111 triangles for original-High95 MAE. The FE solid, loading and reference stresses remain unchanged. Protected geometry and all original queries are retained; natural neighborhood/context covariates remain disclosed.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E04",
+      "E05",
+      "E06"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\03_independent\\PERIPHERAL_OBSERVATION_INDEPENDENT_FINAL_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\06_peripheral_digital_cropping\\INDEPENDENT_PERIPHERAL_CROPPING_REPORT.md",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\06_peripheral_digital_cropping\\COMPLETE_CASE_METRICS.csv"
+    ],
+    "source_SHA256": [
+      "91bce2b29f90da760600f0ca6766eae3196e2a0a5ae06f34cf51bf98f687a152",
+      "15ccdf6f48bba43cec933b0ce58635af2357fe322ace891c42edfb6521671d08",
+      "8f87801b9fe7abf43b6051089c2b1f6d6a48cfdcd7b025ec0f7803a609a98d3c"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C084",
+    "section": "4.3. Regional ordering and quantitative physical adaptation diverge",
+    "type": "p",
+    "claim": "Across the 96-field frozen diagnostic, 22 of 24 resolved regional-order comparisons are correct. The genuine architecture block contributes 10 of 12 and the historical feature block contributes 12 of 12. PointNet-derived native context reverses the order in both seeds, while fixed identities restore it; Static EdgeConv and SurfacePT preserve the order under both policies. These are output-based two-support comparisons. They do not show that the models recovered a general causal map of local mechanical significance.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E07",
+      "E08"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\07_independent\\INDEPENDENT_96_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\AUTONOMOUS_MECHANICAL_RELEVANCE_REPORT.md"
+    ],
+    "source_SHA256": [
+      "4975f6b14a18d19d8131f4d473ef374b037c680076b58c0267ed74583214b80c",
+      "43c274a25aa5d31e891f9dd42ceaf91d4f6d67fd09586d4ad13e47327aad1737"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C085",
+    "section": "4.3. Regional ordering and quantitative physical adaptation diverge",
+    "type": "p",
+    "claim": "No response field meets the normalized L2 criterion of 0.20. No field passes the specified signed-agreement or spatial-correlation threshold, and only two magnitude point estimates pass; both correspond to the same PointNet seed/intervention reproduced on two meshes. The 192 fixed critical-region response rows fail their empirical error criterion. Critical sign masks are a separate issue: a region without resolved sign support does not yield evidence of a failed or successful sign prediction. The rejection of its response error relies on its own qualified error screen.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E07",
+      "E09"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\07_independent\\INDEPENDENT_96_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\GEOMETRIC_ADAPTABILITY_REPORT.md"
+    ],
+    "source_SHA256": [
+      "4975f6b14a18d19d8131f4d473ef374b037c680076b58c0267ed74583214b80c",
+      "43bcffb56fad1b90be59cee26e4352a3774858421e064d9a341dd276c7ea8012"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C086",
+    "section": "4.3. Regional ordering and quantitative physical adaptation diverge",
+    "type": "p",
+    "claim": "The matched ordinary baseline fields are considerably closer to their references than the predicted change fields are to the physical responses. On the fine mesh, ordinary baseline L2 ranges are 0.1197–0.1531 for PointNet-derived regression, 0.1353–0.1375 for Static EdgeConv and 0.1276–0.1420 for SurfacePT. These are absolute stress-field errors against each own conforming reference, not response-normalized errors. The contrast quantifies the distinction between approximating the stress field and adapting its prediction to a small genuine geometric change.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E27",
+      "E09"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\08_synthesis\\ALL96_ORDINARY_STRESS_ACCURACY_SUPPLEMENT.csv",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\GEOMETRIC_ADAPTABILITY_REPORT.md"
+    ],
+    "source_SHA256": [
+      "bf45084faca41be8157f09b810e582940edc5fd373121aaf52db74dedf466f59",
+      "43bcffb56fad1b90be59cee26e4352a3774858421e064d9a341dd276c7ea8012"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C087",
+    "section": "4.3. Regional ordering and quantitative physical adaptation diverge",
+    "type": "p",
+    "claim": "Figure 4 separates relative response errors from absolute error RMS for the genuine fine-mesh cases. The fine C02 FE response RMS is 0.0812179 MPa for the transition intervention and 0.0067545 MPa for the far-parent intervention. Thus a large normalized error can accompany a small absolute MPa error. The absence of an acceptable response remains meaningful within the operational test, but the ratio is not a universal measure of structural consequence, nor does it quantify unknown measurement error.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E09",
+      "E10"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\GEOMETRIC_ADAPTABILITY_REPORT.md",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\08_synthesis\\GENUINE12_FINE_CONTEXT_CONTRASTS.csv"
+    ],
+    "source_SHA256": [
+      "43bcffb56fad1b90be59cee26e4352a3774858421e064d9a341dd276c7ea8012",
+      "92cb9bac66ca53638e584032a1afa28da6e78e5c9d1dda67f0da83b9f47b0f48"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C088",
+    "section": "4.3. Regional ordering and quantitative physical adaptation diverge",
+    "type": "p",
+    "claim": "Context fixing has its largest effect on PointNet far-parent seed 20261022: response L2 decreases from 139.0209 to 1.50999 and error RMS from 0.939045 to 0.0101996 MPa. The remaining error still exceeds the FE response RMS and fails the criterion. Static EdgeConv and SurfacePT show smaller changes and remain inadequate. The same observation rules out a complete explanation by arbitrary point reselection, without uniquely attributing the remainder to the backbone or loss. The identity ‖e_native‖² = ‖e_fixed‖² + ‖c‖² + 2⟨e_fixed,c⟩ retains a cross term, so paired error reductions are not additive causal fractions.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E09",
+      "E10"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\GEOMETRIC_ADAPTABILITY_REPORT.md",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\08_synthesis\\GENUINE12_FINE_CONTEXT_CONTRASTS.csv"
+    ],
+    "source_SHA256": [
+      "43bcffb56fad1b90be59cee26e4352a3774858421e064d9a341dd276c7ea8012",
+      "92cb9bac66ca53638e584032a1afa28da6e78e5c9d1dda67f0da83b9f47b0f48"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C089",
+    "section": "4.3. Regional ordering and quantitative physical adaptation diverge",
+    "type": "figure",
+    "claim": "Genuine architecture adaptations under physical changes of C02. All fine-mesh cases for two seeds and two context policies are shown; the 48 historical feature-variant fields are tabulated separately in the supplement. Left panels give response-normalized L2 with the 0.20 criterion dashed and the algebraic zero-response reference dotted. Right panels give response-error RMS, with the corresponding FE response RMS dotted. Fixed IDs retain current physical coordinates and features. The log scales preserve large relative changes and small absolute responses; neither mesh copies nor seeds are independent specimens.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E07",
+      "E09",
+      "E10"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\07_independent\\INDEPENDENT_96_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\GEOMETRIC_ADAPTABILITY_REPORT.md",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\08_synthesis\\GENUINE12_FINE_CONTEXT_CONTRASTS.csv"
+    ],
+    "source_SHA256": [
+      "4975f6b14a18d19d8131f4d473ef374b037c680076b58c0267ed74583214b80c",
+      "43bcffb56fad1b90be59cee26e4352a3774858421e064d9a341dd276c7ea8012",
+      "92cb9bac66ca53638e584032a1afa28da6e78e5c9d1dda67f0da83b9f47b0f48"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C090",
+    "section": "4.4. Signed-response supervision improves global behavior without joint success",
+    "type": "p",
+    "claim": "The bounded pilot produces a substantial global response improvement. For G08/Site 0 primary T2, B3 reduces response L2 from B0’s 0.887684 to 0.426366, an improvement of 51.97%. Its magnitude ratio is 0.9669 and spatial correlation 0.9066. However, signed agreement is 0.6247 and Q99 response L2 is 10.6167. Correct overall norm and improved correlation therefore do not establish a correctly distributed signed critical response. The translated TRAIN-only template has a lower historical global error of 0.319858, subject to the domain limitations described below.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E13",
+      "E14"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\independent\\INDEPENDENT_MRGL_PILOT_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\MRGL_BOUNDED_METHOD_DEVELOPMENT_REPORT.md"
+    ],
+    "source_SHA256": [
+      "5d42cd13350f2e564585cd3cd0fe495036b51d2ee9a2df0de79dcd7376e4ccfb",
+      "3fcb50597f329a2464d57fe051657cd5462954da8ebf01c8abb42d35248e0b18"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C091",
+    "section": "4.4. Signed-response supervision improves global behavior without joint success",
+    "type": "p",
+    "claim": "All 16 held-out B3/B4 source/site/T2 joint cases fail. The smallest B3 response L2 across all sources and both definitions is 0.2001319581, above the 0.20 criterion; B4’s minimum is 0.2062532163. Even the best in-sample proximity to the limit does not resolve the held-out field and critical-region discrepancies. Neither variant satisfies joint mechanical reliability.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E13",
+      "E15"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\independent\\INDEPENDENT_MRGL_PILOT_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\evaluation_float64\\results_final\\MODEL_SUMMARY.csv"
+    ],
+    "source_SHA256": [
+      "5d42cd13350f2e564585cd3cd0fe495036b51d2ee9a2df0de79dcd7376e4ccfb",
+      "24525405bbfd87d3a07e524216e1a35d8de958b418014815788aaeffb04e37dc"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C092",
+    "section": "4.4. Signed-response supervision improves global behavior without joint success",
+    "type": "p",
+    "claim": "Ordinary stress accuracy and critical reliability can move in opposite directions. On X10, B3 improves FULL ordinary L2 from 0.2122 to 0.1638 relative to B0, while original-High95 MAE rises from 28.8461 to 34.3200 MPa and own95 IoU falls from 0.7140 to 0.4321. B4 improves ordinary L2 to 0.1585 but has High95 MAE 31.7744 MPa and IoU 0.4534. These adverse outcomes are retained in Table 4 and Figure 5. They demonstrate an observed tradeoff, not measured negative gradient interference or proof that a different loss weighting would solve it.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E13",
+      "E14",
+      "E16"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\independent\\INDEPENDENT_MRGL_PILOT_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\MRGL_BOUNDED_METHOD_DEVELOPMENT_REPORT.md",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\evaluation_float64\\results_final\\ALL90_ORDINARY_STRESS_METRICS.csv"
+    ],
+    "source_SHA256": [
+      "5d42cd13350f2e564585cd3cd0fe495036b51d2ee9a2df0de79dcd7376e4ccfb",
+      "3fcb50597f329a2464d57fe051657cd5462954da8ebf01c8abb42d35248e0b18",
+      "727916c608e5bfe3caceb9b19c6d2c636199aeaed5adba57bf1632f1b8ab3970"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C093",
+    "section": "4.4. Signed-response supervision improves global behavior without joint success",
+    "type": "table",
+    "claim": "Internal X10 comparison: ordinary FULL accuracy and Site0 primary response",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E13",
+      "E14",
+      "E16"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\independent\\INDEPENDENT_MRGL_PILOT_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\MRGL_BOUNDED_METHOD_DEVELOPMENT_REPORT.md",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\evaluation_float64\\results_final\\ALL90_ORDINARY_STRESS_METRICS.csv"
+    ],
+    "source_SHA256": [
+      "5d42cd13350f2e564585cd3cd0fe495036b51d2ee9a2df0de79dcd7376e4ccfb",
+      "3fcb50597f329a2464d57fe051657cd5462954da8ebf01c8abb42d35248e0b18",
+      "727916c608e5bfe3caceb9b19c6d2c636199aeaed5adba57bf1632f1b8ab3970"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C094",
+    "section": "4.4. Signed-response supervision improves global behavior without joint success",
+    "type": "p",
+    "claim": "Table 4 keeps ordinary baseline metrics distinct from physical response metrics; its response column is Site 0 primary T2. All sites and target definitions are provided in the supplement. The template is not an absolute stress predictor and its asterisk marks the historical incomplete domain, not an unqualified superiority claim. Figure 5 additionally compares actual saved FE and B3 response fields at identical query identities; it displays real model predictions rather than reference labels masquerading as network outputs.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E14",
+      "E16",
+      "E17"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\MRGL_BOUNDED_METHOD_DEVELOPMENT_REPORT.md",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\evaluation_float64\\results_final\\ALL90_ORDINARY_STRESS_METRICS.csv",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\14_geometry_specific_design\\GEOMETRY_SPECIFIC_IDENTIFIABILITY_REPORT.md"
+    ],
+    "source_SHA256": [
+      "3fcb50597f329a2464d57fe051657cd5462954da8ebf01c8abb42d35248e0b18",
+      "727916c608e5bfe3caceb9b19c6d2c636199aeaed5adba57bf1632f1b8ab3970",
+      "c107910656162bb86d09ec537a1d2b63aab1faac58e0b30238ee10a36914a2fe"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C095",
+    "section": "4.4. Signed-response supervision improves global behavior without joint success",
+    "type": "p",
+    "claim": "Observation consistency also fails to rescue the joint method. At the larger X10 crop, B0 drift is 0.108829 and B4 drift 0.063243. This is a reduction, but it exceeds 0.02 and does not reach the required 50% reduction. B1 can be much more stable while remaining physically inadequate. The XYZ-only control has zero crop drift because the query coordinates do not change; that stability contains no proof of mechanical relevance. G08 observation robustness remains untestable, and no missing views are manufactured to complete the joint assessment.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E13",
+      "E14"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\independent\\INDEPENDENT_MRGL_PILOT_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\MRGL_BOUNDED_METHOD_DEVELOPMENT_REPORT.md"
+    ],
+    "source_SHA256": [
+      "5d42cd13350f2e564585cd3cd0fe495036b51d2ee9a2df0de79dcd7376e4ccfb",
+      "3fcb50597f329a2464d57fe051657cd5462954da8ebf01c8abb42d35248e0b18"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C096",
+    "section": "4.4. Signed-response supervision improves global behavior without joint success",
+    "type": "figure",
+    "claim": "Bounded response learning and the global–critical tradeoff. (a) X10 primary response L2 for Sites 0/2, including position and historical translated-template controls; the dashed limit is 0.20. (b) FULL ordinary L2 versus original-High95 MAE for B0–B4. (c,d) Actual saved FE and B3 prediction response fields for X10/Site 0 on the same ±9 MPa scale, with original High95 contours. The study uses one seed and one unique physical training intervention. Template* is a privileged-centre diagnostic with incomplete historical support, not a qualified complete-domain predictor.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E13",
+      "E14",
+      "E16",
+      "E17"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\independent\\INDEPENDENT_MRGL_PILOT_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\MRGL_BOUNDED_METHOD_DEVELOPMENT_REPORT.md",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\evaluation_float64\\results_final\\ALL90_ORDINARY_STRESS_METRICS.csv",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\14_geometry_specific_design\\GEOMETRY_SPECIFIC_IDENTIFIABILITY_REPORT.md"
+    ],
+    "source_SHA256": [
+      "5d42cd13350f2e564585cd3cd0fe495036b51d2ee9a2df0de79dcd7376e4ccfb",
+      "3fcb50597f329a2464d57fe051657cd5462954da8ebf01c8abb42d35248e0b18",
+      "727916c608e5bfe3caceb9b19c6d2c636199aeaed5adba57bf1632f1b8ab3970",
+      "c107910656162bb86d09ec537a1d2b63aab1faac58e0b30238ee10a36914a2fe"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C097",
+    "section": "4.5. Spatial templates and incomplete support limit residual attribution",
+    "type": "p",
+    "claim": "The six region-agnostic responses share substantial aligned spatial structure. Local pairwise correlations range from 0.932943 to 0.998505, making common translated patterns a demanding control. Historical template errors are lower globally than those of the tested neural candidates in several held-out cases, but that does not establish that the neural network itself learned only position. Nor does it validate the template as a full-domain predictor. All 60 historical full-domain template definitions have coverage below 0.99, so their global numbers must be interpreted with their unavailable regions.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E12",
+      "E17"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\12_region_agnostic_execution\\ALTERNATIVE_B_FE_RESPONSE_REPORT.md",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\14_geometry_specific_design\\GEOMETRY_SPECIFIC_IDENTIFIABILITY_REPORT.md"
+    ],
+    "source_SHA256": [
+      "8c2ea8570dd9b197ad9f53982d9837bd079d6a04272f628ce1826c56d590404e",
+      "c107910656162bb86d09ec537a1d2b63aab1faac58e0b30238ee10a36914a2fe"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C098",
+    "section": "4.5. Spatial templates and incomplete support limit residual attribution",
+    "type": "p",
+    "claim": "Incomplete support can dominate apparently geometry-specific residual evidence. For the C02/Site 0 template transferred to G08/Site 2, the High95 residual ratio is 0.994689, but 99.6926% of its residual energy lies where the source field had been zero-filled. Figure 6 marks that unavailable domain. The displayed residual on supported points is not supplemented with invented values. Numerically resolving a residual does not remove a missing-domain attribution problem or show that its energy originates from measured geometry.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E17",
+      "E18"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\14_geometry_specific_design\\GEOMETRY_SPECIFIC_IDENTIFIABILITY_REPORT.md",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\14_geometry_specific_design\\independent\\INDEPENDENT_RESIDUAL_IDENTIFIABILITY_GATE.json"
+    ],
+    "source_SHA256": [
+      "c107910656162bb86d09ec537a1d2b63aab1faac58e0b30238ee10a36914a2fe",
+      "62b9ecec579cad5734f328d7023908a55271749621812f20f779b2a7b4abd29b"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C099",
+    "section": "4.5. Spatial templates and incomplete support limit residual attribution",
+    "type": "p",
+    "claim": "Fully covered local R4 comparisons retain nontrivial residual differences: primary residual/response norms range from 26.65% to 45.24% across cross-source transfers, and secondary values from 28.92% to 46.73%. Of the 240 derived resolution rows, 239 pass. The secondary X10/Site 2-from-Site 0 Q99 residual fails the mesh condition at 0.239389744 rather than being rounded below 0.20. These results establish real numerical variation in the available local fields, but do not isolate a geometry-conditioned cause.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E17",
+      "E18"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\14_geometry_specific_design\\GEOMETRY_SPECIFIC_IDENTIFIABILITY_REPORT.md",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\14_geometry_specific_design\\independent\\INDEPENDENT_RESIDUAL_IDENTIFIABILITY_GATE.json"
+    ],
+    "source_SHA256": [
+      "c107910656162bb86d09ec537a1d2b63aab1faac58e0b30238ee10a36914a2fe",
+      "62b9ecec579cad5734f328d7023908a55271749621812f20f779b2a7b4abd29b"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C100",
+    "section": "4.5. Spatial templates and incomplete support limit residual attribution",
+    "type": "p",
+    "claim": "There are only six unique interventions. A source-plus-actual-XY nuisance design has rank5, leaving one residual direction; adding the XY interaction saturates the six-row design. Multiple transfers, vertices and mesh copies do not add independent intervention diversity. Geometry-specific residual learning beyond source/position shortcuts is therefore underidentified in this collection. A paired reference-plus-change task would also differ from the original single-geometry task and would require equal information for every control. It was not qualified as a successful learned method.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E17",
+      "E18"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\14_geometry_specific_design\\GEOMETRY_SPECIFIC_IDENTIFIABILITY_REPORT.md",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\14_geometry_specific_design\\independent\\INDEPENDENT_RESIDUAL_IDENTIFIABILITY_GATE.json"
+    ],
+    "source_SHA256": [
+      "c107910656162bb86d09ec537a1d2b63aab1faac58e0b30238ee10a36914a2fe",
+      "62b9ecec579cad5734f328d7023908a55271749621812f20f779b2a7b4abd29b"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C101",
+    "section": "4.5. Spatial templates and incomplete support limit residual attribution",
+    "type": "p",
+    "claim": "Complete-query residual evaluation also requires a response representation defined over the target domain. A TRAIN-only 0.60 mm extension recovers qualified values and passes all 16 numerical response screens, but leaves three original G08 queries unsupported despite 99.99133158% weighted coverage. The available response representation therefore does not satisfy the complete-positive-support condition. This domain limitation and the underidentified six-case design prevent interpreting the available residuals as a demonstrated geometry-conditioned learning result.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E19",
+      "E20",
+      "E21"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\15_final_representation_gate\\FINAL_RESIDUAL_BRANCH_DECISION.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\16_domain_amendment_060\\FINAL_AMENDMENT_DECISION.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\16_domain_amendment_060\\independent\\INDEPENDENT_AMENDMENT_GATE.json"
+    ],
+    "source_SHA256": [
+      "9f349e834fbffce646e0079960fe9b09270fa1b00081077a36e5d7ba7314de0d",
+      "3f5bab982442d3e659c2bc83f5b723e26e11111dfd05e3f089e2429028a447ff",
+      "b993cde3f5aff3d16094fe5f29beb92340ab0340ffb2a727f5bace41007c6b1b"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C102",
+    "section": "4.5. Spatial templates and incomplete support limit residual attribution",
+    "type": "figure",
+    "claim": "Historical template-support and identifiability diagnostics. (a) Actual G08/Site 2 FE response. (b) Saved C02/Site 0 transferred pattern reconstructed from the archived target and residual arrays. (c) Residual displayed only on historical supported points. Grey hatching marks unavailable support, not physical zero. All three maps use the same signed scale. (d) Primary residual ratios for all fully covered cross-source local R4 comparisons, retaining their correlated nature. (e) Six-case design-rank limits and the incomplete extended-domain result. Local numerical residuals do not establish geometry-specific causal learnability.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E17",
+      "E18",
+      "E20",
+      "E21"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\14_geometry_specific_design\\GEOMETRY_SPECIFIC_IDENTIFIABILITY_REPORT.md",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\14_geometry_specific_design\\independent\\INDEPENDENT_RESIDUAL_IDENTIFIABILITY_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\16_domain_amendment_060\\FINAL_AMENDMENT_DECISION.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\16_domain_amendment_060\\independent\\INDEPENDENT_AMENDMENT_GATE.json"
+    ],
+    "source_SHA256": [
+      "c107910656162bb86d09ec537a1d2b63aab1faac58e0b30238ee10a36914a2fe",
+      "62b9ecec579cad5734f328d7023908a55271749621812f20f779b2a7b4abd29b",
+      "3f5bab982442d3e659c2bc83f5b723e26e11111dfd05e3f089e2429028a447ff",
+      "b993cde3f5aff3d16094fe5f29beb92340ab0340ffb2a727f5bace41007c6b1b"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C103",
+    "section": "5.1. What the models learned within the tested scope",
+    "type": "p",
+    "claim": "The evidence supports a partial distinction rather than a binary claim that a neural network understands or does not understand mechanics. Several frozen implementations reproduce which of two qualified supports produces the larger response. Yet the same implementations fail to reproduce the response field quantitatively. A scalar ordering has far fewer constraints than a signed field with localized positive and negative lobes. Matching that ordering can therefore be achieved without matching amplitude, direction, spatial distribution or the effect on critical material points. Treating those outcomes separately prevents a correct rank from being promoted into a mechanical-adaptability claim.",
+    "status": "Author definition, interpretation or retained declaration",
+    "evidence_ids": [],
+    "source_paths": [],
+    "source_SHA256": [],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C104",
+    "section": "5.1. What the models learned within the tested scope",
+    "type": "p",
+    "claim": "The response-supervised pilot adds an important qualification. Its global gains show that the response objective changes learned behavior in a useful direction under the bounded setup; the failure is not an absence of any learning signal. However, the available training diversity is one unique physical intervention, and spatial templates remain strong. These facts are consistent with limited diversity, transferable patterns, representation effects and objective tradeoffs. They do not support blaming one architecture or one loss weight exclusively. No gradient-conflict measurement or broad architectural comparison was performed in that pilot.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E13",
+      "E14",
+      "E17"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\independent\\INDEPENDENT_MRGL_PILOT_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\MRGL_BOUNDED_METHOD_DEVELOPMENT_REPORT.md",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\14_geometry_specific_design\\GEOMETRY_SPECIFIC_IDENTIFIABILITY_REPORT.md"
+    ],
+    "source_SHA256": [
+      "5d42cd13350f2e564585cd3cd0fe495036b51d2ee9a2df0de79dcd7376e4ccfb",
+      "3fcb50597f329a2464d57fe051657cd5462954da8ebf01c8abb42d35248e0b18",
+      "c107910656162bb86d09ec537a1d2b63aab1faac58e0b30238ee10a36914a2fe"
+    ],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C105",
+    "section": "5.2. Why measured geometry is useful and what fidelity cannot establish",
+    "type": "p",
+    "claim": "Real manufacturing geometry makes the assessment relevant to a setting where irregularity, asymmetry and local transition variation matter. A supplied scan-derived front offers combinations of features that a predefined symmetric parametric profile cannot represent. Retaining source identities and pairing each physical change with its own volume reference reduces ambiguity about what has changed. This provides a stronger numerical setting for testing learned response than replacing the measured weld with an idealization midway through the comparison.",
+    "status": "Author definition, interpretation or retained declaration",
+    "evidence_ids": [],
+    "source_paths": [],
+    "source_SHA256": [],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C106",
+    "section": "5.2. Why measured geometry is useful and what fidelity cannot establish",
+    "type": "p",
+    "claim": "Nevertheless, the supplied scans already reflect alignment and smoothing, the rear geometry is assumed and raw registration uncertainty remains unresolved. Numerical fidelity to a processed surface cannot recover geometric frequencies removed upstream. Two-mesh agreement and independent stress recovery do not validate a physical toe radius or stress concentration against independent measurement. T2 is a chosen regularization scale, and the present findings do not transfer automatically to a local notch maximum, residual-stress field, plasticity, crack growth or fatigue-life prediction.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E12",
+      "E28"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\12_region_agnostic_execution\\ALTERNATIVE_B_FE_RESPONSE_REPORT.md",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\03_independent\\FINAL_BASELINE_PRESERVATION_INDEPENDENT_REVIEW.md"
+    ],
+    "source_SHA256": [
+      "8c2ea8570dd9b197ad9f53982d9837bd079d6a04272f628ce1826c56d590404e",
+      "c890bd63c614cf75e34ba39934f390cee2e103f6ceb4ff63c9b81a8619deaa0d"
+    ],
+    "reference_keys": [
+      "DATA_HANNOVER",
+      "VV_BOOK"
+    ]
+  },
+  {
+    "claim_id": "C107",
+    "section": "5.3. Reliability requires both invariance and appropriate sensitivity",
+    "type": "p",
+    "claim": "The observation and physical experiments expose complementary requirements. A representation that is stable when information is hidden may also suppress a genuine nonlocal response. A representation that is highly responsive to changes in global descriptors may respond even when the FE problem has not changed. F111 and fixed-context identities are useful for locating such effects, but both are diagnostic interventions with specific information contracts. Neither is itself a released reconstruction or a physically adaptive surrogate. Their successful reductions in nuisance drift must be read alongside critical accuracy and the remaining physical response error.",
+    "status": "Author definition, interpretation or retained declaration",
+    "evidence_ids": [],
+    "source_paths": [],
+    "source_SHA256": [],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C108",
+    "section": "5.3. Reliability requires both invariance and appropriate sensitivity",
+    "type": "p",
+    "claim": "For design and structural optimization, the quantity being selected is often a change: a candidate shape is accepted because it is expected to lower stress, move a hotspot or preserve a critical region. A close initial field does not determine that response. The G08 contrast shows that similar global FE changes can have very different local consequences, while the X10 B3/B4 comparison shows that lower aggregate prediction error can coexist with worse high-stress accuracy. A surrogate intended to compare geometry modifications therefore needs signed response and fixed-critical-region checks in addition to baseline field accuracy.",
+    "status": "Author definition, interpretation or retained declaration",
+    "evidence_ids": [],
+    "source_paths": [],
+    "source_SHA256": [],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C109",
+    "section": "5.4. Shortcuts, information contracts and residual evidence",
+    "type": "p",
+    "claim": "A strong spatial comparator tests whether a geometry-conditioned model adds information beyond a transferable response pattern. Centre information and source-domain coverage define the comparator’s information contract. The observed padding-dominated residual illustrates why an unavailable field cannot be interpreted as a physical zero. Source and position controls are equally necessary: a numerically resolved residual can still be confounded with location or boundary context.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E17",
+      "E20"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\14_geometry_specific_design\\GEOMETRY_SPECIFIC_IDENTIFIABILITY_REPORT.md",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\16_domain_amendment_060\\FINAL_AMENDMENT_DECISION.json"
+    ],
+    "source_SHA256": [
+      "c107910656162bb86d09ec537a1d2b63aab1faac58e0b30238ee10a36914a2fe",
+      "3f5bab982442d3e659c2bc83f5b723e26e11111dfd05e3f089e2429028a447ff"
+    ],
+    "reference_keys": [
+      "SHORTCUT"
+    ]
+  },
+  {
+    "claim_id": "C110",
+    "section": "5.4. Shortcuts, information contracts and residual evidence",
+    "type": "p",
+    "claim": "These diagnostics do not reveal the exact internal rule used by every network. They establish observable limitations and identify plausible competing explanations under controlled inputs. Source identities, spatial context, geometric descriptors and mechanical responses remain partly coupled. The appropriate inference is that the evaluated evidence does not yet separate general geometry-specific response learning from those alternatives. This is a useful negative result for model qualification, but a narrower claim than demonstrating the universal prevalence of shortcut learning in computational mechanics.",
+    "status": "Author definition, interpretation or retained declaration",
+    "evidence_ids": [],
+    "source_paths": [],
+    "source_SHA256": [],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C111",
+    "section": "5.4. Shortcuts, information contracts and residual evidence",
+    "type": "p",
+    "claim": "These results suggest testable questions for future surrogate development. Derivative and response supervision should be compared on both response-scaled error and fixed-critical-region error, building on sensitivity-aware prior art rather than replacing it. Observation invariance should be tested alongside a resolved physical-change response, because suppressing every input dependence would be robust but mechanically uninformative. More diverse signed perturbations, sources and held-out locations are needed to distinguish geometry-specific residual learning from translated response patterns. Independent specimens and FE checks of selected designs would then be required before claiming reliable optimization. MRAF provides separate endpoints for these comparisons; no corrective method is established by the present diagnostic.",
+    "status": "Inherited verified numerical evidence with stated scope",
+    "evidence_ids": [
+      "E04",
+      "E13",
+      "E18"
+    ],
+    "source_paths": [
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\12_continuation\\03_independent\\PERIPHERAL_OBSERVATION_INDEPENDENT_FINAL_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\13_bounded_mrgl\\independent\\INDEPENDENT_MRGL_PILOT_GATE.json",
+      "E:\\welding\\WeldScan-FEA\\Q1_Extension\\Mechanical_Relevance_Representation_Sensitivity\\Mechanical_Relevance_Adaptive_Learning\\14_geometry_specific_design\\independent\\INDEPENDENT_RESIDUAL_IDENTIFIABILITY_GATE.json"
+    ],
+    "source_SHA256": [
+      "91bce2b29f90da760600f0ca6766eae3196e2a0a5ae06f34cf51bf98f687a152",
+      "5d42cd13350f2e564585cd3cd0fe495036b51d2ee9a2df0de79dcd7376e4ccfb",
+      "62b9ecec579cad5734f328d7023908a55271749621812f20f779b2a7b4abd29b"
+    ],
+    "reference_keys": [
+      "SOBOLEV_OPTIMIZATION",
+      "SOBOLEV_MECHANICS",
+      "NAJMON_SENS",
+      "PERSIA_DESIGN"
+    ]
+  },
+  {
+    "claim_id": "C112",
+    "section": "5.5. Scope and limitations",
+    "type": "p",
+    "claim": "The main limitations are substantive. The strongest frozen architecture diagnostic uses one physical specimen. The later response family contains six interventions on three historically exposed documentary groups, all left-sided with one sign, amplitude and radius. The method pilot uses one architecture, one seed and one unique physical training intervention. Actual manufacturing-batch and scan-session independence are incomplete. Neither repeated vertices, two meshes nor additional metric rows remedy these limitations, and no confidence interval based on such pseudo-replication is presented.",
+    "status": "Author definition, interpretation or retained declaration",
+    "evidence_ids": [],
+    "source_paths": [],
+    "source_SHA256": [],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C113",
+    "section": "5.5. Scope and limitations",
+    "type": "p",
+    "claim": "The observation and physical interventions answer complementary questions and do not constitute a matched rank-reversal experiment. Boundary and assumed-rear effects remain within the adopted numerical model; the finite shape changes are not established analytic derivatives. Physical measurement uncertainty, experimental stress validation and fatigue relevance are unresolved. MRAF is an application-specific framework, and the present evidence does not establish generalizable autonomous mechanical relevance learning.",
+    "status": "Author definition, interpretation or retained declaration",
+    "evidence_ids": [],
+    "source_paths": [],
+    "source_SHA256": [],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C114",
+    "section": "6. Conclusions",
+    "type": "p",
+    "claim": "Accurate stress prediction for an existing geometry and correct prediction of its response to a modification are distinct engineering capabilities. The measured-surface FE comparisons make that distinction testable by retaining material-point correspondence, separating baseline reconstruction from intentional change and verifying the numerical response independently.",
+    "status": "Author definition, interpretation or retained declaration",
+    "evidence_ids": [],
+    "source_paths": [],
+    "source_SHA256": [],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C115",
+    "section": "6. Conclusions",
+    "type": "p",
+    "claim": "The evaluated frozen models usually reproduce a resolved regional order but do not achieve quantitative signed mechanical adaptability. Context reselection explains important errors while leaving substantial residual deficiencies. Observation-only descriptor changes alter predictions under fixed mechanics, and reducing that drift does not consistently improve critical-region accuracy. Similar global FE response magnitudes also conceal markedly different critical changes.",
+    "status": "Author definition, interpretation or retained declaration",
+    "evidence_ids": [],
+    "source_paths": [],
+    "source_SHA256": [],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C116",
+    "section": "6. Conclusions",
+    "type": "p",
+    "claim": "Signed-response supervision improves global response prediction, but the evaluated variants do not jointly preserve adaptability, observation robustness and critical-region reliability. A design recommendation based only on aggregate field accuracy could therefore miss an adverse local consequence. MRAF provides reproducible, separate checks of these capabilities without an aggregate relevance score. The evidence supports this assessment contribution within the tested numerical models, rather than a generalizable mechanically adaptive learner.",
+    "status": "Author definition, interpretation or retained declaration",
+    "evidence_ids": [],
+    "source_paths": [],
+    "source_SHA256": [],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C117",
+    "section": "Data availability",
+    "type": "p",
+    "claim": "The original experimental scans and metadata are available from Christian Dänekas, version 1.0, under CC BY 4.0 at https://doi.org/10.25835/0dojws6u. The provider-processed scans used here are aligned and smoothed.",
+    "status": "Verified primary literature",
+    "evidence_ids": [],
+    "source_paths": [],
+    "source_SHA256": [],
+    "reference_keys": [
+      "DATA_HANNOVER"
+    ]
+  },
+  {
+    "claim_id": "C118",
+    "section": "Data availability",
+    "type": "p",
+    "claim": "Previously released geometries, numerical reference fields, model inventories and evaluation code are publicly available at https://github.com/grhntkgz/weldstress-ai/releases/tag/manuscript-v1.0.0. That release supports the earlier observation-representation study. The complete metric CSVs and provenance for the present diagnostic study accompany this manuscript as supplementary material; they are not represented as already deposited in the earlier public release.",
+    "status": "Author definition, interpretation or retained declaration",
+    "evidence_ids": [],
+    "source_paths": [],
+    "source_SHA256": [],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C119",
+    "section": "Code availability",
+    "type": "p",
+    "claim": "The scripts used to assemble the present figures, tables and assessment definitions are supplied with the supplementary reproducibility archive. Earlier geometry-processing and learning implementations are publicly accessible in the versioned repository release at https://github.com/grhntkgz/weldstress-ai/releases/tag/manuscript-v1.0.0. The current diagnostic additions have not been independently deposited as a new public code release.",
+    "status": "Author definition, interpretation or retained declaration",
+    "evidence_ids": [],
+    "source_paths": [],
+    "source_SHA256": [],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C120",
+    "section": "Declaration of competing interest",
+    "type": "p",
+    "claim": "The authors declare no competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.",
+    "status": "Author definition, interpretation or retained declaration",
+    "evidence_ids": [],
+    "source_paths": [],
+    "source_SHA256": [],
+    "reference_keys": []
+  },
+  {
+    "claim_id": "C121",
+    "section": "Author contributions",
+    "type": "p",
+    "claim": "Gürhan Tokgöz: Conceptualization, Methodology, Software, Formal analysis, Investigation, Data curation, Numerical verification, Visualization, Writing – original draft, Writing – review and editing. Eda Avanoğlu Sıcacık: Methodology, Formal analysis, Investigation, Data curation, Numerical verification, Writing – review and editing.",
+    "status": "Author definition, interpretation or retained declaration",
+    "evidence_ids": [],
+    "source_paths": [],
+    "source_SHA256": [],
+    "reference_keys": []
+  }
+]

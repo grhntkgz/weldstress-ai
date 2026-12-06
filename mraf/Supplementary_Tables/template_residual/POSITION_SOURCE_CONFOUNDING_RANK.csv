@@ -1,0 +1,4 @@
+nuisance_model,interventions,nuisance_rank,remaining_intervention_degrees_of_freedom,geometry_descriptor_columns,remaining_geometry_rank,minimum_train_unique_interventions_in_previous_pilot,formal_identification,interpretation
+SOURCE_PLUS_Y_BAND,6,4,2,7,2,1,False,"Algebraiccoveragecheck,nosignificanceorregressiontraining"
+SOURCE_PLUS_ACTUAL_XY,6,5,1,7,1,1,False,"Algebraiccoveragecheck,nosignificanceorregressiontraining"
+SOURCE_PLUS_ACTUAL_XY_INTERACTION,6,6,0,7,0,1,False,"Algebraiccoveragecheck,nosignificanceorregressiontraining"

@@ -1,0 +1,18 @@
+{
+  "original_logical_path": "WeldScan-FEA/Q1_Extension/Mechanical_Relevance_Representation_Sensitivity/Mechanical_Relevance_Adaptive_Learning/13_bounded_mrgl/score_pilot.py",
+  "source_SHA256": "43f1facf18a173f6c2ed9dde851980bc3acb2bad9592027e25517a60a0a5c46c",
+  "functions": [
+    "absolute",
+    "avg",
+    "corr",
+    "norm",
+    "qtile",
+    "response"
+  ],
+  "extraction": "Six exact function ASTs plus canonical Q99 assignment ASTs; no orchestration/import side effects",
+  "canonical_Q99_source": "13_bounded_mrgl/restore_original_guard_semantics.py",
+  "canonical_Q99_source_SHA256": "d8377dbf637b92cfb92f180a3e5eec627f0a212df43ae1690a46ee2152f25f5d",
+  "legacy_Q99_output": "Q99_missed_fraction_FE95_legacy_diagnostic",
+  "canonical_Q99_output": "Q99_original_threshold_missed_fraction",
+  "metric_source_was_reexecuted": false
+}

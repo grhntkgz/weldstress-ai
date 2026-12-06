@@ -1,0 +1,5 @@
+level,case,max_realized_delta_recalculation_error_mm,context_native_overlap,fixed_current_context_moved_points
+h0.10,TRANSITION_N010,0.0,1148,28
+h0.10,FAR_N010,0.0,1497,27
+h0.05,TRANSITION_N010,0.0,1148,28
+h0.05,FAR_N010,0.0,1497,27

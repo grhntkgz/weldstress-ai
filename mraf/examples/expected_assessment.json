@@ -1,0 +1,38 @@
+{
+  "regularization": "primary_material_T2",
+  "query_count": 34200,
+  "absolute": {
+    "L2": 0.07165436691439647,
+    "MAE_MPa": 3.7881838790408766,
+    "High95_MAE_MPa": 6.09952459780993,
+    "High95_fixed_threshold_IoU": 0.8295814309144434,
+    "pred_top5_vs_original_High95_IoU": 0.8279256867199905,
+    "Q99_missed_fraction_FE95_legacy_diagnostic": 0.0,
+    "Q99_original_threshold_missed_fraction": 0.7513324401408746,
+    "Q99_original_FE_threshold_MPa": 144.13134045542623
+  },
+  "scope": "Saved fields only; correspondence and geometry certificates must be supplied separately. No aggregate MRAF pass.",
+  "not_assessed": [
+    "D1 geometric fidelity",
+    "D3 eligible paired ranking",
+    "D5 observation robustness",
+    "D6 comparative noninferiority"
+  ],
+  "response": {
+    "response_L2": 0.8776343808156837,
+    "response_MAE_MPa": 0.16111618549250797,
+    "FE_response_RMS_MPa": 0.5113890610642159,
+    "predicted_response_RMS_MPa": 0.2899018281890453,
+    "magnitude_ratio": 0.5668909451949381,
+    "magnitude_relative_error": 0.4331090548050619,
+    "signed_mean_FE_MPa": 0.0027385080301333443,
+    "signed_mean_predicted_MPa": -0.0161923542162211,
+    "spatial_correlation": 0.4871593969807705,
+    "signed_agreement": 0.502322985842447,
+    "resolved_signed_area_fraction": 0.9965377732041111,
+    "numerical_FE_screen_norm": 0.046859714163625416,
+    "paired_software_screen_MPa": 2.7000623958883807e-13,
+    "L2_lower_screen": 0.871804068202202,
+    "L2_upper_screen": 0.8835011275377008
+  }
+}
